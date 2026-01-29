@@ -1,0 +1,2401 @@
+﻿mes,ccaa,provincia,categoria_alojamiento,valoraciones
+1,andalucia,almeria,hotel 3 estrellas,75.1875
+1,andalucia,almeria,hotel 4 estrellas,64.80235294117648
+1,andalucia,almeria,hotel 5 estrellas,75.43045921516755
+1,andalucia,almeria,total,70.8895
+1,andalucia,cadiz,hotel 3 estrellas,74.4
+1,andalucia,cadiz,hotel 4 estrellas,70.22259259259259
+1,andalucia,cadiz,hotel 5 estrellas,79.38285714285715
+1,andalucia,cadiz,total,73.09266666666667
+1,andalucia,cordoba,hotel 3 estrellas,82.30083333333333
+1,andalucia,cordoba,hotel 4 estrellas,82.225
+1,andalucia,cordoba,hotel 5 estrellas,79.2275
+1,andalucia,cordoba,total,82.355
+1,andalucia,granada,hotel 3 estrellas,70.105
+1,andalucia,granada,hotel 4 estrellas,71.50071428571428
+1,andalucia,granada,hotel 5 estrellas,78.9405
+1,andalucia,granada,total,73.30333333333333
+1,andalucia,huelva,hotel 3 estrellas,70.33749999999999
+1,andalucia,huelva,hotel 4 estrellas,70.46583333333334
+1,andalucia,huelva,hotel 5 estrellas,75.43045921516755
+1,andalucia,huelva,total,64.88833333333334
+1,andalucia,jaen,hotel 3 estrellas,76.63285714285713
+1,andalucia,jaen,hotel 4 estrellas,78.8225
+1,andalucia,jaen,hotel 5 estrellas,55.87833333333333
+1,andalucia,jaen,total,73.76052631578948
+1,andalucia,malaga,hotel 3 estrellas,71.45
+1,andalucia,malaga,hotel 4 estrellas,75.77757575757575
+1,andalucia,malaga,hotel 5 estrellas,80.61814814814815
+1,andalucia,malaga,total,74.22090909090909
+1,andalucia,sevilla,hotel 3 estrellas,73.84586206896553
+1,andalucia,sevilla,hotel 4 estrellas,81.1634375
+1,andalucia,sevilla,hotel 5 estrellas,78.53541666666666
+1,andalucia,sevilla,total,78.731875
+1,aragon,huesca,hotel 3 estrellas,75.048
+1,aragon,huesca,hotel 4 estrellas,68.77
+1,aragon,huesca,hotel 5 estrellas,83.86166666666666
+1,aragon,huesca,total,73.65916666666666
+1,aragon,teruel,hotel 3 estrellas,69.78230769230768
+1,aragon,teruel,hotel 4 estrellas,80.99199999999999
+1,aragon,teruel,hotel 5 estrellas,83.86166666666666
+1,aragon,teruel,total,69.71285714285715
+1,aragon,zaragoza,hotel 3 estrellas,80.45
+1,aragon,zaragoza,hotel 4 estrellas,75.28782608695651
+1,aragon,zaragoza,hotel 5 estrellas,83.86166666666666
+1,aragon,zaragoza,total,77.22666666666667
+1,canarias,las palmas,hotel 3 estrellas,60.42242424242424
+1,canarias,las palmas,hotel 4 estrellas,60.50212121212121
+1,canarias,las palmas,hotel 5 estrellas,76.12206896551724
+1,canarias,las palmas,total,62.40575757575757
+1,canarias,santa cruz de tenerife,hotel 3 estrellas,59.06939393939394
+1,canarias,santa cruz de tenerife,hotel 4 estrellas,50.1878125
+1,canarias,santa cruz de tenerife,hotel 5 estrellas,73.2692
+1,canarias,santa cruz de tenerife,total,57.3025
+1,cantabria,cantabria,hotel 3 estrellas,83.19411764705882
+1,cantabria,cantabria,hotel 4 estrellas,87.59157894736842
+1,cantabria,cantabria,hotel 5 estrellas,76.982
+1,cantabria,cantabria,total,86.25478260869565
+1,castilla y leon,avila,hotel 3 estrellas,85.56000000000002
+1,castilla y leon,avila,hotel 4 estrellas,79.29666666666667
+1,castilla y leon,avila,hotel 5 estrellas,99.53333333333335
+1,castilla y leon,avila,total,80.83923076923078
+1,castilla y leon,burgos,hotel 3 estrellas,74.97173913043478
+1,castilla y leon,burgos,hotel 4 estrellas,79.81230769230768
+1,castilla y leon,burgos,hotel 5 estrellas,93.01666666666667
+1,castilla y leon,burgos,total,77.38791666666667
+1,castilla y leon,leon,hotel 3 estrellas,88.29583333333333
+1,castilla y leon,leon,hotel 4 estrellas,86.91777777777777
+1,castilla y leon,leon,hotel 5 estrellas,86.24511111111111
+1,castilla y leon,leon,total,84.78210526315789
+1,castilla y leon,palencia,hotel 3 estrellas,83.35666666666667
+1,castilla y leon,palencia,hotel 4 estrellas,73.41625
+1,castilla y leon,palencia,hotel 5 estrellas,86.24511111111111
+1,castilla y leon,palencia,total,73.56777777777778
+1,castilla y leon,salamanca,hotel 3 estrellas,78.895
+1,castilla y leon,salamanca,hotel 4 estrellas,69.70599999999999
+1,castilla y leon,salamanca,hotel 5 estrellas,85.26733333333333
+1,castilla y leon,salamanca,total,79.43291666666666
+1,castilla y leon,segovia,hotel 3 estrellas,85.86785714285715
+1,castilla y leon,segovia,hotel 4 estrellas,80.685
+1,castilla y leon,segovia,hotel 5 estrellas,80.695
+1,castilla y leon,segovia,total,78.33695652173913
+1,castilla y leon,soria,hotel 3 estrellas,87.10166666666667
+1,castilla y leon,soria,hotel 4 estrellas,84.18166666666667
+1,castilla y leon,soria,hotel 5 estrellas,86.24511111111111
+1,castilla y leon,soria,total,87.34
+1,castilla y leon,valladolid,hotel 3 estrellas,86.02000000000001
+1,castilla y leon,valladolid,hotel 4 estrellas,69.19
+1,castilla y leon,valladolid,hotel 5 estrellas,94.24833333333333
+1,castilla y leon,valladolid,total,76.8104347826087
+1,castilla y leon,zamora,hotel 3 estrellas,81.05499999999999
+1,castilla y leon,zamora,hotel 4 estrellas,75.13222222222221
+1,castilla y leon,zamora,hotel 5 estrellas,64.71000000000001
+1,castilla y leon,zamora,total,67.5
+1,castilla-la mancha,albacete,hotel 3 estrellas,57.66166666666667
+1,castilla-la mancha,albacete,hotel 4 estrellas,67.07857142857144
+1,castilla-la mancha,albacete,hotel 5 estrellas,87.94458333333333
+1,castilla-la mancha,albacete,total,63.73444444444445
+1,castilla-la mancha,ciudad real,hotel 3 estrellas,90.20384615384614
+1,castilla-la mancha,ciudad real,hotel 4 estrellas,80.87444444444445
+1,castilla-la mancha,ciudad real,hotel 5 estrellas,98.0525
+1,castilla-la mancha,ciudad real,total,85.35650000000001
+1,castilla-la mancha,cuenca,hotel 3 estrellas,73.45833333333333
+1,castilla-la mancha,cuenca,hotel 4 estrellas,87.01428571428572
+1,castilla-la mancha,cuenca,hotel 5 estrellas,87.94458333333333
+1,castilla-la mancha,cuenca,total,77.38
+1,castilla-la mancha,guadalajara,hotel 3 estrellas,76.66
+1,castilla-la mancha,guadalajara,hotel 4 estrellas,76.52166666666666
+1,castilla-la mancha,guadalajara,hotel 5 estrellas,87.94458333333333
+1,castilla-la mancha,guadalajara,total,67.12125
+1,castilla-la mancha,toledo,hotel 3 estrellas,73.97208333333333
+1,castilla-la mancha,toledo,hotel 4 estrellas,69.62190476190476
+1,castilla-la mancha,toledo,hotel 5 estrellas,77.83666666666666
+1,castilla-la mancha,toledo,total,70.22375
+1,cataluna,barcelona,hotel 3 estrellas,74.41030303030303
+1,cataluna,barcelona,hotel 4 estrellas,73.63757575757576
+1,cataluna,barcelona,hotel 5 estrellas,75.382
+1,cataluna,barcelona,total,74.06484848484848
+1,cataluna,girona,hotel 3 estrellas,78.3905
+1,cataluna,girona,hotel 4 estrellas,74.04380952380953
+1,cataluna,girona,hotel 5 estrellas,81.27111111111111
+1,cataluna,girona,total,79.0904
+1,cataluna,lleida,hotel 3 estrellas,83.704
+1,cataluna,lleida,hotel 4 estrellas,61.70846153846154
+1,cataluna,lleida,hotel 5 estrellas,77.49111111111111
+1,cataluna,lleida,total,73.01181818181819
+1,cataluna,tarragona,hotel 3 estrellas,71.91944444444444
+1,cataluna,tarragona,hotel 4 estrellas,65.33
+1,cataluna,tarragona,hotel 5 estrellas,84.444
+1,cataluna,tarragona,total,66.99904761904762
+1,comunidad de madrid,madrid,hotel 3 estrellas,67.26272727272728
+1,comunidad de madrid,madrid,hotel 4 estrellas,75.89757575757575
+1,comunidad de madrid,madrid,hotel 5 estrellas,77.80749999999999
+1,comunidad de madrid,madrid,total,73.00212121212121
+1,comunidad foral de navarra,navarra,hotel 3 estrellas,77.92133333333332
+1,comunidad foral de navarra,navarra,hotel 4 estrellas,79.806
+1,comunidad foral de navarra,navarra,hotel 5 estrellas,96.15666666666668
+1,comunidad foral de navarra,navarra,total,79.81166666666667
+1,comunitat valenciana,alicante/alacant,hotel 3 estrellas,69.47032258064516
+1,comunitat valenciana,alicante/alacant,hotel 4 estrellas,68.70645161290322
+1,comunitat valenciana,alicante/alacant,hotel 5 estrellas,73.569
+1,comunitat valenciana,alicante/alacant,total,66.47909090909091
+1,comunitat valenciana,castellon/castello,hotel 3 estrellas,69.44722222222222
+1,comunitat valenciana,castellon/castello,hotel 4 estrellas,75.81611111111111
+1,comunitat valenciana,castellon/castello,hotel 5 estrellas,77.13265789473684
+1,comunitat valenciana,castellon/castello,total,70.97368421052632
+1,comunitat valenciana,valencia/valencia,hotel 3 estrellas,75.13821428571428
+1,comunitat valenciana,valencia/valencia,hotel 4 estrellas,76.64586206896551
+1,comunitat valenciana,valencia/valencia,hotel 5 estrellas,80.69631578947369
+1,comunitat valenciana,valencia/valencia,total,78.79242424242425
+1,extremadura,badajoz,hotel 3 estrellas,69.31666666666666
+1,extremadura,badajoz,hotel 4 estrellas,69.33176470588235
+1,extremadura,badajoz,hotel 5 estrellas,89.83099999999999
+1,extremadura,badajoz,total,69.43590909090909
+1,extremadura,caceres,hotel 3 estrellas,71.13384615384615
+1,extremadura,caceres,hotel 4 estrellas,73.04722222222222
+1,extremadura,caceres,hotel 5 estrellas,87.37
+1,extremadura,caceres,total,78.02315789473684
+1,galicia,a coruna,hotel 3 estrellas,79.67083333333333
+1,galicia,a coruna,hotel 4 estrellas,87.77761904761904
+1,galicia,a coruna,hotel 5 estrellas,74.71785714285714
+1,galicia,a coruna,total,84.20208333333333
+1,galicia,lugo,hotel 3 estrellas,75.74833333333333
+1,galicia,lugo,hotel 4 estrellas,78.77888888888889
+1,galicia,lugo,hotel 5 estrellas,81.64281746031746
+1,galicia,lugo,total,81.65222222222222
+1,galicia,ourense,hotel 3 estrellas,71.42333333333333
+1,galicia,ourense,hotel 4 estrellas,60.42333333333334
+1,galicia,ourense,hotel 5 estrellas,81.64281746031746
+1,galicia,ourense,total,63.05666666666667
+1,galicia,pontevedra,hotel 3 estrellas,66.321
+1,galicia,pontevedra,hotel 4 estrellas,82.598
+1,galicia,pontevedra,hotel 5 estrellas,88.56777777777778
+1,galicia,pontevedra,total,75.64833333333333
+1,illes balears,illes balears,hotel 3 estrellas,69.14037037037036
+1,illes balears,illes balears,hotel 4 estrellas,79.18379310344827
+1,illes balears,illes balears,hotel 5 estrellas,82.525
+1,illes balears,illes balears,total,77.533125
+1,la rioja,la rioja,hotel 3 estrellas,77.53636363636363
+1,la rioja,la rioja,hotel 4 estrellas,73.611
+1,la rioja,la rioja,hotel 5 estrellas,64.96333333333332
+1,la rioja,la rioja,total,76.47
+1,pais vasco,araba/alava,hotel 3 estrellas,83.72200000000001
+1,pais vasco,araba/alava,hotel 4 estrellas,73.23
+1,pais vasco,araba/alava,hotel 5 estrellas,84.57000000000001
+1,pais vasco,araba/alava,total,79.7055
+1,pais vasco,bizkaia,hotel 3 estrellas,75.24583333333334
+1,pais vasco,bizkaia,hotel 4 estrellas,90.07639999999999
+1,pais vasco,bizkaia,hotel 5 estrellas,76.8235
+1,pais vasco,bizkaia,total,85.69366666666666
+1,pais vasco,gipuzkoa,hotel 3 estrellas,75.80608695652174
+1,pais vasco,gipuzkoa,hotel 4 estrellas,84.06333333333333
+1,pais vasco,gipuzkoa,hotel 5 estrellas,87.44
+1,pais vasco,gipuzkoa,total,82.6968
+1,principado de asturias,asturias,hotel 3 estrellas,77.51619047619047
+1,principado de asturias,asturias,hotel 4 estrellas,77.77652173913043
+1,principado de asturias,asturias,hotel 5 estrellas,86.55333333333333
+1,principado de asturias,asturias,total,80.39625
+1,region de murcia,murcia,hotel 3 estrellas,71.78863636363636
+1,region de murcia,murcia,hotel 4 estrellas,73.38695652173914
+1,region de murcia,murcia,hotel 5 estrellas,85.245
+1,region de murcia,murcia,total,75.55516129032259
+2,andalucia,almeria,hotel 3 estrellas,73.42133333333332
+2,andalucia,almeria,hotel 4 estrellas,66.47722222222222
+2,andalucia,almeria,hotel 5 estrellas,81.05573412698412
+2,andalucia,almeria,total,68.64571428571428
+2,andalucia,cadiz,hotel 3 estrellas,71.32291666666667
+2,andalucia,cadiz,hotel 4 estrellas,71.6362962962963
+2,andalucia,cadiz,hotel 5 estrellas,76.335
+2,andalucia,cadiz,total,71.37806451612904
+2,andalucia,cordoba,hotel 3 estrellas,81.84519999999999
+2,andalucia,cordoba,hotel 4 estrellas,80.99
+2,andalucia,cordoba,hotel 5 estrellas,88.3625
+2,andalucia,cordoba,total,82.262
+2,andalucia,granada,hotel 3 estrellas,69.86424242424242
+2,andalucia,granada,hotel 4 estrellas,74.99968750000001
+2,andalucia,granada,hotel 5 estrellas,83.90466666666666
+2,andalucia,granada,total,73.81
+2,andalucia,huelva,hotel 3 estrellas,76.26166666666667
+2,andalucia,huelva,hotel 4 estrellas,62.721428571428575
+2,andalucia,huelva,hotel 5 estrellas,81.05573412698412
+2,andalucia,huelva,total,71.36
+2,andalucia,jaen,hotel 3 estrellas,81.33
+2,andalucia,jaen,hotel 4 estrellas,81.7176923076923
+2,andalucia,jaen,hotel 5 estrellas,74.692
+2,andalucia,jaen,total,83.24588235294118
+2,andalucia,malaga,hotel 3 estrellas,70.61515151515152
+2,andalucia,malaga,hotel 4 estrellas,77.87969696969698
+2,andalucia,malaga,hotel 5 estrellas,84.82607142857144
+2,andalucia,malaga,total,75.33575757575757
+2,andalucia,sevilla,hotel 3 estrellas,67.69344827586207
+2,andalucia,sevilla,hotel 4 estrellas,80.71060606060605
+2,andalucia,sevilla,hotel 5 estrellas,78.21416666666667
+2,andalucia,sevilla,total,77.42363636363636
+2,aragon,huesca,hotel 3 estrellas,71.738
+2,aragon,huesca,hotel 4 estrellas,80.68111111111111
+2,aragon,huesca,hotel 5 estrellas,88.33
+2,aragon,huesca,total,67.98833333333333
+2,aragon,teruel,hotel 3 estrellas,79.97916666666667
+2,aragon,teruel,hotel 4 estrellas,75.96454545454546
+2,aragon,teruel,hotel 5 estrellas,88.33
+2,aragon,teruel,total,79.33333333333333
+2,aragon,zaragoza,hotel 3 estrellas,77.0015
+2,aragon,zaragoza,hotel 4 estrellas,69.3295238095238
+2,aragon,zaragoza,hotel 5 estrellas,88.33
+2,aragon,zaragoza,total,72.45
+2,canarias,las palmas,hotel 3 estrellas,63.5539393939394
+2,canarias,las palmas,hotel 4 estrellas,66.17151515151515
+2,canarias,las palmas,hotel 5 estrellas,74.014
+2,canarias,las palmas,total,65.92212121212121
+2,canarias,santa cruz de tenerife,hotel 3 estrellas,55.93727272727273
+2,canarias,santa cruz de tenerife,hotel 4 estrellas,58.764545454545456
+2,canarias,santa cruz de tenerife,hotel 5 estrellas,73.35863636363636
+2,canarias,santa cruz de tenerife,total,60.78757575757576
+2,cantabria,cantabria,hotel 3 estrellas,83.49588235294118
+2,cantabria,cantabria,hotel 4 estrellas,89.03058823529412
+2,cantabria,cantabria,hotel 5 estrellas,98.48833333333333
+2,cantabria,cantabria,total,89.22739130434783
+2,castilla y leon,avila,hotel 3 estrellas,83.91000000000001
+2,castilla y leon,avila,hotel 4 estrellas,71.59714285714286
+2,castilla y leon,avila,hotel 5 estrellas,78.29166666666667
+2,castilla y leon,avila,total,75.14928571428572
+2,castilla y leon,burgos,hotel 3 estrellas,78.39636363636363
+2,castilla y leon,burgos,hotel 4 estrellas,82.746875
+2,castilla y leon,burgos,hotel 5 estrellas,81.40166666666666
+2,castilla y leon,burgos,total,79.49454545454545
+2,castilla y leon,leon,hotel 3 estrellas,76.64
+2,castilla y leon,leon,hotel 4 estrellas,84.28888888888889
+2,castilla y leon,leon,hotel 5 estrellas,68.51
+2,castilla y leon,leon,total,81.95
+2,castilla y leon,palencia,hotel 3 estrellas,82.84
+2,castilla y leon,palencia,hotel 4 estrellas,73.56428571428572
+2,castilla y leon,palencia,hotel 5 estrellas,80.22985714285713
+2,castilla y leon,palencia,total,73.65181818181817
+2,castilla y leon,salamanca,hotel 3 estrellas,78.24571428571429
+2,castilla y leon,salamanca,hotel 4 estrellas,63.38117647058824
+2,castilla y leon,salamanca,hotel 5 estrellas,90.94066666666666
+2,castilla y leon,salamanca,total,78.63875
+2,castilla y leon,segovia,hotel 3 estrellas,86.16076923076922
+2,castilla y leon,segovia,hotel 4 estrellas,76.77250000000001
+2,castilla y leon,segovia,hotel 5 estrellas,89.05166666666666
+2,castilla y leon,segovia,total,86.30315789473684
+2,castilla y leon,soria,hotel 3 estrellas,79.37666666666667
+2,castilla y leon,soria,hotel 4 estrellas,82.57333333333334
+2,castilla y leon,soria,hotel 5 estrellas,80.22985714285713
+2,castilla y leon,soria,total,81.25166666666667
+2,castilla y leon,valladolid,hotel 3 estrellas,80.21636363636364
+2,castilla y leon,valladolid,hotel 4 estrellas,81.28733333333334
+2,castilla y leon,valladolid,hotel 5 estrellas,80.35666666666667
+2,castilla y leon,valladolid,total,82.935
+2,castilla y leon,zamora,hotel 3 estrellas,84.66428571428571
+2,castilla y leon,zamora,hotel 4 estrellas,79.39333333333333
+2,castilla y leon,zamora,hotel 5 estrellas,73.05666666666666
+2,castilla y leon,zamora,total,82.12
+2,castilla-la mancha,albacete,hotel 3 estrellas,62.54833333333334
+2,castilla-la mancha,albacete,hotel 4 estrellas,72.41125
+2,castilla-la mancha,albacete,hotel 5 estrellas,86.36250000000001
+2,castilla-la mancha,albacete,total,75.2790909090909
+2,castilla-la mancha,ciudad real,hotel 3 estrellas,85.32454545454546
+2,castilla-la mancha,ciudad real,hotel 4 estrellas,75.24727272727273
+2,castilla-la mancha,ciudad real,hotel 5 estrellas,84.255
+2,castilla-la mancha,ciudad real,total,81.06411764705882
+2,castilla-la mancha,cuenca,hotel 3 estrellas,61.05166666666667
+2,castilla-la mancha,cuenca,hotel 4 estrellas,73.35142857142857
+2,castilla-la mancha,cuenca,hotel 5 estrellas,86.36250000000001
+2,castilla-la mancha,cuenca,total,71.4
+2,castilla-la mancha,guadalajara,hotel 3 estrellas,81.375
+2,castilla-la mancha,guadalajara,hotel 4 estrellas,82.00999999999999
+2,castilla-la mancha,guadalajara,hotel 5 estrellas,86.36250000000001
+2,castilla-la mancha,guadalajara,total,81.30625
+2,castilla-la mancha,toledo,hotel 3 estrellas,73.52499999999999
+2,castilla-la mancha,toledo,hotel 4 estrellas,79.14857142857143
+2,castilla-la mancha,toledo,hotel 5 estrellas,88.47000000000001
+2,castilla-la mancha,toledo,total,76.88791666666667
+2,cataluna,barcelona,hotel 3 estrellas,73.34484848484848
+2,cataluna,barcelona,hotel 4 estrellas,75.08636363636363
+2,cataluna,barcelona,hotel 5 estrellas,78.93846153846154
+2,cataluna,barcelona,total,74.69151515151516
+2,cataluna,girona,hotel 3 estrellas,71.994
+2,cataluna,girona,hotel 4 estrellas,71.6165
+2,cataluna,girona,hotel 5 estrellas,75.98666666666666
+2,cataluna,girona,total,73.7736
+2,cataluna,lleida,hotel 3 estrellas,82.33818181818182
+2,cataluna,lleida,hotel 4 estrellas,66.21428571428571
+2,cataluna,lleida,hotel 5 estrellas,80.69375
+2,cataluna,lleida,total,74.585
+2,cataluna,tarragona,hotel 3 estrellas,66.7838888888889
+2,cataluna,tarragona,hotel 4 estrellas,62.18222222222222
+2,cataluna,tarragona,hotel 5 estrellas,78.53962606837607
+2,cataluna,tarragona,total,67.414
+2,comunidad de madrid,madrid,hotel 3 estrellas,69.77272727272727
+2,comunidad de madrid,madrid,hotel 4 estrellas,75.47757575757575
+2,comunidad de madrid,madrid,hotel 5 estrellas,79.45541666666666
+2,comunidad de madrid,madrid,total,73.8669696969697
+2,comunidad foral de navarra,navarra,hotel 3 estrellas,79.104
+2,comunidad foral de navarra,navarra,hotel 4 estrellas,90.10857142857142
+2,comunidad foral de navarra,navarra,hotel 5 estrellas,89.52999999999999
+2,comunidad foral de navarra,navarra,total,86.43130434782609
+2,comunitat valenciana,alicante/alacant,hotel 3 estrellas,67.232
+2,comunitat valenciana,alicante/alacant,hotel 4 estrellas,65.73545454545454
+2,comunitat valenciana,alicante/alacant,hotel 5 estrellas,84.98333333333333
+2,comunitat valenciana,alicante/alacant,total,67.0709090909091
+2,comunitat valenciana,castellon/castello,hotel 3 estrellas,70.76444444444445
+2,comunitat valenciana,castellon/castello,hotel 4 estrellas,80.36875
+2,comunitat valenciana,castellon/castello,hotel 5 estrellas,77.37766666666667
+2,comunitat valenciana,castellon/castello,total,74.62166666666667
+2,comunitat valenciana,valencia/valencia,hotel 3 estrellas,75.09400000000001
+2,comunitat valenciana,valencia/valencia,hotel 4 estrellas,75.01785714285714
+2,comunitat valenciana,valencia/valencia,hotel 5 estrellas,69.772
+2,comunitat valenciana,valencia/valencia,total,74.97838709677418
+2,extremadura,badajoz,hotel 3 estrellas,57.492
+2,extremadura,badajoz,hotel 4 estrellas,69.59200000000001
+2,extremadura,badajoz,hotel 5 estrellas,80.038
+2,extremadura,badajoz,total,66.38368421052631
+2,extremadura,caceres,hotel 3 estrellas,69.05071428571429
+2,extremadura,caceres,hotel 4 estrellas,86.002
+2,extremadura,caceres,hotel 5 estrellas,94.4588888888889
+2,extremadura,caceres,total,84.20736842105264
+2,galicia,a coruna,hotel 3 estrellas,84.2647619047619
+2,galicia,a coruna,hotel 4 estrellas,79.31842105263158
+2,galicia,a coruna,hotel 5 estrellas,88.78
+2,galicia,a coruna,total,86.29041666666666
+2,galicia,lugo,hotel 3 estrellas,83.48833333333333
+2,galicia,lugo,hotel 4 estrellas,82.66875
+2,galicia,lugo,hotel 5 estrellas,90.19333333333333
+2,galicia,lugo,total,79.5675
+2,galicia,ourense,hotel 3 estrellas,62.20000000000001
+2,galicia,ourense,hotel 4 estrellas,77.19666666666666
+2,galicia,ourense,hotel 5 estrellas,90.19333333333333
+2,galicia,ourense,total,73.05666666666667
+2,galicia,pontevedra,hotel 3 estrellas,68.03666666666666
+2,galicia,pontevedra,hotel 4 estrellas,84.22538461538463
+2,galicia,pontevedra,hotel 5 estrellas,91.60666666666667
+2,galicia,pontevedra,total,82.27681818181817
+2,illes balears,illes balears,hotel 3 estrellas,75.10791666666667
+2,illes balears,illes balears,hotel 4 estrellas,78.87566666666666
+2,illes balears,illes balears,hotel 5 estrellas,86.22117647058823
+2,illes balears,illes balears,total,78.33
+2,la rioja,la rioja,hotel 3 estrellas,75.04454545454546
+2,la rioja,la rioja,hotel 4 estrellas,80.75571428571428
+2,la rioja,la rioja,hotel 5 estrellas,99.522
+2,la rioja,la rioja,total,82.24533333333333
+2,pais vasco,araba/alava,hotel 3 estrellas,73.56454545454545
+2,pais vasco,araba/alava,hotel 4 estrellas,78.61642857142859
+2,pais vasco,araba/alava,hotel 5 estrellas,70.32249999999999
+2,pais vasco,araba/alava,total,70.82166666666666
+2,pais vasco,bizkaia,hotel 3 estrellas,76.61086956521739
+2,pais vasco,bizkaia,hotel 4 estrellas,84.52807692307692
+2,pais vasco,bizkaia,hotel 5 estrellas,84.79249999999999
+2,pais vasco,bizkaia,total,83.40370370370371
+2,pais vasco,gipuzkoa,hotel 3 estrellas,85.36850000000001
+2,pais vasco,gipuzkoa,hotel 4 estrellas,88.23708333333333
+2,pais vasco,gipuzkoa,hotel 5 estrellas,92.84
+2,pais vasco,gipuzkoa,total,88.412
+2,principado de asturias,asturias,hotel 3 estrellas,80.61
+2,principado de asturias,asturias,hotel 4 estrellas,82.435
+2,principado de asturias,asturias,hotel 5 estrellas,87.19166666666666
+2,principado de asturias,asturias,total,80.86874999999999
+2,region de murcia,murcia,hotel 3 estrellas,72.83826086956522
+2,region de murcia,murcia,hotel 4 estrellas,70.87045454545455
+2,region de murcia,murcia,hotel 5 estrellas,57.31
+2,region de murcia,murcia,total,69.57896551724137
+3,andalucia,almeria,hotel 3 estrellas,69.43625
+3,andalucia,almeria,hotel 4 estrellas,65.75649999999999
+3,andalucia,almeria,hotel 5 estrellas,76.1016728988604
+3,andalucia,almeria,total,66.54695652173913
+3,andalucia,cadiz,hotel 3 estrellas,77.4248275862069
+3,andalucia,cadiz,hotel 4 estrellas,76.10249999999999
+3,andalucia,cadiz,hotel 5 estrellas,83.81666666666666
+3,andalucia,cadiz,total,78.44242424242424
+3,andalucia,cordoba,hotel 3 estrellas,81.66464285714287
+3,andalucia,cordoba,hotel 4 estrellas,79.81035714285714
+3,andalucia,cordoba,hotel 5 estrellas,69.701875
+3,andalucia,cordoba,total,80.5034375
+3,andalucia,granada,hotel 3 estrellas,73.77727272727273
+3,andalucia,granada,hotel 4 estrellas,75.48454545454547
+3,andalucia,granada,hotel 5 estrellas,75.75111111111111
+3,andalucia,granada,total,75.3739393939394
+3,andalucia,huelva,hotel 3 estrellas,60.38461538461539
+3,andalucia,huelva,hotel 4 estrellas,70.025625
+3,andalucia,huelva,hotel 5 estrellas,76.1016728988604
+3,andalucia,huelva,total,68.081
+3,andalucia,jaen,hotel 3 estrellas,71.30416666666666
+3,andalucia,jaen,hotel 4 estrellas,80.55499999999999
+3,andalucia,jaen,hotel 5 estrellas,64.36833333333333
+3,andalucia,jaen,total,76.93
+3,andalucia,malaga,hotel 3 estrellas,71.54393939393938
+3,andalucia,malaga,hotel 4 estrellas,73.4290909090909
+3,andalucia,malaga,hotel 5 estrellas,82.00038461538462
+3,andalucia,malaga,total,73.06363636363636
+3,andalucia,sevilla,hotel 3 estrellas,74.2290625
+3,andalucia,sevilla,hotel 4 estrellas,79.45515151515151
+3,andalucia,sevilla,hotel 5 estrellas,80.97166666666666
+3,andalucia,sevilla,total,77.2530303030303
+3,aragon,huesca,hotel 3 estrellas,74.367
+3,aragon,huesca,hotel 4 estrellas,73.83363636363637
+3,aragon,huesca,hotel 5 estrellas,81.06666666666668
+3,aragon,huesca,total,73.86923076923077
+3,aragon,teruel,hotel 3 estrellas,79.23846153846154
+3,aragon,teruel,hotel 4 estrellas,76.89166666666667
+3,aragon,teruel,hotel 5 estrellas,81.06666666666668
+3,aragon,teruel,total,83.60466666666666
+3,aragon,zaragoza,hotel 3 estrellas,73.53434782608696
+3,aragon,zaragoza,hotel 4 estrellas,71.49333333333333
+3,aragon,zaragoza,hotel 5 estrellas,81.06666666666668
+3,aragon,zaragoza,total,72.58583333333333
+3,canarias,las palmas,hotel 3 estrellas,65.47030303030303
+3,canarias,las palmas,hotel 4 estrellas,68.271875
+3,canarias,las palmas,hotel 5 estrellas,79.60206896551725
+3,canarias,las palmas,total,68.50545454545454
+3,canarias,santa cruz de tenerife,hotel 3 estrellas,59.03333333333333
+3,canarias,santa cruz de tenerife,hotel 4 estrellas,58.065625
+3,canarias,santa cruz de tenerife,hotel 5 estrellas,75.76190476190476
+3,canarias,santa cruz de tenerife,total,58.61909090909091
+3,cantabria,cantabria,hotel 3 estrellas,84.86090909090909
+3,cantabria,cantabria,hotel 4 estrellas,84.70333333333333
+3,cantabria,cantabria,hotel 5 estrellas,78.9675
+3,cantabria,cantabria,total,86.92304347826087
+3,castilla y leon,avila,hotel 3 estrellas,77.30571428571429
+3,castilla y leon,avila,hotel 4 estrellas,80.40823529411765
+3,castilla y leon,avila,hotel 5 estrellas,99.21666666666665
+3,castilla y leon,avila,total,82.1
+3,castilla y leon,burgos,hotel 3 estrellas,76.80499999999999
+3,castilla y leon,burgos,hotel 4 estrellas,85.50266666666667
+3,castilla y leon,burgos,hotel 5 estrellas,90.78333333333335
+3,castilla y leon,burgos,total,78.6468
+3,castilla y leon,leon,hotel 3 estrellas,84.65555555555555
+3,castilla y leon,leon,hotel 4 estrellas,71.37444444444445
+3,castilla y leon,leon,hotel 5 estrellas,29.47
+3,castilla y leon,leon,total,81.92521739130434
+3,castilla y leon,palencia,hotel 3 estrellas,74.54166666666667
+3,castilla y leon,palencia,hotel 4 estrellas,83.05166666666666
+3,castilla y leon,palencia,hotel 5 estrellas,82.42495798319328
+3,castilla y leon,palencia,total,74.89923076923077
+3,castilla y leon,salamanca,hotel 3 estrellas,73.2025
+3,castilla y leon,salamanca,hotel 4 estrellas,74.11
+3,castilla y leon,salamanca,hotel 5 estrellas,89.08470588235295
+3,castilla y leon,salamanca,total,76.77
+3,castilla y leon,segovia,hotel 3 estrellas,89.20882352941176
+3,castilla y leon,segovia,hotel 4 estrellas,79.90090909090908
+3,castilla y leon,segovia,hotel 5 estrellas,89.29833333333333
+3,castilla y leon,segovia,total,80.6886956521739
+3,castilla y leon,soria,hotel 3 estrellas,78.895
+3,castilla y leon,soria,hotel 4 estrellas,82.48666666666666
+3,castilla y leon,soria,hotel 5 estrellas,82.42495798319328
+3,castilla y leon,soria,total,80.81333333333333
+3,castilla y leon,valladolid,hotel 3 estrellas,79.59769230769231
+3,castilla y leon,valladolid,hotel 4 estrellas,75.8815
+3,castilla y leon,valladolid,hotel 5 estrellas,84.865
+3,castilla y leon,valladolid,total,74.65727272727273
+3,castilla y leon,zamora,hotel 3 estrellas,85.2825
+3,castilla y leon,zamora,hotel 4 estrellas,74.82
+3,castilla y leon,zamora,hotel 5 estrellas,94.25666666666666
+3,castilla y leon,zamora,total,80.59538461538462
+3,castilla-la mancha,albacete,hotel 3 estrellas,71.055
+3,castilla-la mancha,albacete,hotel 4 estrellas,66.03375
+3,castilla-la mancha,albacete,hotel 5 estrellas,93.74916666666667
+3,castilla-la mancha,albacete,total,63.785833333333336
+3,castilla-la mancha,ciudad real,hotel 3 estrellas,82.324
+3,castilla-la mancha,ciudad real,hotel 4 estrellas,68.07692307692308
+3,castilla-la mancha,ciudad real,hotel 5 estrellas,98.50333333333333
+3,castilla-la mancha,ciudad real,total,75.16842105263159
+3,castilla-la mancha,cuenca,hotel 3 estrellas,69.84166666666667
+3,castilla-la mancha,cuenca,hotel 4 estrellas,81.71857142857142
+3,castilla-la mancha,cuenca,hotel 5 estrellas,93.74916666666667
+3,castilla-la mancha,cuenca,total,76.178
+3,castilla-la mancha,guadalajara,hotel 3 estrellas,74.00166666666667
+3,castilla-la mancha,guadalajara,hotel 4 estrellas,76.94000000000001
+3,castilla-la mancha,guadalajara,hotel 5 estrellas,93.74916666666667
+3,castilla-la mancha,guadalajara,total,68.46000000000001
+3,castilla-la mancha,toledo,hotel 3 estrellas,70.40208333333334
+3,castilla-la mancha,toledo,hotel 4 estrellas,74.64956521739131
+3,castilla-la mancha,toledo,hotel 5 estrellas,88.995
+3,castilla-la mancha,toledo,total,74.81125
+3,cataluna,barcelona,hotel 3 estrellas,71.7660606060606
+3,cataluna,barcelona,hotel 4 estrellas,73.8330303030303
+3,cataluna,barcelona,hotel 5 estrellas,78.37964285714285
+3,cataluna,barcelona,total,73.22454545454545
+3,cataluna,girona,hotel 3 estrellas,82.77217391304347
+3,cataluna,girona,hotel 4 estrellas,74.09666666666666
+3,cataluna,girona,hotel 5 estrellas,79.63666666666667
+3,cataluna,girona,total,79.31428571428572
+3,cataluna,lleida,hotel 3 estrellas,87.985
+3,cataluna,lleida,hotel 4 estrellas,70.36384615384615
+3,cataluna,lleida,hotel 5 estrellas,78.4575
+3,cataluna,lleida,total,74.01444444444445
+3,cataluna,tarragona,hotel 3 estrellas,69.25909090909092
+3,cataluna,tarragona,hotel 4 estrellas,74.21315789473684
+3,cataluna,tarragona,hotel 5 estrellas,52.76000000000001
+3,cataluna,tarragona,total,72.43111111111111
+3,comunidad de madrid,madrid,hotel 3 estrellas,67.96636363636364
+3,comunidad de madrid,madrid,hotel 4 estrellas,76.54333333333332
+3,comunidad de madrid,madrid,hotel 5 estrellas,78.97791666666667
+3,comunidad de madrid,madrid,total,73.7609090909091
+3,comunidad foral de navarra,navarra,hotel 3 estrellas,73.70409090909091
+3,comunidad foral de navarra,navarra,hotel 4 estrellas,85.86619047619048
+3,comunidad foral de navarra,navarra,hotel 5 estrellas,84.28285714285714
+3,comunidad foral de navarra,navarra,total,81.14291666666666
+3,comunitat valenciana,alicante/alacant,hotel 3 estrellas,64.48515151515153
+3,comunitat valenciana,alicante/alacant,hotel 4 estrellas,71.5630303030303
+3,comunitat valenciana,alicante/alacant,hotel 5 estrellas,73.84272727272727
+3,comunitat valenciana,alicante/alacant,total,69.26727272727273
+3,comunitat valenciana,castellon/castello,hotel 3 estrellas,74.39526315789473
+3,comunitat valenciana,castellon/castello,hotel 4 estrellas,76.60058823529413
+3,comunitat valenciana,castellon/castello,hotel 5 estrellas,75.5085064935065
+3,comunitat valenciana,castellon/castello,total,76.4504347826087
+3,comunitat valenciana,valencia/valencia,hotel 3 estrellas,73.47714285714287
+3,comunitat valenciana,valencia/valencia,hotel 4 estrellas,70.87967741935483
+3,comunitat valenciana,valencia/valencia,hotel 5 estrellas,77.17428571428572
+3,comunitat valenciana,valencia/valencia,total,74.57727272727273
+3,extremadura,badajoz,hotel 3 estrellas,59.34090909090909
+3,extremadura,badajoz,hotel 4 estrellas,74.626875
+3,extremadura,badajoz,hotel 5 estrellas,86.84166666666665
+3,extremadura,badajoz,total,71.69818181818181
+3,extremadura,caceres,hotel 3 estrellas,69.40882352941176
+3,extremadura,caceres,hotel 4 estrellas,80.2895
+3,extremadura,caceres,hotel 5 estrellas,87.61666666666666
+3,extremadura,caceres,total,79.75095238095238
+3,galicia,a coruna,hotel 3 estrellas,87.52916666666665
+3,galicia,a coruna,hotel 4 estrellas,86.6095652173913
+3,galicia,a coruna,hotel 5 estrellas,84.12941176470588
+3,galicia,a coruna,total,87.31916666666666
+3,galicia,lugo,hotel 3 estrellas,79.14333333333333
+3,galicia,lugo,hotel 4 estrellas,89.22
+3,galicia,lugo,hotel 5 estrellas,89.95692810457516
+3,galicia,lugo,total,86.37
+3,galicia,ourense,hotel 3 estrellas,64.05
+3,galicia,ourense,hotel 4 estrellas,72.12666666666667
+3,galicia,ourense,hotel 5 estrellas,89.95692810457516
+3,galicia,ourense,total,69.05333333333333
+3,galicia,pontevedra,hotel 3 estrellas,77.71529411764706
+3,galicia,pontevedra,hotel 4 estrellas,82.08
+3,galicia,pontevedra,hotel 5 estrellas,95.78444444444443
+3,galicia,pontevedra,total,82.7525
+3,illes balears,illes balears,hotel 3 estrellas,80.11967741935484
+3,illes balears,illes balears,hotel 4 estrellas,76.27727272727273
+3,illes balears,illes balears,hotel 5 estrellas,87.1335
+3,illes balears,illes balears,total,78.59787878787878
+3,la rioja,la rioja,hotel 3 estrellas,82.05499999999999
+3,la rioja,la rioja,hotel 4 estrellas,74.89416666666666
+3,la rioja,la rioja,hotel 5 estrellas,79.11333333333333
+3,la rioja,la rioja,total,82.16421052631578
+3,pais vasco,araba/alava,hotel 3 estrellas,72.07090909090908
+3,pais vasco,araba/alava,hotel 4 estrellas,84.74705882352941
+3,pais vasco,araba/alava,hotel 5 estrellas,58.77333333333333
+3,pais vasco,araba/alava,total,77.747
+3,pais vasco,bizkaia,hotel 3 estrellas,78.18083333333333
+3,pais vasco,bizkaia,hotel 4 estrellas,87.25821428571429
+3,pais vasco,bizkaia,hotel 5 estrellas,84.2447619047619
+3,pais vasco,bizkaia,total,82.643125
+3,pais vasco,gipuzkoa,hotel 3 estrellas,84.70272727272727
+3,pais vasco,gipuzkoa,hotel 4 estrellas,88.41959999999999
+3,pais vasco,gipuzkoa,hotel 5 estrellas,88.9225
+3,pais vasco,gipuzkoa,total,87.61923076923077
+3,principado de asturias,asturias,hotel 3 estrellas,83.00875
+3,principado de asturias,asturias,hotel 4 estrellas,79.35782608695652
+3,principado de asturias,asturias,hotel 5 estrellas,91.48333333333333
+3,principado de asturias,asturias,total,83.236
+3,region de murcia,murcia,hotel 3 estrellas,79.33884615384615
+3,region de murcia,murcia,hotel 4 estrellas,71.25666666666667
+3,region de murcia,murcia,hotel 5 estrellas,78.0175
+3,region de murcia,murcia,total,75.0983870967742
+4,andalucia,almeria,hotel 3 estrellas,71.595625
+4,andalucia,almeria,hotel 4 estrellas,64.94217391304348
+4,andalucia,almeria,hotel 5 estrellas,74.57569775132275
+4,andalucia,almeria,total,65.40666666666667
+4,andalucia,cadiz,hotel 3 estrellas,75.82428571428571
+4,andalucia,cadiz,hotel 4 estrellas,77.66035714285715
+4,andalucia,cadiz,hotel 5 estrellas,83.3325
+4,andalucia,cadiz,total,77.2578787878788
+4,andalucia,cordoba,hotel 3 estrellas,76.0124
+4,andalucia,cordoba,hotel 4 estrellas,73.2168
+4,andalucia,cordoba,hotel 5 estrellas,87.4238888888889
+4,andalucia,cordoba,total,75.1571875
+4,andalucia,granada,hotel 3 estrellas,74.37969696969698
+4,andalucia,granada,hotel 4 estrellas,72.00212121212121
+4,andalucia,granada,hotel 5 estrellas,72.11809523809524
+4,andalucia,granada,total,73.3490909090909
+4,andalucia,huelva,hotel 3 estrellas,68.85285714285715
+4,andalucia,huelva,hotel 4 estrellas,73.32833333333333
+4,andalucia,huelva,hotel 5 estrellas,74.57569775132275
+4,andalucia,huelva,total,69.72047619047619
+4,andalucia,jaen,hotel 3 estrellas,81.95615384615385
+4,andalucia,jaen,hotel 4 estrellas,83.767
+4,andalucia,jaen,hotel 5 estrellas,53.586666666666666
+4,andalucia,jaen,total,80.2252380952381
+4,andalucia,malaga,hotel 3 estrellas,69.37363636363636
+4,andalucia,malaga,hotel 4 estrellas,74.47545454545455
+4,andalucia,malaga,hotel 5 estrellas,75.25928571428572
+4,andalucia,malaga,total,72.27787878787879
+4,andalucia,sevilla,hotel 3 estrellas,67.13677419354838
+4,andalucia,sevilla,hotel 4 estrellas,75.3760606060606
+4,andalucia,sevilla,hotel 5 estrellas,75.73375
+4,andalucia,sevilla,total,73.0360606060606
+4,aragon,huesca,hotel 3 estrellas,78.37461538461538
+4,aragon,huesca,hotel 4 estrellas,76.12416666666667
+4,aragon,huesca,hotel 5 estrellas,84.28999999999999
+4,aragon,huesca,total,78.3075
+4,aragon,teruel,hotel 3 estrellas,69.52666666666667
+4,aragon,teruel,hotel 4 estrellas,79.76384615384616
+4,aragon,teruel,hotel 5 estrellas,84.28999999999999
+4,aragon,teruel,total,73.99333333333334
+4,aragon,zaragoza,hotel 3 estrellas,70.67347826086957
+4,aragon,zaragoza,hotel 4 estrellas,73.22125
+4,aragon,zaragoza,hotel 5 estrellas,84.28999999999999
+4,aragon,zaragoza,total,71.51416666666667
+4,canarias,las palmas,hotel 3 estrellas,67.93606060606061
+4,canarias,las palmas,hotel 4 estrellas,67.0848484848485
+4,canarias,las palmas,hotel 5 estrellas,76.88708333333334
+4,canarias,las palmas,total,68.4778787878788
+4,canarias,santa cruz de tenerife,hotel 3 estrellas,66.13375
+4,canarias,santa cruz de tenerife,hotel 4 estrellas,62.04484848484849
+4,canarias,santa cruz de tenerife,hotel 5 estrellas,75.62095238095237
+4,canarias,santa cruz de tenerife,total,64.92363636363636
+4,cantabria,cantabria,hotel 3 estrellas,85.51041666666667
+4,cantabria,cantabria,hotel 4 estrellas,87.20041666666667
+4,cantabria,cantabria,hotel 5 estrellas,96.08142857142856
+4,cantabria,cantabria,total,86.69875
+4,castilla y leon,avila,hotel 3 estrellas,83.45666666666666
+4,castilla y leon,avila,hotel 4 estrellas,80.33571428571429
+4,castilla y leon,avila,hotel 5 estrellas,99.0
+4,castilla y leon,avila,total,82.5404347826087
+4,castilla y leon,burgos,hotel 3 estrellas,76.50538461538461
+4,castilla y leon,burgos,hotel 4 estrellas,80.11833333333334
+4,castilla y leon,burgos,hotel 5 estrellas,88.57333333333334
+4,castilla y leon,burgos,total,77.60925925925925
+4,castilla y leon,leon,hotel 3 estrellas,84.40791666666667
+4,castilla y leon,leon,hotel 4 estrellas,87.43833333333333
+4,castilla y leon,leon,hotel 5 estrellas,10.0
+4,castilla y leon,leon,total,85.19041666666666
+4,castilla y leon,palencia,hotel 3 estrellas,71.325
+4,castilla y leon,palencia,hotel 4 estrellas,73.741875
+4,castilla y leon,palencia,hotel 5 estrellas,76.83316666666667
+4,castilla y leon,palencia,total,71.35611111111112
+4,castilla y leon,salamanca,hotel 3 estrellas,78.54583333333333
+4,castilla y leon,salamanca,hotel 4 estrellas,69.74521739130435
+4,castilla y leon,salamanca,hotel 5 estrellas,82.38550000000001
+4,castilla y leon,salamanca,total,77.12958333333334
+4,castilla y leon,segovia,hotel 3 estrellas,82.814
+4,castilla y leon,segovia,hotel 4 estrellas,70.97722222222222
+4,castilla y leon,segovia,hotel 5 estrellas,84.06666666666668
+4,castilla y leon,segovia,total,76.45791666666666
+4,castilla y leon,soria,hotel 3 estrellas,83.17714285714285
+4,castilla y leon,soria,hotel 4 estrellas,80.73428571428572
+4,castilla y leon,soria,hotel 5 estrellas,76.83316666666667
+4,castilla y leon,soria,total,78.87642857142858
+4,castilla y leon,valladolid,hotel 3 estrellas,58.31153846153846
+4,castilla y leon,valladolid,hotel 4 estrellas,67.38047619047619
+4,castilla y leon,valladolid,hotel 5 estrellas,85.51166666666666
+4,castilla y leon,valladolid,total,70.56304347826087
+4,castilla y leon,zamora,hotel 3 estrellas,80.81466666666667
+4,castilla y leon,zamora,hotel 4 estrellas,73.68
+4,castilla y leon,zamora,hotel 5 estrellas,88.295
+4,castilla y leon,zamora,total,73.22263157894737
+4,castilla-la mancha,albacete,hotel 3 estrellas,67.62636363636364
+4,castilla-la mancha,albacete,hotel 4 estrellas,75.48375
+4,castilla-la mancha,albacete,hotel 5 estrellas,85.98166666666665
+4,castilla-la mancha,albacete,total,60.19133333333333
+4,castilla-la mancha,ciudad real,hotel 3 estrellas,80.17375
+4,castilla-la mancha,ciudad real,hotel 4 estrellas,66.705625
+4,castilla-la mancha,ciudad real,hotel 5 estrellas,84.25
+4,castilla-la mancha,ciudad real,total,74.25285714285714
+4,castilla-la mancha,cuenca,hotel 3 estrellas,57.487142857142864
+4,castilla-la mancha,cuenca,hotel 4 estrellas,74.91545454545454
+4,castilla-la mancha,cuenca,hotel 5 estrellas,85.98166666666665
+4,castilla-la mancha,cuenca,total,71.059375
+4,castilla-la mancha,guadalajara,hotel 3 estrellas,77.77833333333334
+4,castilla-la mancha,guadalajara,hotel 4 estrellas,68.69125
+4,castilla-la mancha,guadalajara,hotel 5 estrellas,85.98166666666665
+4,castilla-la mancha,guadalajara,total,74.21307692307693
+4,castilla-la mancha,toledo,hotel 3 estrellas,69.99173913043478
+4,castilla-la mancha,toledo,hotel 4 estrellas,71.63952380952381
+4,castilla-la mancha,toledo,hotel 5 estrellas,87.71333333333332
+4,castilla-la mancha,toledo,total,69.4056
+4,cataluna,barcelona,hotel 3 estrellas,69.34727272727272
+4,cataluna,barcelona,hotel 4 estrellas,71.86454545454546
+4,cataluna,barcelona,hotel 5 estrellas,79.56607142857142
+4,cataluna,barcelona,total,71.36727272727272
+4,cataluna,girona,hotel 3 estrellas,70.06214285714286
+4,cataluna,girona,hotel 4 estrellas,72.48766666666667
+4,cataluna,girona,hotel 5 estrellas,83.03444444444443
+4,cataluna,girona,total,72.8753125
+4,cataluna,lleida,hotel 3 estrellas,85.03583333333333
+4,cataluna,lleida,hotel 4 estrellas,69.62733333333334
+4,cataluna,lleida,hotel 5 estrellas,82.37166666666667
+4,cataluna,lleida,total,78.36095238095238
+4,cataluna,tarragona,hotel 3 estrellas,64.64038461538462
+4,cataluna,tarragona,hotel 4 estrellas,64.6588
+4,cataluna,tarragona,hotel 5 estrellas,56.61
+4,cataluna,tarragona,total,64.69103448275862
+4,comunidad de madrid,madrid,hotel 3 estrellas,65.40060606060605
+4,comunidad de madrid,madrid,hotel 4 estrellas,75.11575757575758
+4,comunidad de madrid,madrid,hotel 5 estrellas,73.8012
+4,comunidad de madrid,madrid,total,71.51181818181817
+4,comunidad foral de navarra,navarra,hotel 3 estrellas,79.78260869565217
+4,comunidad foral de navarra,navarra,hotel 4 estrellas,82.5504347826087
+4,comunidad foral de navarra,navarra,hotel 5 estrellas,85.18142857142857
+4,comunidad foral de navarra,navarra,total,80.63423076923075
+4,comunitat valenciana,alicante/alacant,hotel 3 estrellas,64.5078125
+4,comunitat valenciana,alicante/alacant,hotel 4 estrellas,73.68363636363637
+4,comunitat valenciana,alicante/alacant,hotel 5 estrellas,73.17583333333333
+4,comunitat valenciana,alicante/alacant,total,68.35454545454544
+4,comunitat valenciana,castellon/castello,hotel 3 estrellas,71.06555555555556
+4,comunitat valenciana,castellon/castello,hotel 4 estrellas,75.9011111111111
+4,comunitat valenciana,castellon/castello,hotel 5 estrellas,77.39315476190475
+4,comunitat valenciana,castellon/castello,total,73.03416666666666
+4,comunitat valenciana,valencia/valencia,hotel 3 estrellas,69.59333333333333
+4,comunitat valenciana,valencia/valencia,hotel 4 estrellas,72.2921875
+4,comunitat valenciana,valencia/valencia,hotel 5 estrellas,81.61047619047619
+4,comunitat valenciana,valencia/valencia,total,71.77121212121212
+4,extremadura,badajoz,hotel 3 estrellas,48.07692307692308
+4,extremadura,badajoz,hotel 4 estrellas,70.80684210526316
+4,extremadura,badajoz,hotel 5 estrellas,81.55545454545455
+4,extremadura,badajoz,total,64.2804347826087
+4,extremadura,caceres,hotel 3 estrellas,70.60666666666667
+4,extremadura,caceres,hotel 4 estrellas,74.80958333333334
+4,extremadura,caceres,hotel 5 estrellas,93.58727272727273
+4,extremadura,caceres,total,78.20583333333333
+4,galicia,a coruna,hotel 3 estrellas,83.85791666666667
+4,galicia,a coruna,hotel 4 estrellas,82.71541666666667
+4,galicia,a coruna,hotel 5 estrellas,88.80608695652174
+4,galicia,a coruna,total,83.41461538461537
+4,galicia,lugo,hotel 3 estrellas,77.70333333333333
+4,galicia,lugo,hotel 4 estrellas,87.3364705882353
+4,galicia,lugo,hotel 5 estrellas,98.65
+4,galicia,lugo,total,86.22695652173913
+4,galicia,ourense,hotel 3 estrellas,60.29333333333333
+4,galicia,ourense,hotel 4 estrellas,86.03666666666668
+4,galicia,ourense,hotel 5 estrellas,89.89869565217391
+4,galicia,ourense,total,78.34666666666666
+4,galicia,pontevedra,hotel 3 estrellas,73.90826086956523
+4,galicia,pontevedra,hotel 4 estrellas,78.72208333333333
+4,galicia,pontevedra,hotel 5 estrellas,82.24
+4,galicia,pontevedra,total,78.07083333333334
+4,illes balears,illes balears,hotel 3 estrellas,71.36969696969696
+4,illes balears,illes balears,hotel 4 estrellas,79.22454545454545
+4,illes balears,illes balears,hotel 5 estrellas,81.2548
+4,illes balears,illes balears,total,76.29575757575758
+4,la rioja,la rioja,hotel 3 estrellas,80.3078947368421
+4,la rioja,la rioja,hotel 4 estrellas,75.17800000000001
+4,la rioja,la rioja,hotel 5 estrellas,98.5175
+4,la rioja,la rioja,total,81.71695652173914
+4,pais vasco,araba/alava,hotel 3 estrellas,74.0576923076923
+4,pais vasco,araba/alava,hotel 4 estrellas,84.39
+4,pais vasco,araba/alava,hotel 5 estrellas,46.470000000000006
+4,pais vasco,araba/alava,total,81.13857142857144
+4,pais vasco,bizkaia,hotel 3 estrellas,74.8572
+4,pais vasco,bizkaia,hotel 4 estrellas,84.92999999999999
+4,pais vasco,bizkaia,hotel 5 estrellas,76.7095652173913
+4,pais vasco,bizkaia,total,81.3551515151515
+4,pais vasco,gipuzkoa,hotel 3 estrellas,78.64583333333333
+4,pais vasco,gipuzkoa,hotel 4 estrellas,84.99461538461539
+4,pais vasco,gipuzkoa,hotel 5 estrellas,88.8875
+4,pais vasco,gipuzkoa,total,83.76285714285714
+4,principado de asturias,asturias,hotel 3 estrellas,84.52875
+4,principado de asturias,asturias,hotel 4 estrellas,79.93708333333333
+4,principado de asturias,asturias,hotel 5 estrellas,88.6
+4,principado de asturias,asturias,total,83.20125
+4,region de murcia,murcia,hotel 3 estrellas,75.06833333333334
+4,region de murcia,murcia,hotel 4 estrellas,72.90678571428572
+4,region de murcia,murcia,hotel 5 estrellas,48.330000000000005
+4,region de murcia,murcia,total,73.02967741935484
+5,andalucia,almeria,hotel 3 estrellas,74.29473684210525
+5,andalucia,almeria,hotel 4 estrellas,73.61807692307693
+5,andalucia,almeria,hotel 5 estrellas,72.795
+5,andalucia,almeria,total,73.53423076923077
+5,andalucia,cadiz,hotel 3 estrellas,75.64407407407408
+5,andalucia,cadiz,hotel 4 estrellas,75.91103448275862
+5,andalucia,cadiz,hotel 5 estrellas,89.5
+5,andalucia,cadiz,total,76.2440625
+5,andalucia,cordoba,hotel 3 estrellas,69.61708333333333
+5,andalucia,cordoba,hotel 4 estrellas,70.6628
+5,andalucia,cordoba,hotel 5 estrellas,81.93062499999999
+5,andalucia,cordoba,total,72.17399999999999
+5,andalucia,granada,hotel 3 estrellas,76.91636363636363
+5,andalucia,granada,hotel 4 estrellas,76.57645161290323
+5,andalucia,granada,hotel 5 estrellas,75.11444444444444
+5,andalucia,granada,total,76.95909090909092
+5,andalucia,huelva,hotel 3 estrellas,69.99722222222222
+5,andalucia,huelva,hotel 4 estrellas,69.15222222222222
+5,andalucia,huelva,hotel 5 estrellas,76.7001951058201
+5,andalucia,huelva,total,72.51727272727273
+5,andalucia,jaen,hotel 3 estrellas,75.714
+5,andalucia,jaen,hotel 4 estrellas,67.18714285714286
+5,andalucia,jaen,hotel 5 estrellas,59.97833333333333
+5,andalucia,jaen,total,70.22260869565217
+5,andalucia,malaga,hotel 3 estrellas,66.5969696969697
+5,andalucia,malaga,hotel 4 estrellas,71.7439393939394
+5,andalucia,malaga,hotel 5 estrellas,76.89296296296297
+5,andalucia,malaga,total,69.75666666666666
+5,andalucia,sevilla,hotel 3 estrellas,67.81806451612904
+5,andalucia,sevilla,hotel 4 estrellas,74.7365625
+5,andalucia,sevilla,hotel 5 estrellas,80.69
+5,andalucia,sevilla,total,73.89515151515151
+5,aragon,huesca,hotel 3 estrellas,78.88058823529411
+5,aragon,huesca,hotel 4 estrellas,77.17642857142857
+5,aragon,huesca,hotel 5 estrellas,76.361
+5,aragon,huesca,total,79.625
+5,aragon,teruel,hotel 3 estrellas,84.12294117647059
+5,aragon,teruel,hotel 4 estrellas,70.54357142857143
+5,aragon,teruel,hotel 5 estrellas,76.361
+5,aragon,teruel,total,75.01190476190476
+5,aragon,zaragoza,hotel 3 estrellas,77.22083333333333
+5,aragon,zaragoza,hotel 4 estrellas,71.88625
+5,aragon,zaragoza,hotel 5 estrellas,76.361
+5,aragon,zaragoza,total,76.618
+5,canarias,las palmas,hotel 3 estrellas,67.901875
+5,canarias,las palmas,hotel 4 estrellas,73.96193548387097
+5,canarias,las palmas,hotel 5 estrellas,80.12714285714286
+5,canarias,las palmas,total,72.7218181818182
+5,canarias,santa cruz de tenerife,hotel 3 estrellas,65.5924
+5,canarias,santa cruz de tenerife,hotel 4 estrellas,63.156400000000005
+5,canarias,santa cruz de tenerife,hotel 5 estrellas,83.32619047619048
+5,canarias,santa cruz de tenerife,total,69.1371875
+5,cantabria,cantabria,hotel 3 estrellas,82.08208333333333
+5,cantabria,cantabria,hotel 4 estrellas,85.23
+5,cantabria,cantabria,hotel 5 estrellas,90.95666666666666
+5,cantabria,cantabria,total,83.86615384615385
+5,castilla y leon,avila,hotel 3 estrellas,75.1809090909091
+5,castilla y leon,avila,hotel 4 estrellas,75.28956521739131
+5,castilla y leon,avila,hotel 5 estrellas,98.97200000000001
+5,castilla y leon,avila,total,78.63041666666666
+5,castilla y leon,burgos,hotel 3 estrellas,75.26384615384615
+5,castilla y leon,burgos,hotel 4 estrellas,81.33631578947367
+5,castilla y leon,burgos,hotel 5 estrellas,65.89
+5,castilla y leon,burgos,total,75.57571428571428
+5,castilla y leon,leon,hotel 3 estrellas,78.23166666666667
+5,castilla y leon,leon,hotel 4 estrellas,79.2195652173913
+5,castilla y leon,leon,hotel 5 estrellas,92.81
+5,castilla y leon,leon,total,80.61192307692308
+5,castilla y leon,palencia,hotel 3 estrellas,83.97615384615385
+5,castilla y leon,palencia,hotel 4 estrellas,72.76052631578948
+5,castilla y leon,palencia,hotel 5 estrellas,83.70250510204082
+5,castilla y leon,palencia,total,78.6995
+5,castilla y leon,salamanca,hotel 3 estrellas,77.15916666666666
+5,castilla y leon,salamanca,hotel 4 estrellas,70.70791666666666
+5,castilla y leon,salamanca,hotel 5 estrellas,87.20523809523809
+5,castilla y leon,salamanca,total,76.19208333333333
+5,castilla y leon,segovia,hotel 3 estrellas,82.30869565217391
+5,castilla y leon,segovia,hotel 4 estrellas,78.203
+5,castilla y leon,segovia,hotel 5 estrellas,87.71125
+5,castilla y leon,segovia,total,79.52625
+5,castilla y leon,soria,hotel 3 estrellas,68.82727272727273
+5,castilla y leon,soria,hotel 4 estrellas,90.14181818181818
+5,castilla y leon,soria,hotel 5 estrellas,83.70250510204082
+5,castilla y leon,soria,total,81.66499999999999
+5,castilla y leon,valladolid,hotel 3 estrellas,75.03
+5,castilla y leon,valladolid,hotel 4 estrellas,74.37625
+5,castilla y leon,valladolid,hotel 5 estrellas,80.33571428571429
+5,castilla y leon,valladolid,total,74.75875
+5,castilla y leon,zamora,hotel 3 estrellas,83.86315789473684
+5,castilla y leon,zamora,hotel 4 estrellas,73.96000000000001
+5,castilla y leon,zamora,hotel 5 estrellas,72.99333333333333
+5,castilla y leon,zamora,total,81.41095238095238
+5,castilla-la mancha,albacete,hotel 3 estrellas,71.505
+5,castilla-la mancha,albacete,hotel 4 estrellas,73.23785714285714
+5,castilla-la mancha,albacete,hotel 5 estrellas,89.89083333333333
+5,castilla-la mancha,albacete,total,70.47133333333333
+5,castilla-la mancha,ciudad real,hotel 3 estrellas,86.22357142857143
+5,castilla-la mancha,ciudad real,hotel 4 estrellas,71.5685
+5,castilla-la mancha,ciudad real,hotel 5 estrellas,100.0
+5,castilla-la mancha,ciudad real,total,78.87227272727273
+5,castilla-la mancha,cuenca,hotel 3 estrellas,54.775
+5,castilla-la mancha,cuenca,hotel 4 estrellas,74.93
+5,castilla-la mancha,cuenca,hotel 5 estrellas,89.89083333333333
+5,castilla-la mancha,cuenca,total,72.10058823529413
+5,castilla-la mancha,guadalajara,hotel 3 estrellas,70.44166666666668
+5,castilla-la mancha,guadalajara,hotel 4 estrellas,69.042
+5,castilla-la mancha,guadalajara,hotel 5 estrellas,89.89083333333333
+5,castilla-la mancha,guadalajara,total,78.37866666666667
+5,castilla-la mancha,toledo,hotel 3 estrellas,59.06625
+5,castilla-la mancha,toledo,hotel 4 estrellas,79.29695652173913
+5,castilla-la mancha,toledo,hotel 5 estrellas,79.78166666666667
+5,castilla-la mancha,toledo,total,69.48208333333334
+5,cataluna,barcelona,hotel 3 estrellas,66.79181818181819
+5,cataluna,barcelona,hotel 4 estrellas,69.6360606060606
+5,cataluna,barcelona,hotel 5 estrellas,70.73344827586207
+5,cataluna,barcelona,total,68.63151515151516
+5,cataluna,girona,hotel 3 estrellas,72.50785714285715
+5,cataluna,girona,hotel 4 estrellas,73.55645161290323
+5,cataluna,girona,hotel 5 estrellas,73.726
+5,cataluna,girona,total,72.83393939393939
+5,cataluna,lleida,hotel 3 estrellas,81.51642857142858
+5,cataluna,lleida,hotel 4 estrellas,65.26538461538462
+5,cataluna,lleida,hotel 5 estrellas,76.384
+5,cataluna,lleida,total,72.748
+5,cataluna,tarragona,hotel 3 estrellas,62.79857142857143
+5,cataluna,tarragona,hotel 4 estrellas,65.842
+5,cataluna,tarragona,hotel 5 estrellas,57.3375
+5,cataluna,tarragona,total,66.69225806451612
+5,comunidad de madrid,madrid,hotel 3 estrellas,62.11030303030303
+5,comunidad de madrid,madrid,hotel 4 estrellas,73.13515151515152
+5,comunidad de madrid,madrid,hotel 5 estrellas,73.92
+5,comunidad de madrid,madrid,total,68.95454545454545
+5,comunidad foral de navarra,navarra,hotel 3 estrellas,69.93695652173913
+5,comunidad foral de navarra,navarra,hotel 4 estrellas,82.60458333333334
+5,comunidad foral de navarra,navarra,hotel 5 estrellas,79.041
+5,comunidad foral de navarra,navarra,total,77.23928571428571
+5,comunitat valenciana,alicante/alacant,hotel 3 estrellas,64.49272727272728
+5,comunitat valenciana,alicante/alacant,hotel 4 estrellas,67.480625
+5,comunitat valenciana,alicante/alacant,hotel 5 estrellas,82.87384615384615
+5,comunitat valenciana,alicante/alacant,total,67.30454545454546
+5,comunitat valenciana,castellon/castello,hotel 3 estrellas,81.72666666666666
+5,comunitat valenciana,castellon/castello,hotel 4 estrellas,77.4257894736842
+5,comunitat valenciana,castellon/castello,hotel 5 estrellas,79.2907326007326
+5,comunitat valenciana,castellon/castello,total,77.6116
+5,comunitat valenciana,valencia/valencia,hotel 3 estrellas,69.19800000000001
+5,comunitat valenciana,valencia/valencia,hotel 4 estrellas,72.5203125
+5,comunitat valenciana,valencia/valencia,hotel 5 estrellas,75.70761904761905
+5,comunitat valenciana,valencia/valencia,total,71.6069696969697
+5,extremadura,badajoz,hotel 3 estrellas,58.485625
+5,extremadura,badajoz,hotel 4 estrellas,65.39260869565217
+5,extremadura,badajoz,hotel 5 estrellas,77.76866666666666
+5,extremadura,badajoz,total,66.4386956521739
+5,extremadura,caceres,hotel 3 estrellas,74.16578947368421
+5,extremadura,caceres,hotel 4 estrellas,82.04428571428572
+5,extremadura,caceres,hotel 5 estrellas,92.812
+5,extremadura,caceres,total,79.85041666666667
+5,galicia,a coruna,hotel 3 estrellas,77.93962962962962
+5,galicia,a coruna,hotel 4 estrellas,78.56041666666667
+5,galicia,a coruna,hotel 5 estrellas,74.9213043478261
+5,galicia,a coruna,total,78.1355172413793
+5,galicia,lugo,hotel 3 estrellas,81.52133333333333
+5,galicia,lugo,hotel 4 estrellas,72.52826086956522
+5,galicia,lugo,hotel 5 estrellas,100.0
+5,galicia,lugo,total,76.32708333333333
+5,galicia,ourense,hotel 3 estrellas,49.23
+5,galicia,ourense,hotel 4 estrellas,79.434
+5,galicia,ourense,hotel 5 estrellas,84.58310144927536
+5,galicia,ourense,total,79.71166666666666
+5,galicia,pontevedra,hotel 3 estrellas,68.65625
+5,galicia,pontevedra,hotel 4 estrellas,76.11291666666666
+5,galicia,pontevedra,hotel 5 estrellas,78.828
+5,galicia,pontevedra,total,73.70074074074074
+5,illes balears,illes balears,hotel 3 estrellas,69.27333333333333
+5,illes balears,illes balears,hotel 4 estrellas,76.00969696969698
+5,illes balears,illes balears,hotel 5 estrellas,78.4634375
+5,illes balears,illes balears,total,73.24060606060607
+5,la rioja,la rioja,hotel 3 estrellas,80.4905
+5,la rioja,la rioja,hotel 4 estrellas,69.41235294117647
+5,la rioja,la rioja,hotel 5 estrellas,83.42333333333333
+5,la rioja,la rioja,total,77.3875
+5,pais vasco,araba/alava,hotel 3 estrellas,75.55352941176471
+5,pais vasco,araba/alava,hotel 4 estrellas,78.26736842105262
+5,pais vasco,araba/alava,hotel 5 estrellas,72.19333333333333
+5,pais vasco,araba/alava,total,73.40809523809523
+5,pais vasco,bizkaia,hotel 3 estrellas,66.10230769230769
+5,pais vasco,bizkaia,hotel 4 estrellas,82.068
+5,pais vasco,bizkaia,hotel 5 estrellas,75.46
+5,pais vasco,bizkaia,total,78.22878787878788
+5,pais vasco,gipuzkoa,hotel 3 estrellas,75.76782608695653
+5,pais vasco,gipuzkoa,hotel 4 estrellas,75.84344827586207
+5,pais vasco,gipuzkoa,hotel 5 estrellas,94.56333333333333
+5,pais vasco,gipuzkoa,total,75.084375
+5,principado de asturias,asturias,hotel 3 estrellas,85.60222222222222
+5,principado de asturias,asturias,hotel 4 estrellas,79.89791666666666
+5,principado de asturias,asturias,hotel 5 estrellas,87.64307692307693
+5,principado de asturias,asturias,total,83.55551724137932
+5,region de murcia,murcia,hotel 3 estrellas,71.825
+5,region de murcia,murcia,hotel 4 estrellas,71.8188
+5,region de murcia,murcia,hotel 5 estrellas,59.08888888888888
+5,region de murcia,murcia,total,72.13645161290323
+6,andalucia,almeria,hotel 3 estrellas,70.49789473684211
+6,andalucia,almeria,hotel 4 estrellas,60.28458333333333
+6,andalucia,almeria,hotel 5 estrellas,39.427499999999995
+6,andalucia,almeria,total,62.96041666666667
+6,andalucia,cadiz,hotel 3 estrellas,75.15592592592593
+6,andalucia,cadiz,hotel 4 estrellas,74.3964
+6,andalucia,cadiz,hotel 5 estrellas,90.02
+6,andalucia,cadiz,total,75.82300000000001
+6,andalucia,cordoba,hotel 3 estrellas,85.80583333333334
+6,andalucia,cordoba,hotel 4 estrellas,84.46124999999999
+6,andalucia,cordoba,hotel 5 estrellas,80.418125
+6,andalucia,cordoba,total,85.0068
+6,andalucia,granada,hotel 3 estrellas,78.97483870967741
+6,andalucia,granada,hotel 4 estrellas,76.76037037037038
+6,andalucia,granada,hotel 5 estrellas,79.90666666666667
+6,andalucia,granada,total,78.53666666666666
+6,andalucia,huelva,hotel 3 estrellas,73.45833333333333
+6,andalucia,huelva,hotel 4 estrellas,70.5035294117647
+6,andalucia,huelva,hotel 5 estrellas,73.05103214285714
+6,andalucia,huelva,total,68.31947368421052
+6,andalucia,jaen,hotel 3 estrellas,68.75214285714286
+6,andalucia,jaen,hotel 4 estrellas,66.374375
+6,andalucia,jaen,hotel 5 estrellas,65.11833333333333
+6,andalucia,jaen,total,70.499
+6,andalucia,malaga,hotel 3 estrellas,69.26242424242423
+6,andalucia,malaga,hotel 4 estrellas,69.34757575757575
+6,andalucia,malaga,hotel 5 estrellas,70.8716
+6,andalucia,malaga,total,69.64666666666668
+6,andalucia,sevilla,hotel 3 estrellas,73.95964285714285
+6,andalucia,sevilla,hotel 4 estrellas,82.12677419354839
+6,andalucia,sevilla,hotel 5 estrellas,85.59500000000001
+6,andalucia,sevilla,total,79.14757575757575
+6,aragon,huesca,hotel 3 estrellas,77.55545454545455
+6,aragon,huesca,hotel 4 estrellas,74.03
+6,aragon,huesca,hotel 5 estrellas,86.456
+6,aragon,huesca,total,75.11375
+6,aragon,teruel,hotel 3 estrellas,80.36357142857142
+6,aragon,teruel,hotel 4 estrellas,77.14714285714285
+6,aragon,teruel,hotel 5 estrellas,86.456
+6,aragon,teruel,total,74.16761904761904
+6,aragon,zaragoza,hotel 3 estrellas,76.42875
+6,aragon,zaragoza,hotel 4 estrellas,76.76916666666666
+6,aragon,zaragoza,hotel 5 estrellas,86.456
+6,aragon,zaragoza,total,77.04291666666667
+6,canarias,las palmas,hotel 3 estrellas,68.24321428571429
+6,canarias,las palmas,hotel 4 estrellas,71.04161290322581
+6,canarias,las palmas,hotel 5 estrellas,85.51363636363637
+6,canarias,las palmas,total,70.21575757575758
+6,canarias,santa cruz de tenerife,hotel 3 estrellas,59.62875
+6,canarias,santa cruz de tenerife,hotel 4 estrellas,64.15791666666667
+6,canarias,santa cruz de tenerife,hotel 5 estrellas,83.46
+6,canarias,santa cruz de tenerife,total,67.62433333333334
+6,cantabria,cantabria,hotel 3 estrellas,80.02041666666666
+6,cantabria,cantabria,hotel 4 estrellas,82.21541666666667
+6,cantabria,cantabria,hotel 5 estrellas,85.34857142857143
+6,cantabria,cantabria,total,81.426
+6,castilla y leon,avila,hotel 3 estrellas,83.58111111111111
+6,castilla y leon,avila,hotel 4 estrellas,74.97818181818182
+6,castilla y leon,avila,hotel 5 estrellas,82.26599999999999
+6,castilla y leon,avila,total,75.73625
+6,castilla y leon,burgos,hotel 3 estrellas,70.0436
+6,castilla y leon,burgos,hotel 4 estrellas,77.45333333333333
+6,castilla y leon,burgos,hotel 5 estrellas,76.185
+6,castilla y leon,burgos,total,73.22518518518518
+6,castilla y leon,leon,hotel 3 estrellas,81.21333333333332
+6,castilla y leon,leon,hotel 4 estrellas,73.325
+6,castilla y leon,leon,hotel 5 estrellas,72.99333333333333
+6,castilla y leon,leon,total,79.624
+6,castilla y leon,palencia,hotel 3 estrellas,76.393
+6,castilla y leon,palencia,hotel 4 estrellas,66.88631578947368
+6,castilla y leon,palencia,hotel 5 estrellas,80.84060119047619
+6,castilla y leon,palencia,total,70.31952380952382
+6,castilla y leon,salamanca,hotel 3 estrellas,83.40875
+6,castilla y leon,salamanca,hotel 4 estrellas,72.65666666666667
+6,castilla y leon,salamanca,hotel 5 estrellas,86.57190476190476
+6,castilla y leon,salamanca,total,80.57708333333333
+6,castilla y leon,segovia,hotel 3 estrellas,81.60454545454546
+6,castilla y leon,segovia,hotel 4 estrellas,70.24347826086957
+6,castilla y leon,segovia,hotel 5 estrellas,85.19857142857143
+6,castilla y leon,segovia,total,76.51375
+6,castilla y leon,soria,hotel 3 estrellas,76.59545454545454
+6,castilla y leon,soria,hotel 4 estrellas,77.68111111111111
+6,castilla y leon,soria,hotel 5 estrellas,100.0
+6,castilla y leon,soria,total,73.69235294117647
+6,castilla y leon,valladolid,hotel 3 estrellas,68.365625
+6,castilla y leon,valladolid,hotel 4 estrellas,71.40875
+6,castilla y leon,valladolid,hotel 5 estrellas,80.97
+6,castilla y leon,valladolid,total,72.63291666666667
+6,castilla y leon,zamora,hotel 3 estrellas,76.56666666666666
+6,castilla y leon,zamora,hotel 4 estrellas,78.56
+6,castilla y leon,zamora,hotel 5 estrellas,62.54
+6,castilla y leon,zamora,total,80.02380952380952
+6,castilla-la mancha,albacete,hotel 3 estrellas,67.22
+6,castilla-la mancha,albacete,hotel 4 estrellas,58.621818181818185
+6,castilla-la mancha,albacete,hotel 5 estrellas,92.63638888888889
+6,castilla-la mancha,albacete,total,59.37764705882353
+6,castilla-la mancha,ciudad real,hotel 3 estrellas,78.74933333333334
+6,castilla-la mancha,ciudad real,hotel 4 estrellas,82.14999999999999
+6,castilla-la mancha,ciudad real,hotel 5 estrellas,99.025
+6,castilla-la mancha,ciudad real,total,82.915
+6,castilla-la mancha,cuenca,hotel 3 estrellas,41.51714285714286
+6,castilla-la mancha,cuenca,hotel 4 estrellas,76.2188888888889
+6,castilla-la mancha,cuenca,hotel 5 estrellas,92.63638888888889
+6,castilla-la mancha,cuenca,total,72.17842105263158
+6,castilla-la mancha,guadalajara,hotel 3 estrellas,67.09333333333333
+6,castilla-la mancha,guadalajara,hotel 4 estrellas,70.48777777777778
+6,castilla-la mancha,guadalajara,hotel 5 estrellas,92.63638888888889
+6,castilla-la mancha,guadalajara,total,68.98615384615385
+6,castilla-la mancha,toledo,hotel 3 estrellas,69.08125
+6,castilla-la mancha,toledo,hotel 4 estrellas,74.88347826086957
+6,castilla-la mancha,toledo,hotel 5 estrellas,86.24777777777778
+6,castilla-la mancha,toledo,total,72.37625
+6,cataluna,barcelona,hotel 3 estrellas,64.27696969696969
+6,cataluna,barcelona,hotel 4 estrellas,69.47272727272727
+6,cataluna,barcelona,hotel 5 estrellas,64.22296296296297
+6,cataluna,barcelona,total,67.35818181818182
+6,cataluna,girona,hotel 3 estrellas,67.92266666666667
+6,cataluna,girona,hotel 4 estrellas,76.703125
+6,cataluna,girona,hotel 5 estrellas,83.74000000000001
+6,cataluna,girona,total,72.96515151515152
+6,cataluna,lleida,hotel 3 estrellas,79.67263157894736
+6,cataluna,lleida,hotel 4 estrellas,54.74933333333333
+6,cataluna,lleida,hotel 5 estrellas,75.81833333333333
+6,cataluna,lleida,total,73.10952380952381
+6,cataluna,tarragona,hotel 3 estrellas,60.24821428571429
+6,cataluna,tarragona,hotel 4 estrellas,62.148
+6,cataluna,tarragona,hotel 5 estrellas,65.54333333333334
+6,cataluna,tarragona,total,61.73206896551724
+6,comunidad de madrid,madrid,hotel 3 estrellas,63.52787878787879
+6,comunidad de madrid,madrid,hotel 4 estrellas,73.39696969696969
+6,comunidad de madrid,madrid,hotel 5 estrellas,74.30208333333333
+6,comunidad de madrid,madrid,total,69.39151515151515
+6,comunidad foral de navarra,navarra,hotel 3 estrellas,74.1068
+6,comunidad foral de navarra,navarra,hotel 4 estrellas,83.51125
+6,comunidad foral de navarra,navarra,hotel 5 estrellas,91.80333333333334
+6,comunidad foral de navarra,navarra,total,78.2936
+6,comunitat valenciana,alicante/alacant,hotel 3 estrellas,61.38696969696969
+6,comunitat valenciana,alicante/alacant,hotel 4 estrellas,68.00393939393939
+6,comunitat valenciana,alicante/alacant,hotel 5 estrellas,79.30142857142857
+6,comunitat valenciana,alicante/alacant,total,65.46848484848485
+6,comunitat valenciana,castellon/castello,hotel 3 estrellas,74.86166666666666
+6,comunitat valenciana,castellon/castello,hotel 4 estrellas,72.1625
+6,comunitat valenciana,castellon/castello,hotel 5 estrellas,82.9243253968254
+6,comunitat valenciana,castellon/castello,total,73.94541666666667
+6,comunitat valenciana,valencia/valencia,hotel 3 estrellas,69.06137931034483
+6,comunitat valenciana,valencia/valencia,hotel 4 estrellas,74.7853125
+6,comunitat valenciana,valencia/valencia,hotel 5 estrellas,86.54722222222222
+6,comunitat valenciana,valencia/valencia,total,73.07060606060605
+6,extremadura,badajoz,hotel 3 estrellas,58.23692307692308
+6,extremadura,badajoz,hotel 4 estrellas,66.10650000000001
+6,extremadura,badajoz,hotel 5 estrellas,86.945
+6,extremadura,badajoz,total,67.64608695652173
+6,extremadura,caceres,hotel 3 estrellas,78.39777777777778
+6,extremadura,caceres,hotel 4 estrellas,83.91545454545454
+6,extremadura,caceres,hotel 5 estrellas,95.65888888888888
+6,extremadura,caceres,total,83.48125
+6,galicia,a coruna,hotel 3 estrellas,74.4312
+6,galicia,a coruna,hotel 4 estrellas,77.15041666666666
+6,galicia,a coruna,hotel 5 estrellas,67.54545454545455
+6,galicia,a coruna,total,76.09400000000001
+6,galicia,lugo,hotel 3 estrellas,83.14904761904761
+6,galicia,lugo,hotel 4 estrellas,78.38521739130435
+6,galicia,lugo,hotel 5 estrellas,72.47200000000001
+6,galicia,lugo,total,81.82541666666667
+6,galicia,ourense,hotel 3 estrellas,64.54333333333334
+6,galicia,ourense,hotel 4 estrellas,60.4875
+6,galicia,ourense,hotel 5 estrellas,70.78040151515152
+6,galicia,ourense,total,73.316
+6,galicia,pontevedra,hotel 3 estrellas,62.776666666666664
+6,galicia,pontevedra,hotel 4 estrellas,75.75750000000001
+6,galicia,pontevedra,hotel 5 estrellas,72.32375
+6,galicia,pontevedra,total,70.18833333333333
+6,illes balears,illes balears,hotel 3 estrellas,66.26272727272728
+6,illes balears,illes balears,hotel 4 estrellas,72.49000000000001
+6,illes balears,illes balears,hotel 5 estrellas,77.60096774193549
+6,illes balears,illes balears,total,70.05878787878788
+6,la rioja,la rioja,hotel 3 estrellas,80.65478260869565
+6,la rioja,la rioja,hotel 4 estrellas,74.78777777777778
+6,la rioja,la rioja,hotel 5 estrellas,85.92333333333333
+6,la rioja,la rioja,total,80.02583333333334
+6,pais vasco,araba/alava,hotel 3 estrellas,65.426875
+6,pais vasco,araba/alava,hotel 4 estrellas,79.80499999999999
+6,pais vasco,araba/alava,hotel 5 estrellas,61.083333333333336
+6,pais vasco,araba/alava,total,75.59238095238095
+6,pais vasco,bizkaia,hotel 3 estrellas,67.86678571428571
+6,pais vasco,bizkaia,hotel 4 estrellas,84.67448275862068
+6,pais vasco,bizkaia,hotel 5 estrellas,72.19782608695652
+6,pais vasco,bizkaia,total,76.78636363636363
+6,pais vasco,gipuzkoa,hotel 3 estrellas,72.89541666666666
+6,pais vasco,gipuzkoa,hotel 4 estrellas,79.20518518518519
+6,pais vasco,gipuzkoa,hotel 5 estrellas,85.8475
+6,pais vasco,gipuzkoa,total,78.75866666666667
+6,principado de asturias,asturias,hotel 3 estrellas,83.66884615384615
+6,principado de asturias,asturias,hotel 4 estrellas,74.81375
+6,principado de asturias,asturias,hotel 5 estrellas,88.56714285714285
+6,principado de asturias,asturias,total,81.66142857142857
+6,region de murcia,murcia,hotel 3 estrellas,75.55083333333333
+6,region de murcia,murcia,hotel 4 estrellas,68.47846153846154
+6,region de murcia,murcia,hotel 5 estrellas,70.97999999999999
+6,region de murcia,murcia,total,71.34214285714286
+7,andalucia,almeria,hotel 3 estrellas,62.56375
+7,andalucia,almeria,hotel 4 estrellas,57.08521739130435
+7,andalucia,almeria,hotel 5 estrellas,60.855
+7,andalucia,almeria,total,57.22185185185185
+7,andalucia,cadiz,hotel 3 estrellas,73.71499999999999
+7,andalucia,cadiz,hotel 4 estrellas,71.07034482758621
+7,andalucia,cadiz,hotel 5 estrellas,80.8925
+7,andalucia,cadiz,total,73.73333333333333
+7,andalucia,cordoba,hotel 3 estrellas,89.13708333333334
+7,andalucia,cordoba,hotel 4 estrellas,87.4511111111111
+7,andalucia,cordoba,hotel 5 estrellas,91.872
+7,andalucia,cordoba,total,87.94500000000001
+7,andalucia,granada,hotel 3 estrellas,79.03181818181818
+7,andalucia,granada,hotel 4 estrellas,79.64060606060606
+7,andalucia,granada,hotel 5 estrellas,85.501875
+7,andalucia,granada,total,80.25545454545454
+7,andalucia,huelva,hotel 3 estrellas,76.91285714285713
+7,andalucia,huelva,hotel 4 estrellas,74.64999999999999
+7,andalucia,huelva,hotel 5 estrellas,82.07966071428572
+7,andalucia,huelva,total,79.0252380952381
+7,andalucia,jaen,hotel 3 estrellas,78.39500000000001
+7,andalucia,jaen,hotel 4 estrellas,82.84142857142857
+7,andalucia,jaen,hotel 5 estrellas,93.79833333333333
+7,andalucia,jaen,total,80.976
+7,andalucia,malaga,hotel 3 estrellas,67.87515151515152
+7,andalucia,malaga,hotel 4 estrellas,68.81090909090909
+7,andalucia,malaga,hotel 5 estrellas,73.2375
+7,andalucia,malaga,total,68.73696969696971
+7,andalucia,sevilla,hotel 3 estrellas,82.76827586206898
+7,andalucia,sevilla,hotel 4 estrellas,84.39636363636363
+7,andalucia,sevilla,hotel 5 estrellas,88.40041666666667
+7,andalucia,sevilla,total,84.15151515151516
+7,aragon,huesca,hotel 3 estrellas,71.9090909090909
+7,aragon,huesca,hotel 4 estrellas,79.93894736842105
+7,aragon,huesca,hotel 5 estrellas,81.322
+7,aragon,huesca,total,76.44166666666666
+7,aragon,teruel,hotel 3 estrellas,80.91499999999999
+7,aragon,teruel,hotel 4 estrellas,77.4325
+7,aragon,teruel,hotel 5 estrellas,81.322
+7,aragon,teruel,total,81.786875
+7,aragon,zaragoza,hotel 3 estrellas,77.12125
+7,aragon,zaragoza,hotel 4 estrellas,83.55624999999999
+7,aragon,zaragoza,hotel 5 estrellas,81.322
+7,aragon,zaragoza,total,81.1296
+7,canarias,las palmas,hotel 3 estrellas,64.03666666666666
+7,canarias,las palmas,hotel 4 estrellas,67.46333333333334
+7,canarias,las palmas,hotel 5 estrellas,85.022
+7,canarias,las palmas,total,68.0451515151515
+7,canarias,santa cruz de tenerife,hotel 3 estrellas,54.4688
+7,canarias,santa cruz de tenerife,hotel 4 estrellas,58.725
+7,canarias,santa cruz de tenerife,hotel 5 estrellas,77.74227272727272
+7,canarias,santa cruz de tenerife,total,60.59866666666667
+7,cantabria,cantabria,hotel 3 estrellas,72.91111111111111
+7,cantabria,cantabria,hotel 4 estrellas,77.33791666666666
+7,cantabria,cantabria,hotel 5 estrellas,89.366
+7,cantabria,cantabria,total,74.75870967741936
+7,castilla y leon,avila,hotel 3 estrellas,84.359
+7,castilla y leon,avila,hotel 4 estrellas,79.8345
+7,castilla y leon,avila,hotel 5 estrellas,75.648
+7,castilla y leon,avila,total,80.28863636363636
+7,castilla y leon,burgos,hotel 3 estrellas,73.74357142857143
+7,castilla y leon,burgos,hotel 4 estrellas,72.924
+7,castilla y leon,burgos,hotel 5 estrellas,84.162
+7,castilla y leon,burgos,total,73.2003448275862
+7,castilla y leon,leon,hotel 3 estrellas,84.60416666666667
+7,castilla y leon,leon,hotel 4 estrellas,80.63375
+7,castilla y leon,leon,hotel 5 estrellas,94.88
+7,castilla y leon,leon,total,83.88833333333334
+7,castilla y leon,palencia,hotel 3 estrellas,77.76166666666667
+7,castilla y leon,palencia,hotel 4 estrellas,65.86235294117647
+7,castilla y leon,palencia,hotel 5 estrellas,84.03354166666666
+7,castilla y leon,palencia,total,72.68368421052632
+7,castilla y leon,salamanca,hotel 3 estrellas,78.21916666666667
+7,castilla y leon,salamanca,hotel 4 estrellas,74.53541666666666
+7,castilla y leon,salamanca,hotel 5 estrellas,83.15
+7,castilla y leon,salamanca,total,78.9188
+7,castilla y leon,segovia,hotel 3 estrellas,80.67545454545454
+7,castilla y leon,segovia,hotel 4 estrellas,78.9
+7,castilla y leon,segovia,hotel 5 estrellas,81.61666666666666
+7,castilla y leon,segovia,total,81.395
+7,castilla y leon,soria,hotel 3 estrellas,79.21636363636364
+7,castilla y leon,soria,hotel 4 estrellas,92.32
+7,castilla y leon,soria,hotel 5 estrellas,93.48666666666666
+7,castilla y leon,soria,total,74.92666666666668
+7,castilla y leon,valladolid,hotel 3 estrellas,75.53999999999999
+7,castilla y leon,valladolid,hotel 4 estrellas,76.65954545454545
+7,castilla y leon,valladolid,hotel 5 estrellas,77.51333333333334
+7,castilla y leon,valladolid,total,75.97666666666667
+7,castilla y leon,zamora,hotel 3 estrellas,74.42733333333334
+7,castilla y leon,zamora,hotel 4 estrellas,86.23461538461538
+7,castilla y leon,zamora,hotel 5 estrellas,81.81166666666667
+7,castilla y leon,zamora,total,79.915625
+7,castilla-la mancha,albacete,hotel 3 estrellas,65.08625
+7,castilla-la mancha,albacete,hotel 4 estrellas,73.38125
+7,castilla-la mancha,albacete,hotel 5 estrellas,80.61517857142857
+7,castilla-la mancha,albacete,total,71.5475
+7,castilla-la mancha,ciudad real,hotel 3 estrellas,77.33833333333334
+7,castilla-la mancha,ciudad real,hotel 4 estrellas,77.761875
+7,castilla-la mancha,ciudad real,hotel 5 estrellas,82.5675
+7,castilla-la mancha,ciudad real,total,77.56055555555555
+7,castilla-la mancha,cuenca,hotel 3 estrellas,68.43833333333333
+7,castilla-la mancha,cuenca,hotel 4 estrellas,83.55181818181819
+7,castilla-la mancha,cuenca,hotel 5 estrellas,80.61517857142857
+7,castilla-la mancha,cuenca,total,81.46538461538461
+7,castilla-la mancha,guadalajara,hotel 3 estrellas,72.09333333333333
+7,castilla-la mancha,guadalajara,hotel 4 estrellas,76.01714285714286
+7,castilla-la mancha,guadalajara,hotel 5 estrellas,80.61517857142857
+7,castilla-la mancha,guadalajara,total,76.26363636363637
+7,castilla-la mancha,toledo,hotel 3 estrellas,71.34913043478261
+7,castilla-la mancha,toledo,hotel 4 estrellas,80.18391304347826
+7,castilla-la mancha,toledo,hotel 5 estrellas,78.66285714285713
+7,castilla-la mancha,toledo,total,75.73625
+7,cataluna,barcelona,hotel 3 estrellas,65.2860606060606
+7,cataluna,barcelona,hotel 4 estrellas,70.34969696969696
+7,cataluna,barcelona,hotel 5 estrellas,70.50483870967743
+7,cataluna,barcelona,total,68.42939393939395
+7,cataluna,girona,hotel 3 estrellas,67.29969696969697
+7,cataluna,girona,hotel 4 estrellas,71.75181818181818
+7,cataluna,girona,hotel 5 estrellas,76.05923076923077
+7,cataluna,girona,total,69.85545454545455
+7,cataluna,lleida,hotel 3 estrellas,84.89954545454545
+7,cataluna,lleida,hotel 4 estrellas,62.827222222222225
+7,cataluna,lleida,hotel 5 estrellas,83.37166666666667
+7,cataluna,lleida,total,75.77333333333333
+7,cataluna,tarragona,hotel 3 estrellas,49.07
+7,cataluna,tarragona,hotel 4 estrellas,57.7225
+7,cataluna,tarragona,hotel 5 estrellas,65.155
+7,cataluna,tarragona,total,55.88424242424242
+7,comunidad de madrid,madrid,hotel 3 estrellas,71.3348484848485
+7,comunidad de madrid,madrid,hotel 4 estrellas,76.74818181818182
+7,comunidad de madrid,madrid,hotel 5 estrellas,73.39708333333333
+7,comunidad de madrid,madrid,total,74.83909090909091
+7,comunidad foral de navarra,navarra,hotel 3 estrellas,78.39291666666666
+7,comunidad foral de navarra,navarra,hotel 4 estrellas,85.22454545454546
+7,comunidad foral de navarra,navarra,hotel 5 estrellas,89.60727272727273
+7,comunidad foral de navarra,navarra,total,80.67931034482758
+7,comunitat valenciana,alicante/alacant,hotel 3 estrellas,60.2559375
+7,comunitat valenciana,alicante/alacant,hotel 4 estrellas,66.14242424242424
+7,comunitat valenciana,alicante/alacant,hotel 5 estrellas,77.2325
+7,comunitat valenciana,alicante/alacant,total,63.18212121212122
+7,comunitat valenciana,castellon/castello,hotel 3 estrellas,74.88608695652174
+7,comunitat valenciana,castellon/castello,hotel 4 estrellas,73.37047619047618
+7,comunitat valenciana,castellon/castello,hotel 5 estrellas,63.15
+7,comunitat valenciana,castellon/castello,total,72.9675
+7,comunitat valenciana,valencia/valencia,hotel 3 estrellas,68.2240625
+7,comunitat valenciana,valencia/valencia,hotel 4 estrellas,74.64515151515151
+7,comunitat valenciana,valencia/valencia,hotel 5 estrellas,80.327
+7,comunitat valenciana,valencia/valencia,total,72.29636363636364
+7,extremadura,badajoz,hotel 3 estrellas,41.34818181818182
+7,extremadura,badajoz,hotel 4 estrellas,77.31944444444444
+7,extremadura,badajoz,hotel 5 estrellas,84.52333333333333
+7,extremadura,badajoz,total,71.93238095238095
+7,extremadura,caceres,hotel 3 estrellas,79.548125
+7,extremadura,caceres,hotel 4 estrellas,87.05850000000001
+7,extremadura,caceres,hotel 5 estrellas,94.47875
+7,extremadura,caceres,total,84.37695652173913
+7,galicia,a coruna,hotel 3 estrellas,77.04285714285713
+7,galicia,a coruna,hotel 4 estrellas,79.11
+7,galicia,a coruna,hotel 5 estrellas,81.78142857142858
+7,galicia,a coruna,total,76.49032258064516
+7,galicia,lugo,hotel 3 estrellas,79.25714285714285
+7,galicia,lugo,hotel 4 estrellas,79.9504347826087
+7,galicia,lugo,hotel 5 estrellas,93.155
+7,galicia,lugo,total,77.70375
+7,galicia,ourense,hotel 3 estrellas,50.540000000000006
+7,galicia,ourense,hotel 4 estrellas,78.264
+7,galicia,ourense,hotel 5 estrellas,86.06399470899471
+7,galicia,ourense,total,67.185
+7,galicia,pontevedra,hotel 3 estrellas,57.962916666666665
+7,galicia,pontevedra,hotel 4 estrellas,79.00875
+7,galicia,pontevedra,hotel 5 estrellas,83.25555555555555
+7,galicia,pontevedra,total,71.89833333333333
+7,illes balears,illes balears,hotel 3 estrellas,62.413030303030304
+7,illes balears,illes balears,hotel 4 estrellas,70.26757575757576
+7,illes balears,illes balears,hotel 5 estrellas,76.75696969696969
+7,illes balears,illes balears,total,67.2309090909091
+7,la rioja,la rioja,hotel 3 estrellas,82.22761904761904
+7,la rioja,la rioja,hotel 4 estrellas,78.9025
+7,la rioja,la rioja,hotel 5 estrellas,64.6925
+7,la rioja,la rioja,total,80.10260869565217
+7,pais vasco,araba/alava,hotel 3 estrellas,66.864
+7,pais vasco,araba/alava,hotel 4 estrellas,75.9747619047619
+7,pais vasco,araba/alava,hotel 5 estrellas,69.05571428571429
+7,pais vasco,araba/alava,total,70.58136363636363
+7,pais vasco,bizkaia,hotel 3 estrellas,71.775625
+7,pais vasco,bizkaia,hotel 4 estrellas,84.19727272727272
+7,pais vasco,bizkaia,hotel 5 estrellas,75.03652173913044
+7,pais vasco,bizkaia,total,80.84515151515151
+7,pais vasco,gipuzkoa,hotel 3 estrellas,70.86678571428571
+7,pais vasco,gipuzkoa,hotel 4 estrellas,74.55
+7,pais vasco,gipuzkoa,hotel 5 estrellas,75.62
+7,pais vasco,gipuzkoa,total,73.7390909090909
+7,principado de asturias,asturias,hotel 3 estrellas,80.46966666666667
+7,principado de asturias,asturias,hotel 4 estrellas,74.08279999999999
+7,principado de asturias,asturias,hotel 5 estrellas,86.52916666666665
+7,principado de asturias,asturias,total,78.24645161290321
+7,region de murcia,murcia,hotel 3 estrellas,70.15125
+7,region de murcia,murcia,hotel 4 estrellas,69.25285714285714
+7,region de murcia,murcia,hotel 5 estrellas,74.79555555555555
+7,region de murcia,murcia,total,69.46064516129032
+8,andalucia,almeria,hotel 3 estrellas,56.09736842105263
+8,andalucia,almeria,hotel 4 estrellas,56.00333333333333
+8,andalucia,almeria,hotel 5 estrellas,58.68
+8,andalucia,almeria,total,54.7776
+8,andalucia,cadiz,hotel 3 estrellas,63.36038461538461
+8,andalucia,cadiz,hotel 4 estrellas,58.75925925925926
+8,andalucia,cadiz,hotel 5 estrellas,79.21857142857142
+8,andalucia,cadiz,total,61.474848484848486
+8,andalucia,cordoba,hotel 3 estrellas,85.59875
+8,andalucia,cordoba,hotel 4 estrellas,85.7256
+8,andalucia,cordoba,hotel 5 estrellas,89.01849999999999
+8,andalucia,cordoba,total,86.06269230769232
+8,andalucia,granada,hotel 3 estrellas,78.52103448275862
+8,andalucia,granada,hotel 4 estrellas,79.08515151515151
+8,andalucia,granada,hotel 5 estrellas,86.13238095238096
+8,andalucia,granada,total,78.72848484848485
+8,andalucia,huelva,hotel 3 estrellas,61.964705882352945
+8,andalucia,huelva,hotel 4 estrellas,69.9305
+8,andalucia,huelva,hotel 5 estrellas,79.06881065759637
+8,andalucia,huelva,total,69.2365
+8,andalucia,jaen,hotel 3 estrellas,71.011
+8,andalucia,jaen,hotel 4 estrellas,71.2035294117647
+8,andalucia,jaen,hotel 5 estrellas,77.61833333333333
+8,andalucia,jaen,total,73.04761904761905
+8,andalucia,malaga,hotel 3 estrellas,60.869090909090914
+8,andalucia,malaga,hotel 4 estrellas,64.72636363636363
+8,andalucia,malaga,hotel 5 estrellas,72.77888888888889
+8,andalucia,malaga,total,63.69242424242424
+8,andalucia,sevilla,hotel 3 estrellas,81.66821428571428
+8,andalucia,sevilla,hotel 4 estrellas,82.33212121212121
+8,andalucia,sevilla,hotel 5 estrellas,90.03500000000001
+8,andalucia,sevilla,total,82.04393939393938
+8,aragon,huesca,hotel 3 estrellas,66.54666666666667
+8,aragon,huesca,hotel 4 estrellas,63.31052631578948
+8,aragon,huesca,hotel 5 estrellas,67.934
+8,aragon,huesca,total,64.75260869565217
+8,aragon,teruel,hotel 3 estrellas,67.54625
+8,aragon,teruel,hotel 4 estrellas,77.96666666666667
+8,aragon,teruel,hotel 5 estrellas,100.0
+8,aragon,teruel,total,73.2995
+8,aragon,zaragoza,hotel 3 estrellas,79.33208333333333
+8,aragon,zaragoza,hotel 4 estrellas,79.11521739130436
+8,aragon,zaragoza,hotel 5 estrellas,83.967
+8,aragon,zaragoza,total,77.35958333333333
+8,canarias,las palmas,hotel 3 estrellas,57.974242424242426
+8,canarias,las palmas,hotel 4 estrellas,64.19387096774193
+8,canarias,las palmas,hotel 5 estrellas,76.88
+8,canarias,las palmas,total,62.21575757575757
+8,canarias,santa cruz de tenerife,hotel 3 estrellas,45.11083333333334
+8,canarias,santa cruz de tenerife,hotel 4 estrellas,54.88916666666666
+8,canarias,santa cruz de tenerife,hotel 5 estrellas,74.68095238095238
+8,canarias,santa cruz de tenerife,total,58.465333333333334
+8,cantabria,cantabria,hotel 3 estrellas,56.734166666666674
+8,cantabria,cantabria,hotel 4 estrellas,65.98782608695652
+8,cantabria,cantabria,hotel 5 estrellas,68.79833333333333
+8,cantabria,cantabria,total,59.531666666666666
+8,castilla y leon,avila,hotel 3 estrellas,79.93416666666667
+8,castilla y leon,avila,hotel 4 estrellas,75.074
+8,castilla y leon,avila,hotel 5 estrellas,95.78500000000001
+8,castilla y leon,avila,total,74.59272727272727
+8,castilla y leon,burgos,hotel 3 estrellas,62.2273076923077
+8,castilla y leon,burgos,hotel 4 estrellas,63.586666666666666
+8,castilla y leon,burgos,hotel 5 estrellas,54.33222222222222
+8,castilla y leon,burgos,total,63.23307692307692
+8,castilla y leon,leon,hotel 3 estrellas,79.37166666666667
+8,castilla y leon,leon,hotel 4 estrellas,78.88681818181819
+8,castilla y leon,leon,hotel 5 estrellas,78.42666666666666
+8,castilla y leon,leon,total,78.66333333333334
+8,castilla y leon,palencia,hotel 3 estrellas,68.54733333333334
+8,castilla y leon,palencia,hotel 4 estrellas,66.17277777777778
+8,castilla y leon,palencia,hotel 5 estrellas,82.82450396825396
+8,castilla y leon,palencia,total,68.01052631578948
+8,castilla y leon,salamanca,hotel 3 estrellas,76.93166666666666
+8,castilla y leon,salamanca,hotel 4 estrellas,75.72541666666667
+8,castilla y leon,salamanca,hotel 5 estrellas,83.05380952380952
+8,castilla y leon,salamanca,total,78.2224
+8,castilla y leon,segovia,hotel 3 estrellas,75.76636363636364
+8,castilla y leon,segovia,hotel 4 estrellas,75.28714285714285
+8,castilla y leon,segovia,hotel 5 estrellas,82.16166666666668
+8,castilla y leon,segovia,total,75.80916666666667
+8,castilla y leon,soria,hotel 3 estrellas,75.09727272727272
+8,castilla y leon,soria,hotel 4 estrellas,83.76625
+8,castilla y leon,soria,hotel 5 estrellas,100.0
+8,castilla y leon,soria,total,74.20461538461538
+8,castilla y leon,valladolid,hotel 3 estrellas,76.946875
+8,castilla y leon,valladolid,hotel 4 estrellas,79.64391304347826
+8,castilla y leon,valladolid,hotel 5 estrellas,79.58
+8,castilla y leon,valladolid,total,79.315
+8,castilla y leon,zamora,hotel 3 estrellas,58.9175
+8,castilla y leon,zamora,hotel 4 estrellas,75.732
+8,castilla y leon,zamora,hotel 5 estrellas,89.25666666666666
+8,castilla y leon,zamora,total,68.42105263157895
+8,castilla-la mancha,albacete,hotel 3 estrellas,77.962
+8,castilla-la mancha,albacete,hotel 4 estrellas,63.039
+8,castilla-la mancha,albacete,hotel 5 estrellas,86.18833333333333
+8,castilla-la mancha,albacete,total,71.74600000000001
+8,castilla-la mancha,ciudad real,hotel 3 estrellas,74.92941176470588
+8,castilla-la mancha,ciudad real,hotel 4 estrellas,74.31315789473685
+8,castilla-la mancha,ciudad real,hotel 5 estrellas,86.99
+8,castilla-la mancha,ciudad real,total,72.18181818181819
+8,castilla-la mancha,cuenca,hotel 3 estrellas,59.147000000000006
+8,castilla-la mancha,cuenca,hotel 4 estrellas,79.385
+8,castilla-la mancha,cuenca,hotel 5 estrellas,86.18833333333333
+8,castilla-la mancha,cuenca,total,70.61933333333333
+8,castilla-la mancha,guadalajara,hotel 3 estrellas,68.71
+8,castilla-la mancha,guadalajara,hotel 4 estrellas,78.57454545454546
+8,castilla-la mancha,guadalajara,hotel 5 estrellas,86.18833333333333
+8,castilla-la mancha,guadalajara,total,72.92769230769231
+8,castilla-la mancha,toledo,hotel 3 estrellas,71.05416666666666
+8,castilla-la mancha,toledo,hotel 4 estrellas,75.62913043478261
+8,castilla-la mancha,toledo,hotel 5 estrellas,85.38666666666667
+8,castilla-la mancha,toledo,total,74.31583333333333
+8,cataluna,barcelona,hotel 3 estrellas,65.78030303030303
+8,cataluna,barcelona,hotel 4 estrellas,70.57575757575758
+8,cataluna,barcelona,hotel 5 estrellas,69.09903225806453
+8,cataluna,barcelona,total,68.6260606060606
+8,cataluna,girona,hotel 3 estrellas,50.9309375
+8,cataluna,girona,hotel 4 estrellas,57.315
+8,cataluna,girona,hotel 5 estrellas,69.95461538461538
+8,cataluna,girona,total,53.59575757575758
+8,cataluna,lleida,hotel 3 estrellas,80.97904761904762
+8,cataluna,lleida,hotel 4 estrellas,65.345
+8,cataluna,lleida,hotel 5 estrellas,57.80714285714286
+8,cataluna,lleida,total,75.31954545454545
+8,cataluna,tarragona,hotel 3 estrellas,42.43518518518518
+8,cataluna,tarragona,hotel 4 estrellas,43.215555555555554
+8,cataluna,tarragona,hotel 5 estrellas,52.34125
+8,cataluna,tarragona,total,44.3178125
+8,comunidad de madrid,madrid,hotel 3 estrellas,77.05545454545454
+8,comunidad de madrid,madrid,hotel 4 estrellas,79.58424242424243
+8,comunidad de madrid,madrid,hotel 5 estrellas,81.01666666666667
+8,comunidad de madrid,madrid,total,78.8430303030303
+8,comunidad foral de navarra,navarra,hotel 3 estrellas,76.7592
+8,comunidad foral de navarra,navarra,hotel 4 estrellas,81.8672
+8,comunidad foral de navarra,navarra,hotel 5 estrellas,84.74090909090908
+8,comunidad foral de navarra,navarra,total,80.66285714285713
+8,comunitat valenciana,alicante/alacant,hotel 3 estrellas,51.906969696969696
+8,comunitat valenciana,alicante/alacant,hotel 4 estrellas,62.55333333333334
+8,comunitat valenciana,alicante/alacant,hotel 5 estrellas,79.27083333333333
+8,comunitat valenciana,alicante/alacant,total,58.47393939393939
+8,comunitat valenciana,castellon/castello,hotel 3 estrellas,66.51571428571428
+8,comunitat valenciana,castellon/castello,hotel 4 estrellas,55.412608695652175
+8,comunitat valenciana,castellon/castello,hotel 5 estrellas,51.96
+8,comunitat valenciana,castellon/castello,total,59.971666666666664
+8,comunitat valenciana,valencia/valencia,hotel 3 estrellas,68.2790625
+8,comunitat valenciana,valencia/valencia,hotel 4 estrellas,68.30878787878788
+8,comunitat valenciana,valencia/valencia,hotel 5 estrellas,84.647
+8,comunitat valenciana,valencia/valencia,total,69.00636363636363
+8,extremadura,badajoz,hotel 3 estrellas,49.90166666666667
+8,extremadura,badajoz,hotel 4 estrellas,74.326
+8,extremadura,badajoz,hotel 5 estrellas,83.58333333333333
+8,extremadura,badajoz,total,72.22217391304348
+8,extremadura,caceres,hotel 3 estrellas,74.52722222222222
+8,extremadura,caceres,hotel 4 estrellas,86.4585
+8,extremadura,caceres,hotel 5 estrellas,93.235
+8,extremadura,caceres,total,83.39260869565217
+8,galicia,a coruna,hotel 3 estrellas,72.24538461538462
+8,galicia,a coruna,hotel 4 estrellas,76.30708333333332
+8,galicia,a coruna,hotel 5 estrellas,74.76916666666666
+8,galicia,a coruna,total,75.59517241379311
+8,galicia,lugo,hotel 3 estrellas,60.306666666666665
+8,galicia,lugo,hotel 4 estrellas,77.75541666666668
+8,galicia,lugo,hotel 5 estrellas,82.482
+8,galicia,lugo,total,75.27666666666667
+8,galicia,ourense,hotel 3 estrellas,59.21
+8,galicia,ourense,hotel 4 estrellas,82.04166666666667
+8,galicia,ourense,hotel 5 estrellas,82.58964814814816
+8,galicia,ourense,total,72.42333333333333
+8,galicia,pontevedra,hotel 3 estrellas,50.10681818181818
+8,galicia,pontevedra,hotel 4 estrellas,69.60791666666667
+8,galicia,pontevedra,hotel 5 estrellas,90.51777777777778
+8,galicia,pontevedra,total,60.357600000000005
+8,illes balears,illes balears,hotel 3 estrellas,56.38272727272727
+8,illes balears,illes balears,hotel 4 estrellas,69.07
+8,illes balears,illes balears,hotel 5 estrellas,69.57484848484847
+8,illes balears,illes balears,total,63.91272727272727
+8,la rioja,la rioja,hotel 3 estrellas,84.50583333333334
+8,la rioja,la rioja,hotel 4 estrellas,78.74727272727273
+8,la rioja,la rioja,hotel 5 estrellas,88.63166666666666
+8,la rioja,la rioja,total,83.09583333333333
+8,pais vasco,araba/alava,hotel 3 estrellas,61.88571428571428
+8,pais vasco,araba/alava,hotel 4 estrellas,76.01285714285714
+8,pais vasco,araba/alava,hotel 5 estrellas,66.85285714285713
+8,pais vasco,araba/alava,total,70.95619047619047
+8,pais vasco,bizkaia,hotel 3 estrellas,72.2604
+8,pais vasco,bizkaia,hotel 4 estrellas,80.92636363636365
+8,pais vasco,bizkaia,hotel 5 estrellas,74.55583333333333
+8,pais vasco,bizkaia,total,78.40878787878788
+8,pais vasco,gipuzkoa,hotel 3 estrellas,60.632083333333334
+8,pais vasco,gipuzkoa,hotel 4 estrellas,72.9634375
+8,pais vasco,gipuzkoa,hotel 5 estrellas,85.18
+8,pais vasco,gipuzkoa,total,68.51030303030304
+8,principado de asturias,asturias,hotel 3 estrellas,64.57296296296296
+8,principado de asturias,asturias,hotel 4 estrellas,60.13730769230769
+8,principado de asturias,asturias,hotel 5 estrellas,86.82368421052632
+8,principado de asturias,asturias,total,65.753
+8,region de murcia,murcia,hotel 3 estrellas,70.65599999999999
+8,region de murcia,murcia,hotel 4 estrellas,66.94464285714285
+8,region de murcia,murcia,hotel 5 estrellas,59.029999999999994
+8,region de murcia,murcia,total,69.6884375
+9,andalucia,almeria,hotel 3 estrellas,71.20571428571428
+9,andalucia,almeria,hotel 4 estrellas,50.54086956521739
+9,andalucia,almeria,hotel 5 estrellas,64.30666666666667
+9,andalucia,almeria,total,59.6488
+9,andalucia,cadiz,hotel 3 estrellas,70.44964285714285
+9,andalucia,cadiz,hotel 4 estrellas,70.67689655172414
+9,andalucia,cadiz,hotel 5 estrellas,82.058
+9,andalucia,cadiz,total,71.71096774193548
+9,andalucia,cordoba,hotel 3 estrellas,86.17958333333333
+9,andalucia,cordoba,hotel 4 estrellas,85.32666666666667
+9,andalucia,cordoba,hotel 5 estrellas,79.98117647058824
+9,andalucia,cordoba,total,85.359
+9,andalucia,granada,hotel 3 estrellas,78.46060606060605
+9,andalucia,granada,hotel 4 estrellas,75.137
+9,andalucia,granada,hotel 5 estrellas,80.31736842105263
+9,andalucia,granada,total,77.27060606060606
+9,andalucia,huelva,hotel 3 estrellas,69.18333333333334
+9,andalucia,huelva,hotel 4 estrellas,76.52473684210527
+9,andalucia,huelva,hotel 5 estrellas,76.79993227159089
+9,andalucia,huelva,total,74.34428571428572
+9,andalucia,jaen,hotel 3 estrellas,78.24571428571429
+9,andalucia,jaen,hotel 4 estrellas,73.81722222222223
+9,andalucia,jaen,hotel 5 estrellas,73.34166666666667
+9,andalucia,jaen,total,72.83863636363637
+9,andalucia,malaga,hotel 3 estrellas,62.82424242424242
+9,andalucia,malaga,hotel 4 estrellas,68.46242424242423
+9,andalucia,malaga,hotel 5 estrellas,74.06551724137931
+9,andalucia,malaga,total,66.2690909090909
+9,andalucia,sevilla,hotel 3 estrellas,71.89333333333335
+9,andalucia,sevilla,hotel 4 estrellas,81.15
+9,andalucia,sevilla,hotel 5 estrellas,83.52913043478262
+9,andalucia,sevilla,total,78.92666666666666
+9,aragon,huesca,hotel 3 estrellas,77.99782608695652
+9,aragon,huesca,hotel 4 estrellas,76.00947368421053
+9,aragon,huesca,hotel 5 estrellas,71.89500000000001
+9,aragon,huesca,total,76.8704
+9,aragon,teruel,hotel 3 estrellas,66.73866666666667
+9,aragon,teruel,hotel 4 estrellas,77.07846153846154
+9,aragon,teruel,hotel 5 estrellas,92.99
+9,aragon,teruel,total,72.89055555555555
+9,aragon,zaragoza,hotel 3 estrellas,77.44833333333334
+9,aragon,zaragoza,hotel 4 estrellas,76.8625
+9,aragon,zaragoza,hotel 5 estrellas,82.4425
+9,aragon,zaragoza,total,77.2712
+9,canarias,las palmas,hotel 3 estrellas,62.041785714285716
+9,canarias,las palmas,hotel 4 estrellas,65.01821428571428
+9,canarias,las palmas,hotel 5 estrellas,82.66434782608695
+9,canarias,las palmas,total,66.7930303030303
+9,canarias,santa cruz de tenerife,hotel 3 estrellas,48.64304347826087
+9,canarias,santa cruz de tenerife,hotel 4 estrellas,57.546086956521734
+9,canarias,santa cruz de tenerife,hotel 5 estrellas,80.84809523809524
+9,canarias,santa cruz de tenerife,total,57.346428571428575
+9,cantabria,cantabria,hotel 3 estrellas,73.3352
+9,cantabria,cantabria,hotel 4 estrellas,77.53208333333333
+9,cantabria,cantabria,hotel 5 estrellas,67.97166666666668
+9,cantabria,cantabria,total,76.40714285714286
+9,castilla y leon,avila,hotel 3 estrellas,73.3
+9,castilla y leon,avila,hotel 4 estrellas,79.65857142857142
+9,castilla y leon,avila,hotel 5 estrellas,90.826
+9,castilla y leon,avila,total,81.10833333333333
+9,castilla y leon,burgos,hotel 3 estrellas,73.82375
+9,castilla y leon,burgos,hotel 4 estrellas,72.48681818181818
+9,castilla y leon,burgos,hotel 5 estrellas,79.125
+9,castilla y leon,burgos,total,73.96846153846154
+9,castilla y leon,leon,hotel 3 estrellas,82.61666666666666
+9,castilla y leon,leon,hotel 4 estrellas,80.25500000000001
+9,castilla y leon,leon,hotel 5 estrellas,97.695
+9,castilla y leon,leon,total,81.91041666666666
+9,castilla y leon,palencia,hotel 3 estrellas,63.46333333333333
+9,castilla y leon,palencia,hotel 4 estrellas,68.76055555555556
+9,castilla y leon,palencia,hotel 5 estrellas,84.65419047619048
+9,castilla y leon,palencia,total,67.014
+9,castilla y leon,salamanca,hotel 3 estrellas,79.8975
+9,castilla y leon,salamanca,hotel 4 estrellas,75.12583333333333
+9,castilla y leon,salamanca,hotel 5 estrellas,78.41000000000001
+9,castilla y leon,salamanca,total,78.72208333333333
+9,castilla y leon,segovia,hotel 3 estrellas,81.50130434782609
+9,castilla y leon,segovia,hotel 4 estrellas,64.85363636363637
+9,castilla y leon,segovia,hotel 5 estrellas,78.85833333333333
+9,castilla y leon,segovia,total,74.60125000000001
+9,castilla y leon,soria,hotel 3 estrellas,84.40153846153846
+9,castilla y leon,soria,hotel 4 estrellas,83.0909090909091
+9,castilla y leon,soria,hotel 5 estrellas,84.65419047619048
+9,castilla y leon,soria,total,82.55933333333334
+9,castilla y leon,valladolid,hotel 3 estrellas,70.001875
+9,castilla y leon,valladolid,hotel 4 estrellas,77.6525
+9,castilla y leon,valladolid,hotel 5 estrellas,83.49333333333333
+9,castilla y leon,valladolid,total,76.63458333333334
+9,castilla y leon,zamora,hotel 3 estrellas,73.800625
+9,castilla y leon,zamora,hotel 4 estrellas,76.26466666666667
+9,castilla y leon,zamora,hotel 5 estrellas,84.17166666666667
+9,castilla y leon,zamora,total,75.22619047619048
+9,castilla-la mancha,albacete,hotel 3 estrellas,66.64
+9,castilla-la mancha,albacete,hotel 4 estrellas,73.86749999999999
+9,castilla-la mancha,albacete,hotel 5 estrellas,90.57585714285713
+9,castilla-la mancha,albacete,total,61.37875
+9,castilla-la mancha,ciudad real,hotel 3 estrellas,77.57375
+9,castilla-la mancha,ciudad real,hotel 4 estrellas,71.62777777777778
+9,castilla-la mancha,ciudad real,hotel 5 estrellas,98.556
+9,castilla-la mancha,ciudad real,total,77.66181818181818
+9,castilla-la mancha,cuenca,hotel 3 estrellas,68.88
+9,castilla-la mancha,cuenca,hotel 4 estrellas,77.26823529411764
+9,castilla-la mancha,cuenca,hotel 5 estrellas,90.57585714285713
+9,castilla-la mancha,cuenca,total,76.21499999999999
+9,castilla-la mancha,guadalajara,hotel 3 estrellas,75.26666666666667
+9,castilla-la mancha,guadalajara,hotel 4 estrellas,78.89769230769231
+9,castilla-la mancha,guadalajara,hotel 5 estrellas,90.57585714285713
+9,castilla-la mancha,guadalajara,total,76.10266666666666
+9,castilla-la mancha,toledo,hotel 3 estrellas,72.11749999999999
+9,castilla-la mancha,toledo,hotel 4 estrellas,78.15434782608695
+9,castilla-la mancha,toledo,hotel 5 estrellas,82.59571428571428
+9,castilla-la mancha,toledo,total,74.19708333333334
+9,cataluna,barcelona,hotel 3 estrellas,66.07333333333334
+9,cataluna,barcelona,hotel 4 estrellas,70.0709090909091
+9,cataluna,barcelona,hotel 5 estrellas,68.1675
+9,cataluna,barcelona,total,68.3930303030303
+9,cataluna,girona,hotel 3 estrellas,60.42322580645161
+9,cataluna,girona,hotel 4 estrellas,68.0628125
+9,cataluna,girona,hotel 5 estrellas,55.11833333333333
+9,cataluna,girona,total,65.15272727272728
+9,cataluna,lleida,hotel 3 estrellas,85.21941176470588
+9,cataluna,lleida,hotel 4 estrellas,68.4795
+9,cataluna,lleida,hotel 5 estrellas,92.3175
+9,cataluna,lleida,total,75.80260869565218
+9,cataluna,tarragona,hotel 3 estrellas,55.88857142857143
+9,cataluna,tarragona,hotel 4 estrellas,57.00107142857143
+9,cataluna,tarragona,hotel 5 estrellas,54.28875
+9,cataluna,tarragona,total,58.435625
+9,comunidad de madrid,madrid,hotel 3 estrellas,67.91818181818182
+9,comunidad de madrid,madrid,hotel 4 estrellas,73.48757575757577
+9,comunidad de madrid,madrid,hotel 5 estrellas,76.45708333333333
+9,comunidad de madrid,madrid,total,71.31090909090909
+9,comunidad foral de navarra,navarra,hotel 3 estrellas,77.7796
+9,comunidad foral de navarra,navarra,hotel 4 estrellas,82.29625
+9,comunidad foral de navarra,navarra,hotel 5 estrellas,93.00076923076924
+9,comunidad foral de navarra,navarra,total,80.4637037037037
+9,comunitat valenciana,alicante/alacant,hotel 3 estrellas,56.987878787878785
+9,comunitat valenciana,alicante/alacant,hotel 4 estrellas,66.95151515151515
+9,comunitat valenciana,alicante/alacant,hotel 5 estrellas,83.625
+9,comunitat valenciana,alicante/alacant,total,63.0709090909091
+9,comunitat valenciana,castellon/castello,hotel 3 estrellas,73.60347826086957
+9,comunitat valenciana,castellon/castello,hotel 4 estrellas,75.78363636363636
+9,comunitat valenciana,castellon/castello,hotel 5 estrellas,56.13
+9,comunitat valenciana,castellon/castello,total,75.1628
+9,comunitat valenciana,valencia/valencia,hotel 3 estrellas,70.39375
+9,comunitat valenciana,valencia/valencia,hotel 4 estrellas,74.97032258064516
+9,comunitat valenciana,valencia/valencia,hotel 5 estrellas,81.27809523809523
+9,comunitat valenciana,valencia/valencia,total,73.61575757575758
+9,extremadura,badajoz,hotel 3 estrellas,57.22461538461538
+9,extremadura,badajoz,hotel 4 estrellas,71.01695652173913
+9,extremadura,badajoz,hotel 5 estrellas,87.26846153846154
+9,extremadura,badajoz,total,72.5495652173913
+9,extremadura,caceres,hotel 3 estrellas,70.9388888888889
+9,extremadura,caceres,hotel 4 estrellas,81.00863636363637
+9,extremadura,caceres,hotel 5 estrellas,88.75399999999999
+9,extremadura,caceres,total,79.32130434782609
+9,galicia,a coruna,hotel 3 estrellas,73.1962962962963
+9,galicia,a coruna,hotel 4 estrellas,78.3444
+9,galicia,a coruna,hotel 5 estrellas,73.22291666666666
+9,galicia,a coruna,total,77.5583870967742
+9,galicia,lugo,hotel 3 estrellas,75.25111111111111
+9,galicia,lugo,hotel 4 estrellas,85.09652173913044
+9,galicia,lugo,hotel 5 estrellas,81.2525
+9,galicia,lugo,total,80.7025
+9,galicia,ourense,hotel 3 estrellas,73.37666666666667
+9,galicia,ourense,hotel 4 estrellas,86.03
+9,galicia,ourense,hotel 5 estrellas,78.45097222222222
+9,galicia,ourense,total,76.66
+9,galicia,pontevedra,hotel 3 estrellas,54.0168
+9,galicia,pontevedra,hotel 4 estrellas,72.53833333333334
+9,galicia,pontevedra,hotel 5 estrellas,80.8775
+9,galicia,pontevedra,total,66.17999999999999
+9,illes balears,illes balears,hotel 3 estrellas,59.408181818181816
+9,illes balears,illes balears,hotel 4 estrellas,69.37060606060606
+9,illes balears,illes balears,hotel 5 estrellas,77.98645161290322
+9,illes balears,illes balears,total,65.28939393939395
+9,la rioja,la rioja,hotel 3 estrellas,77.21318181818182
+9,la rioja,la rioja,hotel 4 estrellas,69.70944444444444
+9,la rioja,la rioja,hotel 5 estrellas,98.89666666666666
+9,la rioja,la rioja,total,76.6408
+9,pais vasco,araba/alava,hotel 3 estrellas,70.39428571428572
+9,pais vasco,araba/alava,hotel 4 estrellas,71.50857142857143
+9,pais vasco,araba/alava,hotel 5 estrellas,56.58
+9,pais vasco,araba/alava,total,70.23619047619047
+9,pais vasco,bizkaia,hotel 3 estrellas,64.40074074074074
+9,pais vasco,bizkaia,hotel 4 estrellas,82.35909090909091
+9,pais vasco,bizkaia,hotel 5 estrellas,81.42416666666666
+9,pais vasco,bizkaia,total,79.10030303030302
+9,pais vasco,gipuzkoa,hotel 3 estrellas,72.5804
+9,pais vasco,gipuzkoa,hotel 4 estrellas,75.60033333333334
+9,pais vasco,gipuzkoa,hotel 5 estrellas,70.73666666666666
+9,pais vasco,gipuzkoa,total,74.8978787878788
+9,principado de asturias,asturias,hotel 3 estrellas,79.395
+9,principado de asturias,asturias,hotel 4 estrellas,71.53166666666667
+9,principado de asturias,asturias,hotel 5 estrellas,90.53666666666668
+9,principado de asturias,asturias,total,78.28575757575757
+9,region de murcia,murcia,hotel 3 estrellas,74.37925925925926
+9,region de murcia,murcia,hotel 4 estrellas,64.23
+9,region de murcia,murcia,hotel 5 estrellas,66.88888888888889
+9,region de murcia,murcia,total,70.45870967741935
+10,andalucia,almeria,hotel 3 estrellas,77.66117647058823
+10,andalucia,almeria,hotel 4 estrellas,68.83777777777777
+10,andalucia,almeria,hotel 5 estrellas,46.28666666666667
+10,andalucia,almeria,total,68.47925925925927
+10,andalucia,cadiz,hotel 3 estrellas,74.08666666666666
+10,andalucia,cadiz,hotel 4 estrellas,76.09903225806453
+10,andalucia,cadiz,hotel 5 estrellas,85.65249999999999
+10,andalucia,cadiz,total,76.91424242424243
+10,andalucia,cordoba,hotel 3 estrellas,77.5624
+10,andalucia,cordoba,hotel 4 estrellas,80.9278125
+10,andalucia,cordoba,hotel 5 estrellas,78.890625
+10,andalucia,cordoba,total,81.22515151515151
+10,andalucia,granada,hotel 3 estrellas,71.71939393939395
+10,andalucia,granada,hotel 4 estrellas,75.285
+10,andalucia,granada,hotel 5 estrellas,83.3870588235294
+10,andalucia,granada,total,73.94121212121212
+10,andalucia,huelva,hotel 3 estrellas,68.51
+10,andalucia,huelva,hotel 4 estrellas,74.35166666666666
+10,andalucia,huelva,hotel 5 estrellas,74.2030194577831
+10,andalucia,huelva,total,71.35619047619048
+10,andalucia,jaen,hotel 3 estrellas,74.52928571428572
+10,andalucia,jaen,hotel 4 estrellas,75.006
+10,andalucia,jaen,hotel 5 estrellas,70.03833333333334
+10,andalucia,jaen,total,77.2813043478261
+10,andalucia,malaga,hotel 3 estrellas,67.84848484848484
+10,andalucia,malaga,hotel 4 estrellas,71.53333333333333
+10,andalucia,malaga,hotel 5 estrellas,77.81428571428572
+10,andalucia,malaga,total,70.38848484848485
+10,andalucia,sevilla,hotel 3 estrellas,70.53833333333334
+10,andalucia,sevilla,hotel 4 estrellas,78.02181818181818
+10,andalucia,sevilla,hotel 5 estrellas,77.35166666666667
+10,andalucia,sevilla,total,74.74575757575758
+10,aragon,huesca,hotel 3 estrellas,79.80526315789473
+10,aragon,huesca,hotel 4 estrellas,71.64642857142857
+10,aragon,huesca,hotel 5 estrellas,89.8125
+10,aragon,huesca,total,75.63608695652174
+10,aragon,teruel,hotel 3 estrellas,60.843333333333334
+10,aragon,teruel,hotel 4 estrellas,70.04307692307692
+10,aragon,teruel,hotel 5 estrellas,64.67
+10,aragon,teruel,total,60.703125
+10,aragon,zaragoza,hotel 3 estrellas,68.13125000000001
+10,aragon,zaragoza,hotel 4 estrellas,73.42166666666667
+10,aragon,zaragoza,hotel 5 estrellas,77.24125000000001
+10,aragon,zaragoza,total,71.38625
+10,canarias,las palmas,hotel 3 estrellas,62.09090909090909
+10,canarias,las palmas,hotel 4 estrellas,64.9569696969697
+10,canarias,las palmas,hotel 5 estrellas,80.8990909090909
+10,canarias,las palmas,total,65.79818181818182
+10,canarias,santa cruz de tenerife,hotel 3 estrellas,50.783846153846156
+10,canarias,santa cruz de tenerife,hotel 4 estrellas,55.636785714285715
+10,canarias,santa cruz de tenerife,hotel 5 estrellas,71.35636363636364
+10,canarias,santa cruz de tenerife,total,60.3846875
+10,cantabria,cantabria,hotel 3 estrellas,79.29916666666666
+10,cantabria,cantabria,hotel 4 estrellas,82.16208333333333
+10,cantabria,cantabria,hotel 5 estrellas,75.78999999999999
+10,cantabria,cantabria,total,80.6776923076923
+10,castilla y leon,avila,hotel 3 estrellas,79.38545454545455
+10,castilla y leon,avila,hotel 4 estrellas,82.73181818181818
+10,castilla y leon,avila,hotel 5 estrellas,93.96000000000001
+10,castilla y leon,avila,total,81.37041666666667
+10,castilla y leon,burgos,hotel 3 estrellas,73.0008
+10,castilla y leon,burgos,hotel 4 estrellas,67.41625
+10,castilla y leon,burgos,hotel 5 estrellas,75.83571428571429
+10,castilla y leon,burgos,total,73.89142857142858
+10,castilla y leon,leon,hotel 3 estrellas,78.15125
+10,castilla y leon,leon,hotel 4 estrellas,71.58200000000001
+10,castilla y leon,leon,hotel 5 estrellas,76.9348134920635
+10,castilla y leon,leon,total,75.57958333333333
+10,castilla y leon,palencia,hotel 3 estrellas,59.955999999999996
+10,castilla y leon,palencia,hotel 4 estrellas,62.8435294117647
+10,castilla y leon,palencia,hotel 5 estrellas,76.9348134920635
+10,castilla y leon,palencia,total,66.8747619047619
+10,castilla y leon,salamanca,hotel 3 estrellas,70.04583333333333
+10,castilla y leon,salamanca,hotel 4 estrellas,65.10181818181819
+10,castilla y leon,salamanca,hotel 5 estrellas,80.6515
+10,castilla y leon,salamanca,total,72.3012
+10,castilla y leon,segovia,hotel 3 estrellas,73.10045454545455
+10,castilla y leon,segovia,hotel 4 estrellas,74.174375
+10,castilla y leon,segovia,hotel 5 estrellas,82.14833333333333
+10,castilla y leon,segovia,total,71.76666666666667
+10,castilla y leon,soria,hotel 3 estrellas,80.137
+10,castilla y leon,soria,hotel 4 estrellas,90.78
+10,castilla y leon,soria,hotel 5 estrellas,76.9348134920635
+10,castilla y leon,soria,total,85.08583333333333
+10,castilla y leon,valladolid,hotel 3 estrellas,63.66357142857142
+10,castilla y leon,valladolid,hotel 4 estrellas,70.31565217391304
+10,castilla y leon,valladolid,hotel 5 estrellas,58.00666666666666
+10,castilla y leon,valladolid,total,71.4516
+10,castilla y leon,zamora,hotel 3 estrellas,78.5825
+10,castilla y leon,zamora,hotel 4 estrellas,78.717
+10,castilla y leon,zamora,hotel 5 estrellas,71.00666666666667
+10,castilla y leon,zamora,total,81.75736842105262
+10,castilla-la mancha,albacete,hotel 3 estrellas,69.04428571428572
+10,castilla-la mancha,albacete,hotel 4 estrellas,62.76777777777779
+10,castilla-la mancha,albacete,hotel 5 estrellas,74.68416666666667
+10,castilla-la mancha,albacete,total,66.98
+10,castilla-la mancha,ciudad real,hotel 3 estrellas,81.71111111111111
+10,castilla-la mancha,ciudad real,hotel 4 estrellas,79.64722222222223
+10,castilla-la mancha,ciudad real,hotel 5 estrellas,79.035
+10,castilla-la mancha,ciudad real,total,78.81458333333333
+10,castilla-la mancha,cuenca,hotel 3 estrellas,57.375
+10,castilla-la mancha,cuenca,hotel 4 estrellas,67.62692307692308
+10,castilla-la mancha,cuenca,hotel 5 estrellas,74.68416666666667
+10,castilla-la mancha,cuenca,total,70.47399999999999
+10,castilla-la mancha,guadalajara,hotel 3 estrellas,63.50571428571429
+10,castilla-la mancha,guadalajara,hotel 4 estrellas,62.85333333333333
+10,castilla-la mancha,guadalajara,hotel 5 estrellas,74.68416666666667
+10,castilla-la mancha,guadalajara,total,62.92111111111111
+10,castilla-la mancha,toledo,hotel 3 estrellas,60.622083333333336
+10,castilla-la mancha,toledo,hotel 4 estrellas,68.89681818181818
+10,castilla-la mancha,toledo,hotel 5 estrellas,70.33333333333333
+10,castilla-la mancha,toledo,total,64.7712
+10,cataluna,barcelona,hotel 3 estrellas,67.28121212121212
+10,cataluna,barcelona,hotel 4 estrellas,69.10060606060607
+10,cataluna,barcelona,hotel 5 estrellas,67.96066666666667
+10,cataluna,barcelona,total,68.5190909090909
+10,cataluna,girona,hotel 3 estrellas,70.72625
+10,cataluna,girona,hotel 4 estrellas,77.0969696969697
+10,cataluna,girona,hotel 5 estrellas,77.43727272727273
+10,cataluna,girona,total,74.44818181818182
+10,cataluna,lleida,hotel 3 estrellas,80.90117647058823
+10,cataluna,lleida,hotel 4 estrellas,55.37294117647059
+10,cataluna,lleida,hotel 5 estrellas,89.4075
+10,cataluna,lleida,total,67.49478260869566
+10,cataluna,tarragona,hotel 3 estrellas,64.53620689655172
+10,cataluna,tarragona,hotel 4 estrellas,67.95354838709677
+10,cataluna,tarragona,hotel 5 estrellas,67.25571428571429
+10,cataluna,tarragona,total,68.64272727272727
+10,comunidad de madrid,madrid,hotel 3 estrellas,58.974545454545456
+10,comunidad de madrid,madrid,hotel 4 estrellas,71.26484848484847
+10,comunidad de madrid,madrid,hotel 5 estrellas,68.54375
+10,comunidad de madrid,madrid,total,66.1930303030303
+10,comunidad foral de navarra,navarra,hotel 3 estrellas,74.7776
+10,comunidad foral de navarra,navarra,hotel 4 estrellas,85.19772727272726
+10,comunidad foral de navarra,navarra,hotel 5 estrellas,97.517
+10,comunidad foral de navarra,navarra,total,78.84479999999999
+10,comunitat valenciana,alicante/alacant,hotel 3 estrellas,64.11575757575758
+10,comunitat valenciana,alicante/alacant,hotel 4 estrellas,70.14909090909092
+10,comunitat valenciana,alicante/alacant,hotel 5 estrellas,79.75833333333334
+10,comunitat valenciana,alicante/alacant,total,67.95242424242424
+10,comunitat valenciana,castellon/castello,hotel 3 estrellas,82.8552380952381
+10,comunitat valenciana,castellon/castello,hotel 4 estrellas,72.0375
+10,comunitat valenciana,castellon/castello,hotel 5 estrellas,80.17091666666667
+10,comunitat valenciana,castellon/castello,total,78.50068965517241
+10,comunitat valenciana,valencia/valencia,hotel 3 estrellas,64.68363636363637
+10,comunitat valenciana,valencia/valencia,hotel 4 estrellas,73.1969696969697
+10,comunitat valenciana,valencia/valencia,hotel 5 estrellas,80.5835
+10,comunitat valenciana,valencia/valencia,total,70.13757575757576
+10,extremadura,badajoz,hotel 3 estrellas,66.81307692307692
+10,extremadura,badajoz,hotel 4 estrellas,70.41842105263159
+10,extremadura,badajoz,hotel 5 estrellas,77.39166666666667
+10,extremadura,badajoz,total,75.75043478260869
+10,extremadura,caceres,hotel 3 estrellas,78.08473684210527
+10,extremadura,caceres,hotel 4 estrellas,77.95523809523809
+10,extremadura,caceres,hotel 5 estrellas,93.97666666666666
+10,extremadura,caceres,total,80.98863636363636
+10,galicia,a coruna,hotel 3 estrellas,77.73
+10,galicia,a coruna,hotel 4 estrellas,78.93458333333334
+10,galicia,a coruna,hotel 5 estrellas,69.49166666666666
+10,galicia,a coruna,total,76.93034482758621
+10,galicia,lugo,hotel 3 estrellas,76.14642857142857
+10,galicia,lugo,hotel 4 estrellas,80.18277777777777
+10,galicia,lugo,hotel 5 estrellas,95.672
+10,galicia,lugo,total,79.00954545454546
+10,galicia,ourense,hotel 3 estrellas,51.55666666666667
+10,galicia,ourense,hotel 4 estrellas,52.629999999999995
+10,galicia,ourense,hotel 5 estrellas,81.85884126984126
+10,galicia,ourense,total,57.2025
+10,galicia,pontevedra,hotel 3 estrellas,59.73499999999999
+10,galicia,pontevedra,hotel 4 estrellas,76.0784
+10,galicia,pontevedra,hotel 5 estrellas,80.41285714285713
+10,galicia,pontevedra,total,67.68035714285715
+10,illes balears,illes balears,hotel 3 estrellas,67.2339393939394
+10,illes balears,illes balears,hotel 4 estrellas,73.7669696969697
+10,illes balears,illes balears,hotel 5 estrellas,79.6403125
+10,illes balears,illes balears,total,71.38848484848485
+10,la rioja,la rioja,hotel 3 estrellas,82.56238095238095
+10,la rioja,la rioja,hotel 4 estrellas,72.80277777777778
+10,la rioja,la rioja,hotel 5 estrellas,71.31333333333333
+10,la rioja,la rioja,total,79.47130434782608
+10,pais vasco,araba/alava,hotel 3 estrellas,68.92266666666666
+10,pais vasco,araba/alava,hotel 4 estrellas,79.7445
+10,pais vasco,araba/alava,hotel 5 estrellas,68.524
+10,pais vasco,araba/alava,total,74.40857142857142
+10,pais vasco,bizkaia,hotel 3 estrellas,65.80499999999999
+10,pais vasco,bizkaia,hotel 4 estrellas,81.39696969696969
+10,pais vasco,bizkaia,hotel 5 estrellas,79.8982608695652
+10,pais vasco,bizkaia,total,77.69848484848485
+10,pais vasco,gipuzkoa,hotel 3 estrellas,78.20538461538462
+10,pais vasco,gipuzkoa,hotel 4 estrellas,81.48733333333332
+10,pais vasco,gipuzkoa,hotel 5 estrellas,83.89999999999999
+10,pais vasco,gipuzkoa,total,77.37454545454545
+10,principado de asturias,asturias,hotel 3 estrellas,81.14730769230769
+10,principado de asturias,asturias,hotel 4 estrellas,79.29125
+10,principado de asturias,asturias,hotel 5 estrellas,89.99307692307691
+10,principado de asturias,asturias,total,81.81793103448275
+10,region de murcia,murcia,hotel 3 estrellas,77.41571428571429
+10,region de murcia,murcia,hotel 4 estrellas,70.25366666666667
+10,region de murcia,murcia,hotel 5 estrellas,55.986666666666665
+10,region de murcia,murcia,total,74.6503125
+11,andalucia,almeria,hotel 3 estrellas,64.15714285714286
+11,andalucia,almeria,hotel 4 estrellas,70.85318181818182
+11,andalucia,almeria,hotel 5 estrellas,80.58945313390313
+11,andalucia,almeria,total,65.15
+11,andalucia,cadiz,hotel 3 estrellas,73.80678571428572
+11,andalucia,cadiz,hotel 4 estrellas,76.61571428571428
+11,andalucia,cadiz,hotel 5 estrellas,89.47749999999999
+11,andalucia,cadiz,total,76.26333333333334
+11,andalucia,cordoba,hotel 3 estrellas,78.18807692307692
+11,andalucia,cordoba,hotel 4 estrellas,80.98037037037037
+11,andalucia,cordoba,hotel 5 estrellas,79.9123076923077
+11,andalucia,cordoba,total,80.57300000000001
+11,andalucia,granada,hotel 3 estrellas,78.78090909090909
+11,andalucia,granada,hotel 4 estrellas,75.18533333333333
+11,andalucia,granada,hotel 5 estrellas,80.99444444444445
+11,andalucia,granada,total,78.11424242424242
+11,andalucia,huelva,hotel 3 estrellas,68.58363636363636
+11,andalucia,huelva,hotel 4 estrellas,69.52117647058824
+11,andalucia,huelva,hotel 5 estrellas,80.58945313390313
+11,andalucia,huelva,total,70.64315789473685
+11,andalucia,jaen,hotel 3 estrellas,79.05454545454546
+11,andalucia,jaen,hotel 4 estrellas,75.578125
+11,andalucia,jaen,hotel 5 estrellas,75.92666666666666
+11,andalucia,jaen,total,79.35684210526315
+11,andalucia,malaga,hotel 3 estrellas,71.46363636363637
+11,andalucia,malaga,hotel 4 estrellas,73.97515151515151
+11,andalucia,malaga,hotel 5 estrellas,78.7208
+11,andalucia,malaga,total,73.03545454545454
+11,andalucia,sevilla,hotel 3 estrellas,67.31133333333334
+11,andalucia,sevilla,hotel 4 estrellas,78.32545454545455
+11,andalucia,sevilla,hotel 5 estrellas,78.505
+11,andalucia,sevilla,total,75.19333333333334
+11,aragon,huesca,hotel 3 estrellas,78.148
+11,aragon,huesca,hotel 4 estrellas,79.12636363636364
+11,aragon,huesca,hotel 5 estrellas,85.01142857142858
+11,aragon,huesca,total,80.939375
+11,aragon,teruel,hotel 3 estrellas,78.9675
+11,aragon,teruel,hotel 4 estrellas,78.30699999999999
+11,aragon,teruel,hotel 5 estrellas,98.22
+11,aragon,teruel,total,77.33857142857143
+11,aragon,zaragoza,hotel 3 estrellas,75.59227272727273
+11,aragon,zaragoza,hotel 4 estrellas,68.285
+11,aragon,zaragoza,hotel 5 estrellas,91.61571428571429
+11,aragon,zaragoza,total,69.85916666666667
+11,canarias,las palmas,hotel 3 estrellas,64.98212121212121
+11,canarias,las palmas,hotel 4 estrellas,66.68625
+11,canarias,las palmas,hotel 5 estrellas,74.56076923076922
+11,canarias,las palmas,total,65.54818181818182
+11,canarias,santa cruz de tenerife,hotel 3 estrellas,59.04818181818182
+11,canarias,santa cruz de tenerife,hotel 4 estrellas,56.8928125
+11,canarias,santa cruz de tenerife,hotel 5 estrellas,72.89333333333333
+11,canarias,santa cruz de tenerife,total,60.299393939393944
+11,cantabria,cantabria,hotel 3 estrellas,84.05291666666666
+11,cantabria,cantabria,hotel 4 estrellas,88.05571428571429
+11,cantabria,cantabria,hotel 5 estrellas,76.25999999999999
+11,cantabria,cantabria,total,86.08125000000001
+11,castilla y leon,avila,hotel 3 estrellas,77.01
+11,castilla y leon,avila,hotel 4 estrellas,81.41125
+11,castilla y leon,avila,hotel 5 estrellas,98.745
+11,castilla y leon,avila,total,81.98705882352941
+11,castilla y leon,burgos,hotel 3 estrellas,77.4504
+11,castilla y leon,burgos,hotel 4 estrellas,86.62333333333332
+11,castilla y leon,burgos,hotel 5 estrellas,85.67
+11,castilla y leon,burgos,total,80.37615384615384
+11,castilla y leon,leon,hotel 3 estrellas,82.07
+11,castilla y leon,leon,hotel 4 estrellas,86.86384615384615
+11,castilla y leon,leon,hotel 5 estrellas,87.38333333333333
+11,castilla y leon,leon,total,84.21291666666666
+11,castilla y leon,palencia,hotel 3 estrellas,60.067499999999995
+11,castilla y leon,palencia,hotel 4 estrellas,80.96454545454546
+11,castilla y leon,palencia,hotel 5 estrellas,83.39666666666666
+11,castilla y leon,palencia,total,75.29272727272728
+11,castilla y leon,salamanca,hotel 3 estrellas,77.895
+11,castilla y leon,salamanca,hotel 4 estrellas,64.04285714285713
+11,castilla y leon,salamanca,hotel 5 estrellas,84.18333333333334
+11,castilla y leon,salamanca,total,76.7656
+11,castilla y leon,segovia,hotel 3 estrellas,73.93266666666666
+11,castilla y leon,segovia,hotel 4 estrellas,80.412
+11,castilla y leon,segovia,hotel 5 estrellas,90.43
+11,castilla y leon,segovia,total,80.70958333333333
+11,castilla y leon,soria,hotel 3 estrellas,74.45833333333333
+11,castilla y leon,soria,hotel 4 estrellas,86.43333333333334
+11,castilla y leon,soria,hotel 5 estrellas,83.39666666666666
+11,castilla y leon,soria,total,80.21000000000001
+11,castilla y leon,valladolid,hotel 3 estrellas,77.07090909090908
+11,castilla y leon,valladolid,hotel 4 estrellas,74.36315789473684
+11,castilla y leon,valladolid,hotel 5 estrellas,79.62666666666667
+11,castilla y leon,valladolid,total,76.71409090909091
+11,castilla y leon,zamora,hotel 3 estrellas,79.46125
+11,castilla y leon,zamora,hotel 4 estrellas,79.62625
+11,castilla y leon,zamora,hotel 5 estrellas,57.73833333333334
+11,castilla y leon,zamora,total,74.22692307692309
+11,castilla-la mancha,albacete,hotel 3 estrellas,73.51375
+11,castilla-la mancha,albacete,hotel 4 estrellas,73.31000000000002
+11,castilla-la mancha,albacete,hotel 5 estrellas,89.7675
+11,castilla-la mancha,albacete,total,69.29727272727273
+11,castilla-la mancha,ciudad real,hotel 3 estrellas,77.04400000000001
+11,castilla-la mancha,ciudad real,hotel 4 estrellas,75.87692307692308
+11,castilla-la mancha,ciudad real,hotel 5 estrellas,90.89333333333333
+11,castilla-la mancha,ciudad real,total,76.41315789473684
+11,castilla-la mancha,cuenca,hotel 3 estrellas,56.5
+11,castilla-la mancha,cuenca,hotel 4 estrellas,75.02125
+11,castilla-la mancha,cuenca,hotel 5 estrellas,89.7675
+11,castilla-la mancha,cuenca,total,74.521
+11,castilla-la mancha,guadalajara,hotel 3 estrellas,82.59166666666667
+11,castilla-la mancha,guadalajara,hotel 4 estrellas,66.385
+11,castilla-la mancha,guadalajara,hotel 5 estrellas,89.7675
+11,castilla-la mancha,guadalajara,total,75.89375
+11,castilla-la mancha,toledo,hotel 3 estrellas,67.40291666666667
+11,castilla-la mancha,toledo,hotel 4 estrellas,76.87888888888888
+11,castilla-la mancha,toledo,hotel 5 estrellas,88.64166666666667
+11,castilla-la mancha,toledo,total,73.05583333333334
+11,cataluna,barcelona,hotel 3 estrellas,69.76545454545453
+11,cataluna,barcelona,hotel 4 estrellas,73.18181818181819
+11,cataluna,barcelona,hotel 5 estrellas,72.45346153846154
+11,cataluna,barcelona,total,71.90757575757576
+11,cataluna,girona,hotel 3 estrellas,77.33153846153847
+11,cataluna,girona,hotel 4 estrellas,74.61041666666667
+11,cataluna,girona,hotel 5 estrellas,84.52555555555556
+11,cataluna,girona,total,76.80741935483871
+11,cataluna,lleida,hotel 3 estrellas,85.73
+11,cataluna,lleida,hotel 4 estrellas,68.33181818181818
+11,cataluna,lleida,hotel 5 estrellas,90.31166666666667
+11,cataluna,lleida,total,77.766875
+11,cataluna,tarragona,hotel 3 estrellas,63.17090909090909
+11,cataluna,tarragona,hotel 4 estrellas,68.8056
+11,cataluna,tarragona,hotel 5 estrellas,72.56166666666667
+11,cataluna,tarragona,total,66.80892857142858
+11,comunidad de madrid,madrid,hotel 3 estrellas,65.42636363636365
+11,comunidad de madrid,madrid,hotel 4 estrellas,72.95121212121212
+11,comunidad de madrid,madrid,hotel 5 estrellas,76.04208333333334
+11,comunidad de madrid,madrid,total,70.29484848484849
+11,comunidad foral de navarra,navarra,hotel 3 estrellas,73.16857142857143
+11,comunidad foral de navarra,navarra,hotel 4 estrellas,84.86380952380952
+11,comunidad foral de navarra,navarra,hotel 5 estrellas,89.37666666666667
+11,comunidad foral de navarra,navarra,total,81.05291666666666
+11,comunitat valenciana,alicante/alacant,hotel 3 estrellas,64.02387096774194
+11,comunitat valenciana,alicante/alacant,hotel 4 estrellas,71.5739393939394
+11,comunitat valenciana,alicante/alacant,hotel 5 estrellas,75.85636363636364
+11,comunitat valenciana,alicante/alacant,total,66.49424242424243
+11,comunitat valenciana,castellon/castello,hotel 3 estrellas,78.88300000000001
+11,comunitat valenciana,castellon/castello,hotel 4 estrellas,77.96124999999999
+11,comunitat valenciana,castellon/castello,hotel 5 estrellas,80.28418181818182
+11,comunitat valenciana,castellon/castello,total,78.2408695652174
+11,comunitat valenciana,valencia/valencia,hotel 3 estrellas,70.47034482758622
+11,comunitat valenciana,valencia/valencia,hotel 4 estrellas,78.04299999999999
+11,comunitat valenciana,valencia/valencia,hotel 5 estrellas,84.712
+11,comunitat valenciana,valencia/valencia,total,75.7434375
+11,extremadura,badajoz,hotel 3 estrellas,52.653
+11,extremadura,badajoz,hotel 4 estrellas,77.29375
+11,extremadura,badajoz,hotel 5 estrellas,89.062
+11,extremadura,badajoz,total,74.13105263157895
+11,extremadura,caceres,hotel 3 estrellas,71.96266666666666
+11,extremadura,caceres,hotel 4 estrellas,73.325
+11,extremadura,caceres,hotel 5 estrellas,83.30333333333333
+11,extremadura,caceres,total,75.8552380952381
+11,galicia,a coruna,hotel 3 estrellas,81.25916666666667
+11,galicia,a coruna,hotel 4 estrellas,84.86136363636363
+11,galicia,a coruna,hotel 5 estrellas,76.68866666666666
+11,galicia,a coruna,total,81.112
+11,galicia,lugo,hotel 3 estrellas,81.64
+11,galicia,lugo,hotel 4 estrellas,79.28666666666666
+11,galicia,lugo,hotel 5 estrellas,78.63183333333333
+11,galicia,lugo,total,80.21249999999999
+11,galicia,ourense,hotel 3 estrellas,70.43
+11,galicia,ourense,hotel 4 estrellas,82.54333333333334
+11,galicia,ourense,hotel 5 estrellas,78.63183333333333
+11,galicia,ourense,total,80.96666666666665
+11,galicia,pontevedra,hotel 3 estrellas,63.76
+11,galicia,pontevedra,hotel 4 estrellas,80.11529411764707
+11,galicia,pontevedra,hotel 5 estrellas,80.575
+11,galicia,pontevedra,total,75.38869565217392
+11,illes balears,illes balears,hotel 3 estrellas,70.27878787878787
+11,illes balears,illes balears,hotel 4 estrellas,77.99090909090908
+11,illes balears,illes balears,hotel 5 estrellas,79.49333333333333
+11,illes balears,illes balears,total,75.72969696969697
+11,la rioja,la rioja,hotel 3 estrellas,81.90599999999999
+11,la rioja,la rioja,hotel 4 estrellas,69.68666666666667
+11,la rioja,la rioja,hotel 5 estrellas,91.94666666666667
+11,la rioja,la rioja,total,79.05666666666666
+11,pais vasco,araba/alava,hotel 3 estrellas,77.40333333333334
+11,pais vasco,araba/alava,hotel 4 estrellas,79.440625
+11,pais vasco,araba/alava,hotel 5 estrellas,83.224
+11,pais vasco,araba/alava,total,77.54238095238095
+11,pais vasco,bizkaia,hotel 3 estrellas,66.89666666666666
+11,pais vasco,bizkaia,hotel 4 estrellas,87.72
+11,pais vasco,bizkaia,hotel 5 estrellas,74.64
+11,pais vasco,bizkaia,total,82.90387096774194
+11,pais vasco,gipuzkoa,hotel 3 estrellas,83.25772727272728
+11,pais vasco,gipuzkoa,hotel 4 estrellas,84.56615384615384
+11,pais vasco,gipuzkoa,hotel 5 estrellas,85.37
+11,pais vasco,gipuzkoa,total,84.92333333333333
+11,principado de asturias,asturias,hotel 3 estrellas,81.74541666666667
+11,principado de asturias,asturias,hotel 4 estrellas,74.25541666666666
+11,principado de asturias,asturias,hotel 5 estrellas,91.365
+11,principado de asturias,asturias,total,78.97458333333334
+11,region de murcia,murcia,hotel 3 estrellas,74.245
+11,region de murcia,murcia,hotel 4 estrellas,70.07739130434783
+11,region de murcia,murcia,hotel 5 estrellas,56.68125
+11,region de murcia,murcia,total,72.49600000000001
+12,andalucia,almeria,hotel 3 estrellas,80.19
+12,andalucia,almeria,hotel 4 estrellas,68.30133333333333
+12,andalucia,almeria,hotel 5 estrellas,76.04498433933217
+12,andalucia,almeria,total,68.20842105263158
+12,andalucia,cadiz,hotel 3 estrellas,68.4826923076923
+12,andalucia,cadiz,hotel 4 estrellas,73.01291666666667
+12,andalucia,cadiz,hotel 5 estrellas,83.52333333333333
+12,andalucia,cadiz,total,71.7074193548387
+12,andalucia,cordoba,hotel 3 estrellas,74.80708333333332
+12,andalucia,cordoba,hotel 4 estrellas,81.61153846153846
+12,andalucia,cordoba,hotel 5 estrellas,81.77142857142857
+12,andalucia,cordoba,total,80.23333333333333
+12,andalucia,granada,hotel 3 estrellas,73.26206896551724
+12,andalucia,granada,hotel 4 estrellas,72.79068965517241
+12,andalucia,granada,hotel 5 estrellas,78.93230769230769
+12,andalucia,granada,total,75.13645161290323
+12,andalucia,huelva,hotel 3 estrellas,78.30888888888889
+12,andalucia,huelva,hotel 4 estrellas,68.93272727272728
+12,andalucia,huelva,hotel 5 estrellas,76.04498433933217
+12,andalucia,huelva,total,70.2
+12,andalucia,jaen,hotel 3 estrellas,68.92833333333333
+12,andalucia,jaen,hotel 4 estrellas,77.68928571428572
+12,andalucia,jaen,hotel 5 estrellas,53.48666666666667
+12,andalucia,jaen,total,69.9825
+12,andalucia,malaga,hotel 3 estrellas,69.97424242424243
+12,andalucia,malaga,hotel 4 estrellas,76.50212121212121
+12,andalucia,malaga,hotel 5 estrellas,77.34095238095239
+12,andalucia,malaga,total,74.06393939393939
+12,andalucia,sevilla,hotel 3 estrellas,74.92999999999999
+12,andalucia,sevilla,hotel 4 estrellas,82.1503125
+12,andalucia,sevilla,hotel 5 estrellas,81.21521739130435
+12,andalucia,sevilla,total,78.86727272727272
+12,aragon,huesca,hotel 3 estrellas,75.945
+12,aragon,huesca,hotel 4 estrellas,74.88125
+12,aragon,huesca,hotel 5 estrellas,75.55
+12,aragon,huesca,total,80.87
+12,aragon,teruel,hotel 3 estrellas,68.2125
+12,aragon,teruel,hotel 4 estrellas,78.80666666666667
+12,aragon,teruel,hotel 5 estrellas,75.55
+12,aragon,teruel,total,75.592
+12,aragon,zaragoza,hotel 3 estrellas,69.97947368421053
+12,aragon,zaragoza,hotel 4 estrellas,64.86818181818181
+12,aragon,zaragoza,hotel 5 estrellas,75.55
+12,aragon,zaragoza,total,66.1086956521739
+12,canarias,las palmas,hotel 3 estrellas,66.06242424242424
+12,canarias,las palmas,hotel 4 estrellas,62.67121212121212
+12,canarias,las palmas,hotel 5 estrellas,75.51480000000001
+12,canarias,las palmas,total,66.35181818181819
+12,canarias,santa cruz de tenerife,hotel 3 estrellas,55.737741935483875
+12,canarias,santa cruz de tenerife,hotel 4 estrellas,56.39032258064516
+12,canarias,santa cruz de tenerife,hotel 5 estrellas,74.78727272727272
+12,canarias,santa cruz de tenerife,total,55.40151515151515
+12,cantabria,cantabria,hotel 3 estrellas,80.5675
+12,cantabria,cantabria,hotel 4 estrellas,87.850625
+12,cantabria,cantabria,hotel 5 estrellas,66.95333333333333
+12,cantabria,cantabria,total,84.98545454545454
+12,castilla y leon,avila,hotel 3 estrellas,82.23142857142857
+12,castilla y leon,avila,hotel 4 estrellas,71.053
+12,castilla y leon,avila,hotel 5 estrellas,82.36600000000001
+12,castilla y leon,avila,total,73.936
+12,castilla y leon,burgos,hotel 3 estrellas,72.10043478260869
+12,castilla y leon,burgos,hotel 4 estrellas,73.77399999999999
+12,castilla y leon,burgos,hotel 5 estrellas,72.3825
+12,castilla y leon,burgos,total,74.86958333333334
+12,castilla y leon,leon,hotel 3 estrellas,77.71222222222222
+12,castilla y leon,leon,hotel 4 estrellas,81.70625
+12,castilla y leon,leon,hotel 5 estrellas,68.51
+12,castilla y leon,leon,total,71.545625
+12,castilla y leon,palencia,hotel 3 estrellas,71.78166666666667
+12,castilla y leon,palencia,hotel 4 estrellas,72.21857142857142
+12,castilla y leon,palencia,hotel 5 estrellas,77.5992619047619
+12,castilla y leon,palencia,total,66.80199999999999
+12,castilla y leon,salamanca,hotel 3 estrellas,66.152
+12,castilla y leon,salamanca,hotel 4 estrellas,66.014375
+12,castilla y leon,salamanca,hotel 5 estrellas,72.853
+12,castilla y leon,salamanca,total,68.87791666666666
+12,castilla y leon,segovia,hotel 3 estrellas,83.10444444444445
+12,castilla y leon,segovia,hotel 4 estrellas,82.38300000000001
+12,castilla y leon,segovia,hotel 5 estrellas,79.08999999999999
+12,castilla y leon,segovia,total,83.14294117647059
+12,castilla y leon,soria,hotel 3 estrellas,76.985
+12,castilla y leon,soria,hotel 4 estrellas,81.04
+12,castilla y leon,soria,hotel 5 estrellas,77.5992619047619
+12,castilla y leon,soria,total,79.06166666666667
+12,castilla y leon,valladolid,hotel 3 estrellas,79.88300000000001
+12,castilla y leon,valladolid,hotel 4 estrellas,80.92333333333333
+12,castilla y leon,valladolid,hotel 5 estrellas,71.01666666666667
+12,castilla y leon,valladolid,total,81.78636363636363
+12,castilla y leon,zamora,hotel 3 estrellas,77.1875
+12,castilla y leon,zamora,hotel 4 estrellas,81.28625
+12,castilla y leon,zamora,hotel 5 estrellas,96.97666666666667
+12,castilla y leon,zamora,total,73.22444444444444
+12,castilla-la mancha,albacete,hotel 3 estrellas,62.63833333333334
+12,castilla-la mancha,albacete,hotel 4 estrellas,74.36166666666666
+12,castilla-la mancha,albacete,hotel 5 estrellas,88.1675
+12,castilla-la mancha,albacete,total,68.85142857142857
+12,castilla-la mancha,ciudad real,hotel 3 estrellas,83.61375
+12,castilla-la mancha,ciudad real,hotel 4 estrellas,73.375
+12,castilla-la mancha,ciudad real,hotel 5 estrellas,82.905
+12,castilla-la mancha,ciudad real,total,73.87944444444445
+12,castilla-la mancha,cuenca,hotel 3 estrellas,69.89333333333333
+12,castilla-la mancha,cuenca,hotel 4 estrellas,73.34333333333333
+12,castilla-la mancha,cuenca,hotel 5 estrellas,88.1675
+12,castilla-la mancha,cuenca,total,72.47333333333334
+12,castilla-la mancha,guadalajara,hotel 3 estrellas,70.64
+12,castilla-la mancha,guadalajara,hotel 4 estrellas,75.03
+12,castilla-la mancha,guadalajara,hotel 5 estrellas,88.1675
+12,castilla-la mancha,guadalajara,total,73.43166666666667
+12,castilla-la mancha,toledo,hotel 3 estrellas,64.7415
+12,castilla-la mancha,toledo,hotel 4 estrellas,79.494375
+12,castilla-la mancha,toledo,hotel 5 estrellas,93.43
+12,castilla-la mancha,toledo,total,75.21304347826087
+12,cataluna,barcelona,hotel 3 estrellas,74.52848484848485
+12,cataluna,barcelona,hotel 4 estrellas,75.6430303030303
+12,cataluna,barcelona,hotel 5 estrellas,80.73791666666666
+12,cataluna,barcelona,total,75.56060606060606
+12,cataluna,girona,hotel 3 estrellas,77.2085
+12,cataluna,girona,hotel 4 estrellas,78.94666666666666
+12,cataluna,girona,hotel 5 estrellas,76.72777777777777
+12,cataluna,girona,total,77.77680000000001
+12,cataluna,lleida,hotel 3 estrellas,84.90222222222222
+12,cataluna,lleida,hotel 4 estrellas,60.163333333333334
+12,cataluna,lleida,hotel 5 estrellas,68.32666666666667
+12,cataluna,lleida,total,75.52749999999999
+12,cataluna,tarragona,hotel 3 estrellas,65.64157894736843
+12,cataluna,tarragona,hotel 4 estrellas,68.15947368421052
+12,cataluna,tarragona,hotel 5 estrellas,75.4
+12,cataluna,tarragona,total,67.66239999999999
+12,comunidad de madrid,madrid,hotel 3 estrellas,71.17212121212121
+12,comunidad de madrid,madrid,hotel 4 estrellas,78.0490909090909
+12,comunidad de madrid,madrid,hotel 5 estrellas,78.135
+12,comunidad de madrid,madrid,total,75.78030303030303
+12,comunidad foral de navarra,navarra,hotel 3 estrellas,80.64999999999999
+12,comunidad foral de navarra,navarra,hotel 4 estrellas,86.720625
+12,comunidad foral de navarra,navarra,hotel 5 estrellas,91.83999999999999
+12,comunidad foral de navarra,navarra,total,83.03
+12,comunitat valenciana,alicante/alacant,hotel 3 estrellas,61.49
+12,comunitat valenciana,alicante/alacant,hotel 4 estrellas,67.60741935483871
+12,comunitat valenciana,alicante/alacant,hotel 5 estrellas,83.60333333333332
+12,comunitat valenciana,alicante/alacant,total,65.2728125
+12,comunitat valenciana,castellon/castello,hotel 3 estrellas,67.29733333333334
+12,comunitat valenciana,castellon/castello,hotel 4 estrellas,73.89823529411764
+12,comunitat valenciana,castellon/castello,hotel 5 estrellas,80.53466666666665
+12,comunitat valenciana,castellon/castello,total,71.55571428571429
+12,comunitat valenciana,valencia/valencia,hotel 3 estrellas,73.30275862068966
+12,comunitat valenciana,valencia/valencia,hotel 4 estrellas,73.09896551724138
+12,comunitat valenciana,valencia/valencia,hotel 5 estrellas,77.466
+12,comunitat valenciana,valencia/valencia,total,73.83125
+12,extremadura,badajoz,hotel 3 estrellas,61.33
+12,extremadura,badajoz,hotel 4 estrellas,79.21428571428571
+12,extremadura,badajoz,hotel 5 estrellas,80.35444444444445
+12,extremadura,badajoz,total,77.205
+12,extremadura,caceres,hotel 3 estrellas,78.726
+12,extremadura,caceres,hotel 4 estrellas,82.20333333333333
+12,extremadura,caceres,hotel 5 estrellas,88.65125
+12,extremadura,caceres,total,81.4257894736842
+12,galicia,a coruna,hotel 3 estrellas,86.76545454545455
+12,galicia,a coruna,hotel 4 estrellas,82.10944444444445
+12,galicia,a coruna,hotel 5 estrellas,82.41181818181818
+12,galicia,a coruna,total,81.79833333333333
+12,galicia,lugo,hotel 3 estrellas,79.55499999999999
+12,galicia,lugo,hotel 4 estrellas,82.90428571428572
+12,galicia,lugo,hotel 5 estrellas,98.925
+12,galicia,lugo,total,82.97857142857143
+12,galicia,ourense,hotel 3 estrellas,68.05
+12,galicia,ourense,hotel 4 estrellas,75.12666666666667
+12,galicia,ourense,hotel 5 estrellas,87.36190235690235
+12,galicia,ourense,total,72.67999999999999
+12,galicia,pontevedra,hotel 3 estrellas,48.54545454545455
+12,galicia,pontevedra,hotel 4 estrellas,68.54882352941176
+12,galicia,pontevedra,hotel 5 estrellas,80.74888888888889
+12,galicia,pontevedra,total,64.97285714285715
+12,illes balears,illes balears,hotel 3 estrellas,74.36749999999999
+12,illes balears,illes balears,hotel 4 estrellas,79.65
+12,illes balears,illes balears,hotel 5 estrellas,90.79882352941176
+12,illes balears,illes balears,total,79.66848484848485
+12,la rioja,la rioja,hotel 3 estrellas,83.30916666666667
+12,la rioja,la rioja,hotel 4 estrellas,75.82875
+12,la rioja,la rioja,hotel 5 estrellas,60.38999999999999
+12,la rioja,la rioja,total,77.73142857142857
+12,pais vasco,araba/alava,hotel 3 estrellas,69.647
+12,pais vasco,araba/alava,hotel 4 estrellas,79.8475
+12,pais vasco,araba/alava,hotel 5 estrellas,62.71600000000001
+12,pais vasco,araba/alava,total,79.14
+12,pais vasco,bizkaia,hotel 3 estrellas,78.1495238095238
+12,pais vasco,bizkaia,hotel 4 estrellas,86.5092
+12,pais vasco,bizkaia,hotel 5 estrellas,83.4775
+12,pais vasco,bizkaia,total,84.3968
+12,pais vasco,gipuzkoa,hotel 3 estrellas,78.9821052631579
+12,pais vasco,gipuzkoa,hotel 4 estrellas,90.8152
+12,pais vasco,gipuzkoa,hotel 5 estrellas,94.145
+12,pais vasco,gipuzkoa,total,89.25814814814815
+12,principado de asturias,asturias,hotel 3 estrellas,83.89190476190477
+12,principado de asturias,asturias,hotel 4 estrellas,79.06565217391304
+12,principado de asturias,asturias,hotel 5 estrellas,87.47666666666667
+12,principado de asturias,asturias,total,83.94375000000001
+12,region de murcia,murcia,hotel 3 estrellas,74.85863636363636
+12,region de murcia,murcia,hotel 4 estrellas,74.38809523809523
+12,region de murcia,murcia,hotel 5 estrellas,87.0775
+12,region de murcia,murcia,total,70.79161290322581

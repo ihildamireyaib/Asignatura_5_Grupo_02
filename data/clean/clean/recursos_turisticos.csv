@@ -1,0 +1,345 @@
+﻿categoria,comunidad autonoma,provincia,valoracion_por_categoria_promedio,valoracion_general_promedio,total_opiniones_categoria_promedio
+comida y bebida,andalucía,almeria,5.0,4.19,6.0
+comida y bebida,andalucía,cadiz,4.57,4.26,47.0
+comida y bebida,andalucía,cordoba,4.97,4.29,16.0
+comida y bebida,andalucía,granada,4.81,4.37,771.0
+comida y bebida,andalucía,huelva,1.0,4.11,2.0
+comida y bebida,andalucía,jaen,5.0,4.33,9.0
+comida y bebida,andalucía,malaga,4.84,4.43,1395.0
+comida y bebida,andalucía,sevilla,4.76,4.34,8170.0
+comida y bebida,aragón,huesca,4.6,4.25,40.0
+comida y bebida,aragón,zaragoza,4.03,4.21,35.0
+comida y bebida,canarias,las palmas,3.71,4.28,443.0
+comida y bebida,canarias,santa cruz de tenerife,4.31,4.26,72.0
+comida y bebida,cantabria,cantabria,4.65,4.27,26.0
+comida y bebida,castilla - la mancha,albacete,4.88,4.15,33.0
+comida y bebida,castilla - la mancha,ciudad real,5.0,4.29,41.0
+comida y bebida,castilla - la mancha,cuenca,4.68,4.19,102.0
+comida y bebida,castilla - la mancha,guadalajara,3.0,4.04,4.0
+comida y bebida,castilla - la mancha,toledo,4.94,4.18,180.0
+comida y bebida,castilla y león,avila,4.72,4.23,20.0
+comida y bebida,castilla y león,burgos,4.9,4.28,158.0
+comida y bebida,castilla y león,leon,4.94,4.21,231.0
+comida y bebida,castilla y león,salamanca,4.84,4.17,54.0
+comida y bebida,castilla y león,segovia,5.0,4.07,3.0
+comida y bebida,castilla y león,soria,4.5,3.97,4.0
+comida y bebida,castilla y león,valladolid,4.44,4.06,252.0
+comida y bebida,cataluña,barcelona,4.67,4.05,3911.0
+comida y bebida,cataluña,girona,4.57,4.24,183.0
+comida y bebida,cataluña,lleida,4.81,4.27,19.0
+comida y bebida,cataluña,tarragona,4.67,4.2,481.0
+comida y bebida,comunidad de madrid,madrid,4.71,4.1,5856.0
+comida y bebida,comunidad foral de navarra,navarra,4.63,4.23,135.0
+comida y bebida,comunitat valenciana,alicante/alacant,4.52,4.28,760.0
+comida y bebida,comunitat valenciana,valencia/valencia,4.79,4.15,369.0
+comida y bebida,extremadura,caceres,4.5,4.33,6.0
+comida y bebida,galicia,a coruna,4.21,4.21,75.0
+comida y bebida,galicia,lugo,4.4,4.28,10.0
+comida y bebida,galicia,pontevedra,4.41,4.17,237.0
+comida y bebida,illes balears,illes balears,4.86,4.33,2196.0
+comida y bebida,la rioja,la rioja,4.62,4.31,110.0
+comida y bebida,país vasco,araba/alava,4.37,4.41,303.0
+comida y bebida,país vasco,bizkaia,4.31,4.31,319.0
+comida y bebida,país vasco,gipuzkoa,4.44,4.41,1099.0
+comida y bebida,principado de asturias,asturias,4.33,4.35,124.0
+comida y bebida,región de murcia,murcia,3.99,4.2,320.0
+compras,andalucía,almeria,4.23,4.19,2490.0
+compras,andalucía,cadiz,4.16,4.26,1319.0
+compras,andalucía,cordoba,4.28,4.29,1822.0
+compras,andalucía,granada,4.34,4.37,7661.0
+compras,andalucía,huelva,4.15,4.11,1395.0
+compras,andalucía,jaen,4.55,4.33,484.0
+compras,andalucía,malaga,4.36,4.43,19512.0
+compras,andalucía,sevilla,3.84,4.34,7574.0
+compras,aragón,huesca,4.25,4.25,279.0
+compras,aragón,teruel,4.16,4.28,129.0
+compras,aragón,zaragoza,4.41,4.21,3119.0
+compras,canarias,las palmas,3.9,4.28,20086.0
+compras,canarias,santa cruz de tenerife,4.07,4.26,9442.0
+compras,cantabria,cantabria,4.07,4.27,1328.0
+compras,castilla - la mancha,albacete,3.36,4.15,90.0
+compras,castilla - la mancha,ciudad real,4.64,4.29,147.0
+compras,castilla - la mancha,cuenca,4.52,4.19,59.0
+compras,castilla - la mancha,guadalajara,4.49,4.04,88.0
+compras,castilla - la mancha,toledo,4.76,4.18,2638.0
+compras,castilla y león,avila,3.71,4.23,82.0
+compras,castilla y león,burgos,4.13,4.28,148.0
+compras,castilla y león,leon,4.31,4.21,389.0
+compras,castilla y león,palencia,4.38,4.35,146.0
+compras,castilla y león,salamanca,4.47,4.17,470.0
+compras,castilla y león,segovia,4.57,4.07,395.0
+compras,castilla y león,soria,4.51,3.97,56.0
+compras,castilla y león,valladolid,4.08,4.06,485.0
+compras,castilla y león,zamora,4.36,4.17,242.0
+compras,cataluña,barcelona,3.75,4.05,95381.0
+compras,cataluña,girona,4.09,4.24,3158.0
+compras,cataluña,lleida,4.4,4.27,233.0
+compras,cataluña,tarragona,4.19,4.2,2200.0
+compras,comunidad de madrid,madrid,3.83,4.1,89796.0
+compras,comunidad foral de navarra,navarra,4.29,4.23,798.0
+compras,comunitat valenciana,alicante/alacant,4.22,4.28,12577.0
+compras,comunitat valenciana,castellon/castello,4.41,4.2,773.0
+compras,comunitat valenciana,valencia/valencia,3.72,4.15,81279.0
+compras,extremadura,badajoz,4.56,4.29,605.0
+compras,extremadura,caceres,4.54,4.33,545.0
+compras,galicia,a coruna,3.99,4.21,5636.0
+compras,galicia,lugo,4.37,4.28,221.0
+compras,galicia,ourense,3.69,4.15,192.0
+compras,galicia,pontevedra,4.27,4.17,3054.0
+compras,illes balears,illes balears,4.17,4.33,22175.0
+compras,la rioja,la rioja,4.36,4.31,872.0
+compras,país vasco,araba/alava,3.88,4.41,300.0
+compras,país vasco,bizkaia,3.8,4.31,694.0
+compras,país vasco,gipuzkoa,4.35,4.41,2233.0
+compras,principado de asturias,asturias,4.23,4.35,2445.0
+compras,región de murcia,murcia,3.89,4.2,1222.0
+otros,andalucía,almeria,4.31,4.19,238.0
+otros,andalucía,cadiz,4.12,4.26,284.0
+otros,andalucía,cordoba,4.46,4.29,478.0
+otros,andalucía,granada,4.48,4.37,161.0
+otros,andalucía,huelva,4.09,4.11,164.0
+otros,andalucía,jaen,4.24,4.33,765.0
+otros,andalucía,malaga,4.25,4.43,1156.0
+otros,andalucía,sevilla,3.68,4.34,431.0
+otros,aragón,huesca,4.26,4.25,61.0
+otros,aragón,teruel,4.17,4.28,5064.0
+otros,aragón,zaragoza,3.75,4.21,158.0
+otros,canarias,las palmas,4.32,4.28,176.5
+otros,canarias,santa cruz de tenerife,4.6,4.26,927.0
+otros,cantabria,cantabria,4.29,4.27,232.0
+otros,castilla - la mancha,albacete,3.41,4.15,78.0
+otros,castilla - la mancha,ciudad real,4.21,4.29,156.0
+otros,castilla - la mancha,cuenca,4.51,4.19,3406.0
+otros,castilla - la mancha,guadalajara,3.98,4.04,45.0
+otros,castilla - la mancha,toledo,4.06,4.18,82.0
+otros,castilla y león,avila,3.61,4.23,173.0
+otros,castilla y león,burgos,4.53,4.28,428.0
+otros,castilla y león,leon,3.98,4.21,146.0
+otros,castilla y león,palencia,5.0,4.35,16.0
+otros,castilla y león,salamanca,4.17,4.17,760.0
+otros,castilla y león,segovia,4.22,4.07,248.0
+otros,castilla y león,soria,3.82,3.97,60.0
+otros,castilla y león,valladolid,4.45,4.06,83.0
+otros,castilla y león,zamora,3.68,4.17,378.0
+otros,cataluña,barcelona,3.9,4.05,2019.0
+otros,cataluña,girona,4.07,4.24,798.0
+otros,cataluña,lleida,3.88,4.27,79.0
+otros,cataluña,tarragona,4.01,4.2,1769.0
+otros,comunidad de madrid,madrid,3.97,4.1,1624.0
+otros,comunidad foral de navarra,navarra,4.27,4.23,500.0
+otros,comunitat valenciana,alicante/alacant,4.26,4.28,392.0
+otros,comunitat valenciana,castellon/castello,3.95,4.2,247.0
+otros,comunitat valenciana,valencia/valencia,4.49,4.15,621.0
+otros,extremadura,badajoz,3.9,4.29,311.0
+otros,extremadura,caceres,4.42,4.33,727.0
+otros,galicia,a coruna,4.09,4.21,200.0
+otros,galicia,lugo,3.88,4.28,192.0
+otros,galicia,ourense,4.73,4.15,26.0
+otros,galicia,pontevedra,4.43,4.17,119.0
+otros,illes balears,illes balears,4.21,4.33,295.5
+otros,la rioja,la rioja,4.09,4.31,363.0
+otros,país vasco,bizkaia,4.87,4.31,794.0
+otros,país vasco,gipuzkoa,4.01,4.41,57.0
+otros,principado de asturias,asturias,4.4,4.35,92.0
+otros,región de murcia,murcia,3.14,4.2,7.0
+paisaje naturaleza,andalucía,almeria,4.32,4.19,23376.0
+paisaje naturaleza,andalucía,cadiz,4.27,4.26,12349.5
+paisaje naturaleza,andalucía,cordoba,4.32,4.29,3767.0
+paisaje naturaleza,andalucía,granada,4.52,4.37,18491.5
+paisaje naturaleza,andalucía,huelva,4.12,4.11,8395.5
+paisaje naturaleza,andalucía,jaen,4.44,4.33,4366.0
+paisaje naturaleza,andalucía,malaga,4.44,4.43,109647.5
+paisaje naturaleza,andalucía,sevilla,4.47,4.34,21476.5
+paisaje naturaleza,aragón,huesca,4.56,4.25,17445.0
+paisaje naturaleza,aragón,teruel,4.32,4.28,3578.5
+paisaje naturaleza,aragón,zaragoza,4.36,4.21,5887.5
+paisaje naturaleza,canarias,las palmas,4.34,4.28,200377.5
+paisaje naturaleza,canarias,santa cruz de tenerife,4.31,4.26,190067.0
+paisaje naturaleza,cantabria,cantabria,4.36,4.27,37946.0
+paisaje naturaleza,castilla - la mancha,albacete,4.38,4.15,3169.0
+paisaje naturaleza,castilla - la mancha,ciudad real,4.36,4.29,3026.5
+paisaje naturaleza,castilla - la mancha,cuenca,4.42,4.19,3251.0
+paisaje naturaleza,castilla - la mancha,guadalajara,4.19,4.04,1303.0
+paisaje naturaleza,castilla - la mancha,toledo,4.16,4.18,1715.0
+paisaje naturaleza,castilla y león,avila,4.56,4.23,1873.5
+paisaje naturaleza,castilla y león,burgos,4.44,4.28,6285.0
+paisaje naturaleza,castilla y león,leon,4.52,4.21,4506.5
+paisaje naturaleza,castilla y león,palencia,4.36,4.35,398.5
+paisaje naturaleza,castilla y león,salamanca,4.39,4.17,3319.0
+paisaje naturaleza,castilla y león,segovia,4.14,4.07,4583.0
+paisaje naturaleza,castilla y león,soria,4.14,3.97,2792.0
+paisaje naturaleza,castilla y león,valladolid,4.18,4.06,8696.5
+paisaje naturaleza,castilla y león,zamora,4.38,4.17,2116.0
+paisaje naturaleza,cataluña,barcelona,4.13,4.05,200444.0
+paisaje naturaleza,cataluña,girona,4.38,4.24,61683.0
+paisaje naturaleza,cataluña,lleida,4.38,4.27,9898.0
+paisaje naturaleza,cataluña,tarragona,4.26,4.2,33701.0
+paisaje naturaleza,ceuta,ceuta,3.67,3.67,7.0
+paisaje naturaleza,comunidad de madrid,madrid,4.19,4.1,121795.0
+paisaje naturaleza,comunidad foral de navarra,navarra,4.33,4.23,7007.0
+paisaje naturaleza,comunitat valenciana,alicante/alacant,4.36,4.28,82423.5
+paisaje naturaleza,comunitat valenciana,castellon/castello,4.22,4.2,6933.5
+paisaje naturaleza,comunitat valenciana,valencia/valencia,4.23,4.15,90775.5
+paisaje naturaleza,extremadura,badajoz,4.4,4.29,1116.0
+paisaje naturaleza,extremadura,caceres,4.5,4.33,5814.0
+paisaje naturaleza,galicia,a coruna,4.39,4.21,18973.5
+paisaje naturaleza,galicia,lugo,4.57,4.28,8089.0
+paisaje naturaleza,galicia,ourense,4.42,4.15,1840.5
+paisaje naturaleza,galicia,pontevedra,4.29,4.17,15699.0
+paisaje naturaleza,illes balears,illes balears,4.42,4.33,203636.0
+paisaje naturaleza,la rioja,la rioja,4.4,4.31,18299.5
+paisaje naturaleza,melilla,melilla,4.83,3.94,39.0
+paisaje naturaleza,país vasco,araba/alava,4.66,4.41,11468.0
+paisaje naturaleza,país vasco,bizkaia,4.38,4.31,7925.0
+paisaje naturaleza,país vasco,gipuzkoa,4.61,4.41,26976.5
+paisaje naturaleza,principado de asturias,asturias,4.42,4.35,44006.5
+paisaje naturaleza,región de murcia,murcia,4.4,4.2,2633.0
+paisaje urbano,andalucía,almeria,4.25,4.19,14317.666666666666
+paisaje urbano,andalucía,cadiz,4.35,4.26,8809.0
+paisaje urbano,andalucía,cordoba,4.3,4.29,93962.0
+paisaje urbano,andalucía,granada,4.35,4.37,153042.0
+paisaje urbano,andalucía,huelva,4.23,4.11,9984.0
+paisaje urbano,andalucía,jaen,4.3,4.33,16236.333333333334
+paisaje urbano,andalucía,malaga,4.43,4.43,158253.0
+paisaje urbano,andalucía,sevilla,4.41,4.34,218278.66666666666
+paisaje urbano,aragón,huesca,4.12,4.25,10915.666666666666
+paisaje urbano,aragón,teruel,4.27,4.28,11014.666666666666
+paisaje urbano,aragón,zaragoza,4.34,4.21,41351.666666666664
+paisaje urbano,canarias,las palmas,4.27,4.28,51395.0
+paisaje urbano,canarias,santa cruz de tenerife,4.28,4.26,66584.0
+paisaje urbano,cantabria,cantabria,4.28,4.27,27506.666666666668
+paisaje urbano,castilla - la mancha,albacete,4.09,4.15,3662.6666666666665
+paisaje urbano,castilla - la mancha,ciudad real,4.33,4.29,7266.333333333333
+paisaje urbano,castilla - la mancha,cuenca,4.27,4.19,13771.333333333334
+paisaje urbano,castilla - la mancha,guadalajara,4.18,4.04,6159.333333333333
+paisaje urbano,castilla - la mancha,toledo,4.19,4.18,55768.666666666664
+paisaje urbano,castilla y león,avila,4.42,4.23,13406.666666666666
+paisaje urbano,castilla y león,burgos,4.35,4.28,19775.666666666668
+paisaje urbano,castilla y león,leon,4.22,4.21,19169.333333333332
+paisaje urbano,castilla y león,palencia,4.45,4.35,4983.666666666667
+paisaje urbano,castilla y león,salamanca,4.24,4.17,31971.666666666668
+paisaje urbano,castilla y león,segovia,4.12,4.07,27927.666666666668
+paisaje urbano,castilla y león,soria,4.17,3.97,6300.333333333333
+paisaje urbano,castilla y león,valladolid,4.14,4.06,13695.0
+paisaje urbano,castilla y león,zamora,4.19,4.17,5871.666666666667
+paisaje urbano,cataluña,barcelona,4.07,4.05,732080.0
+paisaje urbano,cataluña,girona,4.24,4.24,50915.333333333336
+paisaje urbano,cataluña,lleida,4.29,4.27,7170.666666666667
+paisaje urbano,cataluña,tarragona,4.23,4.2,53439.0
+paisaje urbano,comunidad de madrid,madrid,4.15,4.1,458465.6666666667
+paisaje urbano,comunidad foral de navarra,navarra,4.25,4.23,19679.666666666668
+paisaje urbano,comunitat valenciana,alicante/alacant,4.28,4.28,67887.66666666667
+paisaje urbano,comunitat valenciana,castellon/castello,4.14,4.2,13212.0
+paisaje urbano,comunitat valenciana,valencia/valencia,4.25,4.15,114505.33333333333
+paisaje urbano,extremadura,badajoz,4.26,4.29,18348.0
+paisaje urbano,extremadura,caceres,4.31,4.33,23513.666666666668
+paisaje urbano,galicia,a coruna,4.26,4.21,50198.333333333336
+paisaje urbano,galicia,lugo,4.33,4.28,8871.666666666666
+paisaje urbano,galicia,ourense,4.18,4.15,6494.666666666667
+paisaje urbano,galicia,pontevedra,4.07,4.17,15891.666666666666
+paisaje urbano,illes balears,illes balears,4.21,4.33,107418.0
+paisaje urbano,la rioja,la rioja,4.29,4.31,11493.0
+paisaje urbano,melilla,melilla,4.0,3.94,2.0
+paisaje urbano,país vasco,araba/alava,4.46,4.41,7810.666666666667
+paisaje urbano,país vasco,bizkaia,4.38,4.31,56425.0
+paisaje urbano,país vasco,gipuzkoa,4.43,4.41,26949.0
+paisaje urbano,principado de asturias,asturias,4.37,4.35,40762.333333333336
+paisaje urbano,región de murcia,murcia,4.32,4.2,9308.333333333334
+servicios,andalucía,almeria,4.19,4.19,430.0
+servicios,andalucía,cadiz,4.74,4.26,39.0
+servicios,andalucía,cordoba,4.3,4.29,22.0
+servicios,andalucía,granada,4.47,4.37,1868.0
+servicios,andalucía,huelva,4.05,4.11,99.0
+servicios,andalucía,jaen,4.34,4.33,84.0
+servicios,andalucía,malaga,4.62,4.43,51898.0
+servicios,andalucía,sevilla,4.06,4.34,4859.0
+servicios,aragón,huesca,4.88,4.25,533.0
+servicios,aragón,teruel,4.1,4.28,21.0
+servicios,aragón,zaragoza,4.05,4.21,61.0
+servicios,canarias,las palmas,3.72,4.28,2863.0
+servicios,canarias,santa cruz de tenerife,3.86,4.26,3753.0
+servicios,cantabria,cantabria,3.94,4.27,4877.0
+servicios,castilla - la mancha,albacete,4.08,4.15,9.0
+servicios,castilla - la mancha,ciudad real,3.0,4.29,3.0
+servicios,castilla - la mancha,cuenca,5.0,4.19,6.0
+servicios,castilla - la mancha,guadalajara,5.0,4.04,1.0
+servicios,castilla - la mancha,toledo,3.33,4.18,29.0
+servicios,castilla y león,burgos,2.32,4.28,12.0
+servicios,castilla y león,leon,3.51,4.21,307.0
+servicios,castilla y león,palencia,5.0,4.35,4.0
+servicios,castilla y león,salamanca,3.87,4.17,1337.0
+servicios,castilla y león,segovia,3.39,4.07,141.0
+servicios,castilla y león,soria,2.0,3.97,2.0
+servicios,castilla y león,valladolid,2.7,4.06,292.0
+servicios,castilla y león,zamora,5.0,4.17,2.0
+servicios,cataluña,barcelona,4.03,4.05,159935.0
+servicios,cataluña,girona,3.82,4.24,1146.0
+servicios,cataluña,lleida,3.81,4.27,313.0
+servicios,cataluña,tarragona,3.44,4.2,9269.0
+servicios,comunidad de madrid,madrid,3.92,4.1,42370.0
+servicios,comunidad foral de navarra,navarra,1.93,4.23,108.0
+servicios,comunitat valenciana,alicante/alacant,3.73,4.28,29657.0
+servicios,comunitat valenciana,castellon/castello,4.44,4.2,373.0
+servicios,comunitat valenciana,valencia/valencia,4.56,4.15,7124.0
+servicios,extremadura,caceres,4.99,4.33,60.0
+servicios,galicia,a coruna,4.04,4.21,605.0
+servicios,galicia,lugo,4.19,4.28,560.0
+servicios,galicia,ourense,3.34,4.15,37.0
+servicios,galicia,pontevedra,4.14,4.17,1424.0
+servicios,illes balears,illes balears,4.23,4.33,46354.0
+servicios,la rioja,la rioja,4.81,4.31,10.0
+servicios,país vasco,araba/alava,5.0,4.41,18.0
+servicios,país vasco,bizkaia,4.03,4.31,13509.0
+servicios,país vasco,gipuzkoa,3.84,4.41,140.0
+servicios,principado de asturias,asturias,3.91,4.35,2389.0
+servicios,región de murcia,murcia,2.83,4.2,6.0
+vida nocturna,andalucía,almeria,3.72,4.19,5362.0
+vida nocturna,andalucía,cadiz,4.08,4.26,2343.0
+vida nocturna,andalucía,cordoba,4.3,4.29,1908.0
+vida nocturna,andalucía,granada,3.92,4.37,10900.0
+vida nocturna,andalucía,huelva,4.03,4.11,1623.0
+vida nocturna,andalucía,jaen,4.0,4.33,992.0
+vida nocturna,andalucía,malaga,4.3,4.43,56036.0
+vida nocturna,andalucía,sevilla,4.05,4.34,39053.0
+vida nocturna,aragón,huesca,3.85,4.25,1293.0
+vida nocturna,aragón,teruel,4.35,4.28,950.0
+vida nocturna,aragón,zaragoza,3.75,4.21,1614.0
+vida nocturna,canarias,las palmas,4.24,4.28,129544.0
+vida nocturna,canarias,santa cruz de tenerife,4.06,4.26,62671.0
+vida nocturna,cantabria,cantabria,4.02,4.27,5819.0
+vida nocturna,castilla - la mancha,albacete,4.21,4.15,573.0
+vida nocturna,castilla - la mancha,ciudad real,4.17,4.29,385.0
+vida nocturna,castilla - la mancha,cuenca,3.91,4.19,760.0
+vida nocturna,castilla - la mancha,guadalajara,3.23,4.04,447.0
+vida nocturna,castilla - la mancha,toledo,3.99,4.18,434.0
+vida nocturna,castilla y león,avila,4.04,4.23,397.0
+vida nocturna,castilla y león,burgos,3.95,4.28,970.0
+vida nocturna,castilla y león,leon,3.97,4.21,1480.0
+vida nocturna,castilla y león,palencia,4.23,4.35,379.0
+vida nocturna,castilla y león,salamanca,3.66,4.17,3701.0
+vida nocturna,castilla y león,segovia,3.91,4.07,263.0
+vida nocturna,castilla y león,soria,4.2,3.97,154.0
+vida nocturna,castilla y león,valladolid,4.01,4.06,1293.0
+vida nocturna,castilla y león,zamora,4.27,4.17,462.0
+vida nocturna,cataluña,barcelona,3.95,4.05,119743.0
+vida nocturna,cataluña,girona,3.8,4.24,12856.0
+vida nocturna,cataluña,lleida,3.84,4.27,1184.0
+vida nocturna,cataluña,tarragona,4.1,4.2,22730.0
+vida nocturna,comunidad de madrid,madrid,3.85,4.1,100430.0
+vida nocturna,comunidad foral de navarra,navarra,3.72,4.23,2565.0
+vida nocturna,comunitat valenciana,alicante/alacant,4.03,4.28,84389.0
+vida nocturna,comunitat valenciana,castellon/castello,3.88,4.2,2406.0
+vida nocturna,comunitat valenciana,valencia/valencia,3.72,4.15,9307.0
+vida nocturna,extremadura,badajoz,4.31,4.29,2109.0
+vida nocturna,extremadura,caceres,3.95,4.33,1377.0
+vida nocturna,galicia,a coruna,3.74,4.21,5653.0
+vida nocturna,galicia,lugo,4.18,4.28,502.0
+vida nocturna,galicia,ourense,3.7,4.15,660.0
+vida nocturna,galicia,pontevedra,4.0,4.17,3092.0
+vida nocturna,illes balears,illes balears,4.12,4.33,122452.0
+vida nocturna,la rioja,la rioja,3.69,4.31,1866.0
+vida nocturna,país vasco,araba/alava,3.82,4.41,1138.0
+vida nocturna,país vasco,bizkaia,4.21,4.31,5615.0
+vida nocturna,país vasco,gipuzkoa,4.14,4.41,5503.0
+vida nocturna,principado de asturias,asturias,4.18,4.35,9626.0
+vida nocturna,región de murcia,murcia,3.62,4.2,1488.0

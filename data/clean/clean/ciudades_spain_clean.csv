@@ -1,0 +1,784 @@
+﻿ciudad,latitud,longitud,pais,division_administrativa,poblacion,id_ciudad
+madrid,40.4169,-3.7033,españa,comunidad de madrid,6211000.0,1724616994
+barcelona,41.3833,2.1833,españa,cataluña,4800000.0,1724594040
+valencia,39.47,-0.3764,españa,comunidad valenciana,1595000.0,1724981666
+sevilla,37.39,-5.99,españa,andalucía,1100000.0,1724991838
+málaga,36.7194,-4.42,españa,andalucía,967250.0,1724397372
+bilbao,43.2569,-2.9236,españa,país vasco,775000.0,1724331267
+zaragoza,41.65,-0.8833,españa,aragón,686986.0,1724907391
+murcia,37.9861,-1.1303,españa,región de murcia,672773.0,1724107739
+las palmas,28.1258,-15.4353,españa,islas canarias,635000.0,1724501748
+palma,39.5667,2.65,españa,islas baleares,550000.0,1724728111
+santa cruz,28.4667,-16.25,españa,islas canarias,538000.0,1724813158
+alicante,38.3453,-0.4831,españa,comunidad valenciana,358720.0,1724923163
+córdoba,37.89,-4.78,españa,andalucía,323763.0,1724706440
+valladolid,41.6528,-4.7236,españa,castille-leon,300618.0,1724133771
+vigo,42.2314,-8.7124,españa,galicia,293977.0,1724045676
+gijón,43.5333,-5.7,españa,principado de asturias,268561.0,1724170659
+vitoria-gasteiz,42.85,-2.6833,españa,país vasco,257968.0,1724975338
+a coruña,43.365,-8.41,españa,galicia,249261.0,1724417375
+elche,38.2669,-0.6983,españa,comunidad valenciana,243128.0,1724611437
+granada,37.1781,-3.6008,españa,andalucía,232717.0,1724929320
+tarrasa,41.57,2.013,españa,cataluña,228708.0,1724377964
+badalona,41.4489,2.2461,españa,cataluña,227083.0,1724090334
+sabadell,41.5486,2.1075,españa,cataluña,222177.0,1724348384
+oviedo,43.36,-5.845,españa,principado de asturias,220543.0,1724090743
+cartagena,37.6019,-0.9842,españa,región de murcia,219777.0,1724143241
+jerez de la frontera,36.6817,-6.1378,españa,andalucía,213688.0,1724866806
+móstoles,40.3333,-3.8667,españa,comunidad de madrid,209639.0,1724412875
+pamplona,42.8167,-1.65,españa,navarra,207777.0,1724483329
+almería,36.8417,-2.4639,españa,andalucía,202675.0,1724745640
+alcalá de henares,40.4667,-3.3667,españa,comunidad de madrid,196888.0,1724663253
+leganés,40.3281,-3.7644,españa,comunidad de madrid,194084.0,1724900225
+fuenlabrada,40.2833,-3.8,españa,comunidad de madrid,190790.0,1724000348
+getafe,40.3047,-3.7311,españa,comunidad de madrid,189906.0,1724750196
+donostia,43.3214,-1.9856,españa,país vasco,189093.0,1724910555
+castellón de la plana,39.9831,-0.0331,españa,comunidad valenciana,180379.0,1724579885
+burgos,42.35,-3.7067,españa,castille-leon,175895.0,1724993285
+albacete,38.9956,-1.8558,españa,castille-la mancha,174137.0,1724000069
+santander,43.4628,-3.805,españa,cantabria,174101.0,1724247413
+alcorcón,40.35,-3.8333,españa,comunidad de madrid,173625.0,1724318578
+guadalajara,40.6337,-3.1674,españa,castille-la mancha,161683.0,1724317859
+la laguna,28.4853,-16.3167,españa,islas canarias,160258.0,1724625025
+marbella,36.5167,-4.8833,españa,andalucía,159000.0,1724685705
+girona,41.9844,2.8211,españa,cataluña,156423.0,1724386661
+logroño,42.465,-2.4456,españa,la rioja,151164.0,1724721513
+badajoz,38.8803,-6.9753,españa,extremadura,150570.0,1724759742
+salamanca,40.965,-5.6642,españa,castille-leon,144866.0,1724960825
+lleida,41.6167,0.6333,españa,cataluña,144739.0,1724114678
+huelva,37.25,-6.95,españa,andalucía,143290.0,1724420824
+tarragona,41.1175,1.2528,españa,cataluña,141151.0,1724296961
+dos hermanas,37.2836,-5.9222,españa,andalucía,140430.0,1724272711
+parla,40.2372,-3.7742,españa,comunidad de madrid,134833.0,1724153608
+mataró,41.5333,2.45,españa,cataluña,129870.0,1724901780
+torrejón de ardoz,40.4614,-3.4978,españa,comunidad de madrid,127132.0,1724711203
+algeciras,36.1275,-5.4539,españa,andalucía,124978.0,1724355681
+león,42.6056,-5.57,españa,castille-leon,122051.0,1724907542
+alcobendas,40.5333,-3.6333,españa,comunidad de madrid,117041.0,1724354998
+jaén,37.7667,-3.7711,españa,andalucía,112074.0,1724699771
+cádiz,36.535,-6.2975,españa,andalucía,110914.0,1724502822
+reus,41.156,1.108,españa,cataluña,109930.0,1724192207
+roquetas de mar,36.7642,-2.6147,españa,andalucía,109204.0,1724749177
+ourense,42.3364,-7.8633,españa,galicia,104891.0,1724571895
+telde,27.9833,-15.4167,españa,islas canarias,102769.0,1724281666
+san vicente de baracaldo,43.2972,-2.9917,españa,país vasco,101984.0,1724451934
+vaciamadrid,40.3394,-3.5181,españa,comunidad de madrid,100250.0,1724369937
+santiago de compostela,42.8778,-8.5444,españa,galicia,99536.0,1724547778
+lugo,43.0167,-7.55,españa,galicia,99482.0,1724547526
+san cugat del vallés,41.4667,2.0833,españa,cataluña,98621.0,1724196400
+las rozas de madrid,40.4917,-3.8733,españa,comunidad de madrid,98590.0,1724629395
+lorca,37.6798,-1.6944,españa,región de murcia,98334.0,1724565149
+cáceres,39.4833,-6.3667,españa,extremadura,96441.0,1724532670
+san sebastián de los reyes,40.5469,-3.6258,españa,comunidad de madrid,94969.0,1724422840
+torrevieja,37.9778,-0.6833,españa,comunidad valenciana,94803.0,1724485635
+san fernando,36.4667,-6.2,españa,andalucía,93645.0,1724235367
+mijas,36.6,-4.6333,españa,andalucía,93302.0,1724011980
+el ejido,36.7831,-2.8167,españa,andalucía,90135.0,1724399333
+el puerto de santa maría,36.6015,-6.2381,españa,andalucía,89960.0,1724087455
+chiclana de la frontera,36.4167,-6.15,españa,andalucía,89794.0,1724794663
+torrente,39.4389,-0.4656,españa,comunidad valenciana,89401.0,1724305866
+arona,28.1,-16.6667,españa,islas canarias,86624.0,1724300501
+toledo,39.8567,-4.0244,españa,castille-la mancha,86526.0,1724171411
+vélez-málaga,36.7833,-4.1,españa,andalucía,85990.0,1724206889
+ciudad de melilla,35.2922,-2.9408,españa,melilla,85985.0,1724144891
+fuengirola,36.5417,-4.625,españa,andalucía,85859.0,1724094287
+san baudilio de llobregat,41.336,2.043,españa,cataluña,84831.0,1724214083
+valdemoro,40.1908,-3.6742,españa,comunidad de madrid,83507.0,1724347455
+talavera de la reina,39.9583,-4.8328,españa,castille-la mancha,83477.0,1724716966
+ciudad de ceuta,35.8883,-5.3156,españa,ceuta,83229.0,1724324416
+pontevedra,42.4333,-8.6333,españa,galicia,83077.0,1724789643
+rubí,41.4933,2.0325,españa,cataluña,81532.0,1724552367
+orihuela,38.0856,-0.9469,españa,comunidad valenciana,80784.0,1724864615
+manresa,41.7294,1.8272,españa,cataluña,80201.0,1724989137
+gandía,38.9667,-0.1833,españa,comunidad valenciana,80095.0,1724131747
+estepona,36.4264,-5.1472,españa,andalucía,78413.0,1724460361
+benalmádena,36.6,-4.5167,españa,andalucía,77654.0,1724108022
+molina de segura,38.0548,-1.2131,españa,región de murcia,77493.0,1724074824
+alcalá de guadaira,37.3333,-5.85,españa,andalucía,76922.0,1724537443
+palencia,42.0167,-4.5333,españa,castille-leon,76738.0,1724682403
+ciudad real,38.9833,-3.9167,españa,castille-la mancha,75909.0,1724671059
+avilés,43.5561,-5.9083,españa,principado de asturias,75351.0,1724815050
+paterna,39.5028,-0.4406,españa,comunidad valenciana,74822.0,1724974310
+benidorm,38.5342,-0.1314,españa,comunidad valenciana,74663.0,1724178356
+majadahonda,40.4728,-3.8722,españa,comunidad de madrid,73355.0,1724482447
+sagunto,39.68,-0.2783,españa,comunidad valenciana,71377.0,1724302941
+torremolinos,36.6218,-4.5003,españa,andalucía,70933.0,1724424815
+sanlúcar de barrameda,36.7667,-6.35,españa,andalucía,69876.0,1724096650
+castelldefels,41.286,1.982,españa,cataluña,69450.0,1724000280
+villanueva y geltrú,41.2242,1.7256,españa,cataluña,68854.0,1724482160
+viladecáns,41.3158,2.0197,españa,cataluña,67348.0,1724069372
+collado-villalba,40.6333,-4.0083,españa,comunidad de madrid,66698.0,1724645759
+el prat de llobregat,41.3333,2.1,españa,cataluña,66184.0,1724139875
+arrecife,28.9625,-13.5506,españa,islas canarias,64497.0,1724630905
+ferrol,43.4844,-8.2328,españa,galicia,64218.0,1724806861
+granollers,41.608,2.288,españa,cataluña,64181.0,1724011647
+la línea de la concepción,36.1681,-5.3486,españa,andalucía,64177.0,1724170346
+ponferrada,42.55,-6.5833,españa,castille-leon,63747.0,1724164693
+irún,43.3378,-1.7888,españa,país vasco,63656.0,1724796753
+boadilla del monte,40.4069,-3.875,españa,comunidad de madrid,62627.0,1724646651
+alcoy,38.6983,-0.4736,españa,comunidad valenciana,60372.0,1724702362
+san vicente del raspeig,38.3964,-0.5253,españa,comunidad valenciana,60269.0,1724135642
+mérida,38.9,-6.3333,españa,extremadura,59857.0,1724941889
+aranjuez,40.0333,-3.6028,españa,comunidad de madrid,59833.0,1724798101
+motril,36.75,-3.5167,españa,andalucía,59632.0,1724209936
+zamora,41.4989,-5.7556,españa,castille-leon,59506.0,1724611317
+ávila,40.65,-4.6833,españa,castille-leon,58111.0,1724392183
+granadilla de abona,28.1167,-16.5667,españa,islas canarias,57143.0,1724769973
+colmenar viejo,40.6589,-3.7658,españa,comunidad de madrid,57029.0,1724112232
+pinto,40.25,-3.7,españa,comunidad de madrid,56003.0,1724713530
+linares,38.0833,-3.6333,españa,andalucía,55261.0,1724047784
+huesca,42.1333,-0.4167,españa,aragón,54704.0,1724384043
+san bartolomé,27.9256,-15.5725,españa,islas canarias,54116.0,1724008128
+elda,38.4789,-0.7967,españa,comunidad valenciana,53818.0,1724626332
+ibiza,38.9089,1.4328,españa,islas baleares,53717.0,1724123244
+cuenca,40.0667,-2.15,españa,castille-la mancha,53429.0,1724316040
+pola de siero,43.3833,-5.65,españa,principado de asturias,52593.0,1724178701
+villareal,39.9378,-0.1014,españa,comunidad valenciana,52505.0,1724206895
+mollet,41.539,2.213,españa,cataluña,52283.0,1724443143
+rincón de la victoria,36.7167,-4.2833,españa,andalucía,52230.0,1724481445
+utrera,37.183,-5.767,españa,andalucía,52173.0,1724187644
+torrelavega,43.3531,-4.0458,españa,cantabria,51663.0,1724275022
+segovia,40.9481,-4.1183,españa,castille-leon,51525.0,1724953497
+adeje,28.1167,-16.7167,españa,islas canarias,50549.0,1724394126
+figueras,42.2667,2.965,españa,cataluña,48875.0,1724895039
+vich,41.9301,2.2549,españa,cataluña,48364.0,1724823476
+gavá,41.3072,2.0039,españa,cataluña,48007.0,1724806532
+mairena del aljarafe,37.3333,-6.0667,españa,andalucía,47898.0,1724732496
+manacor,39.5667,3.2,españa,islas baleares,47777.0,1724483399
+esplugas de llobregat,41.3767,2.0858,españa,cataluña,47613.0,1724352928
+alcira,39.15,-0.435,españa,comunidad valenciana,47335.0,1724303009
+denia,38.8444,0.1111,españa,comunidad valenciana,46942.0,1724032915
+san felíu de llobregat,41.3833,2.0439,españa,cataluña,46554.0,1724279247
+santurce-antiguo,43.3303,-3.0314,españa,país vasco,46247.0,1724220415
+mislata,39.475,-0.4156,españa,comunidad valenciana,46153.0,1724001899
+san antonio abad,37.6261,-0.9896,españa,región de murcia,45335.0,1724212697
+puertollano,38.6833,-4.1167,españa,castille-la mancha,45195.0,1724051219
+portugalete,43.3194,-3.0194,españa,país vasco,44766.0,1724017694
+puerto del rosario,28.5,-13.8667,españa,islas canarias,44638.0,1724461156
+alhaurín de la torre,36.6667,-4.55,españa,andalucía,44057.0,1724504346
+alcantarilla,37.9722,-1.2094,españa,región de murcia,43547.0,1724229842
+lucena,37.4089,-4.4853,españa,andalucía,43086.0,1724391367
+lloret de mar,41.7,2.8333,españa,cataluña,42600.0,1724676299
+la orotava,28.3906,-16.5247,españa,islas canarias,42585.0,1724852308
+blanes,41.676,2.793,españa,cataluña,42198.0,1724143581
+puerto real,36.5292,-6.1919,españa,andalucía,42151.0,1724134848
+santa eulalia del río,38.0,59.0,españa,islas baleares,41706.0,1724568151
+antequera,37.0183,-4.5597,españa,andalucía,41619.0,1724357550
+villafranca del panadés,41.0,20.0,españa,cataluña,41504.0,1724718493
+igualada,41.5833,1.6167,españa,cataluña,41466.0,1724444786
+soria,41.7667,-2.4667,españa,castille-leon,40750.0,1724106558
+burjasot,39.5064,-0.4067,españa,comunidad valenciana,40634.0,1724238629
+la rinconada,37.4878,-5.9789,españa,andalucía,40529.0,1724417340
+vendrell,41.2203,1.5347,españa,cataluña,40440.0,1724555594
+marratxi,39.6422,2.7528,españa,islas baleares,40079.0,1724429400
+torre-pacheco,37.7333,-0.95,españa,región de murcia,40074.0,1724458704
+lluchmayor,39.4833,2.8833,españa,islas baleares,39912.0,1724033667
+plasencia,40.0333,-6.1,españa,extremadura,39829.0,1724951100
+écija,37.5333,-5.0833,españa,andalucía,39500.0,1724919208
+narón,43.55,-8.15,españa,galicia,39285.0,1724543353
+ripollet,41.4969,2.1574,españa,cataluña,39269.0,1724013514
+san fernando de henares,40.4256,-3.5353,españa,comunidad de madrid,38980.0,1724056913
+arucas,28.1188,-15.5231,españa,islas canarias,38936.0,1724017455
+olot,42.1833,2.4833,españa,cataluña,38822.0,1724694918
+los palacios y villafranca,37.1625,-5.9242,españa,andalucía,38757.0,1724334949
+tudela,42.0653,-1.6067,españa,navarra,38685.0,1724338927
+santa pola,38.1897,-0.5556,españa,comunidad valenciana,38556.0,1724077015
+san adrián de besós,41.4285,2.223,españa,cataluña,38490.0,1724799974
+oleiros,43.3333,-8.3166,españa,galicia,38333.0,1724989777
+sama,43.3,-5.6833,españa,principado de asturias,38282.0,1724748229
+villagarcía de arosa,42.5977,-8.7632,españa,galicia,37761.0,1724392038
+don benito,38.9545,-5.8617,españa,extremadura,37728.0,1724257021
+águilas,37.4042,-1.5819,españa,región de murcia,37417.0,1724197717
+arroyomolinos,40.2667,-3.9,españa,comunidad de madrid,37208.0,1724999273
+moncada,41.4872,2.1878,españa,cataluña,37153.0,1724353233
+burriana,39.8894,-0.0925,españa,comunidad valenciana,36927.0,1724445446
+cambrils,41.0667,1.0583,españa,cataluña,36849.0,1724843807
+teruel,40.3436,-1.1072,españa,aragón,36713.0,1724398880
+tomelloso,39.1578,-3.0208,españa,castille-la mancha,36523.0,1724367154
+onteniente,38.8222,-0.6072,españa,comunidad valenciana,36430.0,1724051475
+mieres,43.2508,-5.7767,españa,principado de asturias,36132.0,1724137111
+el plan,37.6405,-1.0085,españa,región de murcia,36080.0,1724468727
+miranda de ebro,42.6833,-2.9333,españa,castille-leon,36018.0,1724933402
+san javier,37.8037,-0.8343,españa,región de murcia,35872.0,1724177387
+inca,39.7167,2.9167,españa,islas baleares,35654.0,1724489288
+andújar,38.0392,-4.0506,españa,andalucía,35619.0,1724144147
+cieza,38.2392,-1.4189,españa,región de murcia,35361.0,1724168894
+tortosa,40.8128,0.5233,españa,cataluña,35265.0,1724228664
+azuqueca de henares,40.5647,-3.2681,españa,castille-la mancha,35236.0,1724909657
+yecla,38.6136,-1.1147,españa,región de murcia,35234.0,1724394283
+mazarrón,37.5983,-1.3139,españa,región de murcia,35099.0,1724139198
+san juan despí,41.3681,2.0581,españa,cataluña,35083.0,1724606295
+galapagar,40.5764,-4.0019,españa,comunidad de madrid,34834.0,1724218090
+villajoyosa,38.5053,-0.2328,españa,comunidad valenciana,34828.0,1724104919
+villena,38.635,-0.8658,españa,comunidad valenciana,34385.0,1724638080
+almendralejo,38.6833,-6.4167,españa,extremadura,34284.0,1724000018
+úbeda,38.0133,-3.3705,españa,andalucía,34208.0,1724367504
+san roque,36.2097,-5.3844,españa,andalucía,34190.0,1724332438
+petrel,38.4845,-0.7696,españa,comunidad valenciana,34076.0,1724000064
+arteijo,43.3044,-8.5114,españa,galicia,34038.0,1724272253
+aldaya,39.4639,-0.4628,españa,comunidad valenciana,34035.0,1724676507
+salt,41.9761,2.7881,españa,cataluña,33904.0,1724677327
+aranda de duero,41.6833,-3.6833,españa,castille-leon,33757.0,1724218741
+totana,37.7711,-1.5003,españa,región de murcia,33663.0,1724153814
+castro-urdiales,43.3844,-3.215,españa,cantabria,33482.0,1724390704
+ronda,36.7372,-5.1647,españa,andalucía,33451.0,1724795472
+agüimes,27.8833,-15.4333,españa,islas canarias,33179.0,1724305091
+níjar,36.9667,-2.2,españa,andalucía,33076.0,1724044503
+amés,42.9,-8.6333,españa,galicia,32812.0,1724737109
+ingenio,27.9214,-15.4325,españa,islas canarias,32747.0,1724555097
+sitges,41.237,1.823,españa,cataluña,32405.0,1724328412
+manises,39.4833,-0.45,españa,comunidad valenciana,32273.0,1724921476
+san pedro de ribas,41.2597,1.7736,españa,cataluña,32121.0,1724896777
+calafell,41.202,1.57,españa,cataluña,31828.0,1724383580
+carballo,43.2167,-8.6833,españa,galicia,31595.0,1724180814
+alcázar de san juan,39.4056,-3.2056,españa,castille-la mancha,31382.0,1724889534
+navalcarnero,40.2847,-4.0136,españa,comunidad de madrid,31379.0,1724865858
+puerto de la cruz,28.4167,-16.5333,españa,islas canarias,31377.0,1724298488
+coria del río,37.2833,-6.05,españa,andalucía,31095.0,1724372076
+culleredo,43.2883,-8.3894,españa,galicia,31085.0,1724416062
+arcos de la frontera,36.75,-5.8,españa,andalucía,31046.0,1724851482
+salou,41.077,1.144,españa,cataluña,30810.0,1724922401
+valdepeñas,38.7617,-3.385,españa,castille-la mancha,30617.0,1724776859
+crevillente,38.2486,-0.8089,españa,comunidad valenciana,30585.0,1724275111
+illescas,40.1167,-3.8333,españa,castille-la mancha,30553.0,1724426043
+hellín,38.5167,-1.6833,españa,castille-la mancha,30492.0,1724570430
+vinaroz,40.4686,0.4736,españa,comunidad valenciana,30278.0,1724995416
+catarroja,39.4028,-0.4044,españa,comunidad valenciana,30142.0,1724221843
+alacuás,39.4583,-0.4628,españa,comunidad valenciana,30022.0,1724760114
+mahón,39.8875,4.2611,españa,islas baleares,29902.0,1724771449
+durango,43.1689,-2.63,españa,país vasco,29887.0,1724494232
+san andrés del rabanedo,42.6167,-5.6,españa,castille-leon,29884.0,1724350553
+puente-genil,37.3833,-4.7667,españa,andalucía,29844.0,1724654674
+la oliva,28.6111,-13.9278,españa,islas canarias,29693.0,1724741564
+benicarló,40.4167,0.4167,españa,comunidad valenciana,29607.0,1724776568
+rota,36.6167,-6.35,españa,andalucía,29552.0,1724152240
+carmona,37.4667,-5.6333,españa,andalucía,29279.0,1724616347
+lepe,37.2542,-7.2033,españa,andalucía,29241.0,1724165295
+redondela,42.2833,-8.6167,españa,galicia,29192.0,1724657198
+premiá de mar,41.4919,2.3619,españa,cataluña,28951.0,1724296865
+cártama,36.7114,-4.6306,españa,andalucía,28934.0,1724807752
+vícar,36.8317,-2.6431,españa,andalucía,28835.0,1724429496
+candelaria,28.3547,-16.3711,españa,islas canarias,28795.0,1724124128
+san pedro del pinatar,37.8167,-0.75,españa,región de murcia,28706.0,1724144996
+camas,37.4,-6.0333,españa,andalucía,28705.0,1724068126
+martorell,41.477,1.928,españa,cataluña,28507.0,1724754042
+almazora,39.9403,-0.0625,españa,comunidad valenciana,28497.0,1724564412
+sueca,39.2,-0.3114,españa,comunidad valenciana,28480.0,1724472560
+san vicente dels horts,41.3953,2.0108,españa,cataluña,28406.0,1724724364
+sestao,43.3108,-3.0056,españa,país vasco,28228.0,1724738779
+villaviciosa de odón,40.3583,-3.9033,españa,comunidad de madrid,28152.0,1724552632
+seseña,40.1036,-3.6981,españa,castille-la mancha,28102.0,1724634027
+algemesí,39.1897,-0.4378,españa,comunidad valenciana,27968.0,1724231513
+muchamiel,38.4136,-0.4456,españa,comunidad valenciana,27761.0,1724272993
+paiporta,39.4278,-0.4183,españa,comunidad valenciana,27748.0,1724055183
+lebrija,36.9194,-6.0781,españa,andalucía,27745.0,1724598585
+alhaurín el grande,36.6331,-4.6831,españa,andalucía,27647.0,1724876495
+bétera,39.5933,-0.4628,españa,comunidad valenciana,27584.0,1724948157
+arriaga,42.8667,-2.68,españa,país vasco,27426.0,1724912878
+almuñécar,36.7333,-3.6833,españa,andalucía,27311.0,1724549849
+jumilla,38.4792,-1.325,españa,región de murcia,27263.0,1724151562
+paracuellos de jarama,40.55,-3.5167,españa,comunidad de madrid,27238.0,1724371566
+morón de la frontera,37.1222,-5.4517,españa,andalucía,27228.0,1724945093
+santa eugenia,42.5667,-8.9833,españa,galicia,27111.0,1724379476
+san andrés de la barca,41.4478,1.9769,españa,cataluña,27062.0,1724606046
+molíns de rey,41.4139,2.0158,españa,cataluña,26948.0,1724528554
+calpe,38.6444,0.0461,españa,comunidad valenciana,26821.0,1724877295
+cangas,42.2642,-8.7819,españa,galicia,26714.0,1724669943
+alboraya,39.5,-0.3522,españa,comunidad valenciana,26259.0,1724241743
+novelda,38.385,-0.768,españa,comunidad valenciana,26213.0,1724123582
+ciempozuelos,40.1592,-3.6183,españa,comunidad de madrid,26140.0,1724341699
+oliva,38.9194,-0.1211,españa,comunidad valenciana,26122.0,1724426329
+santa perpetua de moguda,41.5375,2.1819,españa,cataluña,25960.0,1724312278
+san juan de alicante,38.4014,-0.4367,españa,comunidad valenciana,25918.0,1724403338
+onda,39.9625,-0.2639,españa,comunidad valenciana,25817.0,1724421220
+coín,36.6667,-4.75,españa,andalucía,25809.0,1724570414
+villanueva de la serena,38.9667,-5.8,españa,extremadura,25784.0,1724363816
+adra,36.7478,-3.0161,españa,andalucía,25515.0,1724071055
+tomares,37.3764,-6.0458,españa,andalucía,25488.0,1724916166
+armilla,37.15,-3.6167,españa,andalucía,25405.0,1724964261
+torrelodones,40.5756,-3.9292,españa,comunidad de madrid,25316.0,1724434250
+villarrobledo,39.2667,-2.6,españa,castille-la mancha,25262.0,1724704168
+liria,39.6258,-0.5942,españa,comunidad valenciana,25077.0,1724728759
+calahorra,42.3,-1.9667,españa,la rioja,25064.0,1724553946
+valls,41.2883,1.2519,españa,cataluña,25047.0,1724511688
+almonte,37.2667,-6.5167,españa,andalucía,24863.0,1724955448
+gáldar,28.1439,-15.6503,españa,islas canarias,24811.0,1724009145
+cambre,43.283,-8.333,españa,galicia,24781.0,1724885486
+galdácano,43.2306,-2.8458,españa,país vasco,24774.0,1724891889
+olesa de montserrat,41.545,1.8944,españa,cataluña,24677.0,1724299057
+erandio,43.3047,-2.9731,españa,país vasco,24662.0,1724931391
+los barrios,36.1833,-5.4833,españa,andalucía,24404.0,1724279475
+martos,37.7167,-3.9667,españa,andalucía,24363.0,1724000251
+icod de los vinos,28.35,-16.7,españa,islas canarias,24285.0,1724332990
+almansa,38.0,52.0,españa,castille-la mancha,24281.0,1724819701
+mairena del alcor,37.3667,-5.7333,españa,andalucía,24238.0,1724398748
+ibi,38.6272,-0.5753,españa,comunidad valenciana,24210.0,1724086250
+cullera,39.1639,-0.2517,españa,andalucía,24181.0,1724054051
+marín,42.3933,-8.7,españa,galicia,24154.0,1724759253
+conil de la frontera,36.2667,-6.0833,españa,andalucía,23996.0,1724051704
+altea,38.5986,-0.0519,españa,comunidad valenciana,23963.0,1724509426
+mejorada del campo,40.3967,-3.3858,españa,comunidad de madrid,23897.0,1724293748
+pilar de la horadada,37.8667,-0.7833,españa,comunidad valenciana,23844.0,1724816403
+vilaseca de solcina,41.1108,1.145,españa,cataluña,23826.0,1724103527
+alhama de murcia,37.8514,-1.4264,españa,región de murcia,23578.0,1724947627
+moguer,37.0,16.0,españa,andalucía,23551.0,1724821530
+teguise,29.05,-13.5667,españa,islas canarias,23411.0,1724648198
+zarautz,43.2833,-2.1667,españa,país vasco,23370.0,1724056021
+puenteareas,42.1667,-8.5,españa,galicia,23196.0,1724337811
+san juan de aznalfarache,37.3667,-6.0167,españa,andalucía,23090.0,1724867783
+bormujos,37.3667,-6.0667,españa,andalucía,22970.0,1724359655
+san felíu de guixols,41.7833,3.0333,españa,cataluña,22934.0,1724736863
+laguna de duero,41.5833,-4.7167,españa,castille-leon,22907.0,1724571345
+el palmar,37.9422,-1.1614,españa,región de murcia,22897.0,1724761061
+villanueva de la cañada,40.45,-3.9833,españa,comunidad de madrid,22845.0,1724000272
+torre del mar,36.75,-4.0833,españa,andalucía,22819.0,1724657999
+barbate de franco,36.1833,-5.9167,españa,andalucía,22709.0,1724165909
+picasent,39.3611,-0.46,españa,comunidad valenciana,22695.0,1724170506
+guía de isora,28.211,-16.7784,españa,islas canarias,22642.0,1724572709
+esparraguera,41.5381,1.8692,españa,cataluña,22550.0,1724908880
+aljaraque,37.2667,-7.0167,españa,andalucía,22489.0,1724459161
+almoradí,38.1097,-0.7894,españa,comunidad valenciana,22464.0,1724624918
+las torres de cotillas,38.0264,-1.2436,españa,andalucía,22406.0,1724150041
+montilla,37.5833,-4.6333,españa,andalucía,22333.0,1724865599
+maracena,37.2,-3.6333,españa,andalucía,22310.0,1724029236
+nerja,36.7469,-3.8789,españa,andalucía,22187.0,1724190692
+alfafar,39.4222,-0.3906,españa,comunidad valenciana,22131.0,1724290706
+moncada,39.5431,-0.3928,españa,comunidad valenciana,21993.0,1724450178
+aspe,38.3456,-0.7689,españa,comunidad valenciana,21969.0,1724126700
+priego de córdoba,37.4333,-4.1833,españa,andalucía,21826.0,1724212027
+güimar,28.315,-16.41,españa,islas canarias,21716.0,1724294895
+amposta,40.7106,0.5808,españa,cataluña,21715.0,1724566001
+isla-cristina,37.1992,-7.3214,españa,andalucía,21641.0,1724215419
+ayamonte,37.2,-7.4,españa,andalucía,21622.0,1724119454
+pájara,28.3511,-14.1075,españa,islas canarias,21614.0,1724377413
+torrox,36.75,-3.95,españa,andalucía,21583.0,1724600506
+alcalá la real,37.45,-3.9167,españa,andalucía,21581.0,1724682908
+cartaya,37.2833,-7.15,españa,andalucía,21408.0,1724750362
+manlleu,42.0,2.2836,españa,cataluña,21348.0,1724798027
+alcudia,39.8525,3.1192,españa,islas baleares,21322.0,1724681701
+carcagente,39.1222,-0.4489,españa,comunidad valenciana,21317.0,1724931242
+puzol,39.6167,-0.3011,españa,comunidad valenciana,21298.0,1724895655
+mogán,27.8667,-15.7167,españa,islas canarias,21175.0,1724251017
+san juan de vilasar,41.506,2.391,españa,cataluña,21162.0,1724259439
+la unión,37.6192,-0.8756,españa,región de murcia,21153.0,1724665681
+palafrugell,41.9174,3.1631,españa,cataluña,21049.0,1724222383
+archena,38.115,-1.2992,españa,región de murcia,20976.0,1724744981
+sant just desvern,41.383,2.075,españa,cataluña,20881.0,1724188832
+loja,37.1667,-4.15,españa,andalucía,20846.0,1724466102
+algete,40.5978,-3.5003,españa,comunidad de madrid,20767.0,1724204700
+requena,39.4861,-1.1017,españa,comunidad valenciana,20740.0,1724453990
+los llanos de aridane,28.65,-17.9,españa,islas canarias,20648.0,1724727479
+huércal-overa,37.3833,-1.9333,españa,andalucía,20609.0,1724061354
+bañolas,42.1194,2.7664,españa,cataluña,20599.0,1724632297
+baza,37.4833,-2.7667,españa,andalucía,20562.0,1724271422
+palma del río,37.7,-5.2833,españa,andalucía,20546.0,1724000025
+alza,43.3139,-1.9347,españa,país vasco,20480.0,1724062777
+atarfe,37.2229,-3.6899,españa,andalucía,20455.0,1724936353
+calella,41.6128,2.6575,españa,cataluña,20369.0,1724567421
+rosas,42.2631,3.1831,españa,cataluña,20362.0,1724996343
+hernani,43.2667,-1.9667,españa,país vasco,20355.0,1724313794
+benicasim,40.0553,0.0642,españa,comunidad valenciana,20322.0,1724830248
+lalín,42.65,-8.1167,españa,galicia,20277.0,1724795282
+silla,39.3611,-0.4114,españa,comunidad valenciana,20117.0,1724349109
+medina del campo,41.3,-4.9167,españa,castille-leon,20097.0,1724808879
+cabra,37.0,28.0,españa,andalucía,20024.0,1724617911
+san martín de la vega,40.2094,-3.5722,españa,comunidad de madrid,19927.0,1724328645
+chipiona,36.7333,-6.4333,españa,andalucía,19915.0,1724000060
+tolosa,43.1333,-2.0833,españa,país vasco,19886.0,1724081737
+calatayud,41.35,-1.6333,españa,aragón,19850.0,1724454911
+humanes de madrid,40.2539,-3.8278,españa,comunidad de madrid,19838.0,1724764038
+callosa de segura,38.1225,-0.8797,españa,comunidad valenciana,19658.0,1724000256
+barañáin,42.8,-1.6667,españa,navarra,19606.0,1724436657
+la eliana,39.5661,-0.5281,españa,comunidad valenciana,19597.0,1724040123
+albolote,37.2306,-3.6569,españa,andalucía,19587.0,1724140876
+amorebieta,43.2192,-2.7342,españa,país vasco,19570.0,1724617538
+los alcázares,37.7436,-0.8497,españa,región de murcia,19506.0,1724437898
+vera,37.25,-1.8667,españa,andalucía,19488.0,1724244978
+san bartolomé,29.0016,-13.6139,españa,islas canarias,19443.0,1724704449
+el arahal,37.2667,-5.55,españa,andalucía,19417.0,1724678120
+marchena,37.3333,-5.4167,españa,andalucía,19382.0,1724561354
+malgrat de mar,41.65,2.75,españa,cataluña,19377.0,1724653510
+moaña,42.2833,-8.75,españa,galicia,19315.0,1724505635
+el viso del alcor,37.3833,-5.7167,españa,andalucía,19310.0,1724881330
+la corredoría,43.3853,-5.8208,españa,principado de asturias,19191.0,1724680069
+cardedeu,41.6406,2.3594,españa,cataluña,19064.0,1724134455
+utebo,41.7167,-1.0,españa,aragón,19022.0,1724976095
+boiro,42.65,-8.9,españa,galicia,18976.0,1724627314
+felanitx,39.4669,3.1483,españa,islas baleares,18850.0,1724767579
+la nucía,38.6172,-0.1231,españa,comunidad valenciana,18783.0,1724405068
+san celoni,41.69,2.49,españa,cataluña,18761.0,1724968176
+san lorenzo de el escorial,40.5936,-4.1428,españa,comunidad de madrid,18735.0,1724204190
+guadix,37.3006,-3.135,españa,andalucía,18725.0,1724022918
+fuente-álamo de murcia,37.7394,-1.1881,españa,región de murcia,18719.0,1724036059
+tarifa,36.014,-5.606,españa,andalucía,18664.0,1724329319
+villaquilambre,42.6167,-5.6,españa,castille-leon,18647.0,1724727940
+huércal de almería,36.8833,-2.4333,españa,andalucía,18584.0,1724495259
+santa brígida,28.0338,-15.4998,españa,islas canarias,18551.0,1724790519
+tárrega,41.6469,1.1392,españa,cataluña,18542.0,1724893355
+el astillero,43.4017,-3.8194,españa,cantabria,18467.0,1724056681
+baena,37.6167,-4.3167,españa,andalucía,18436.0,1724279990
+tordera,41.7008,2.72,españa,cataluña,18409.0,1724310728
+caldas de montbuy,41.6292,2.1694,españa,cataluña,18336.0,1724624522
+monforte de lemos,42.5164,-7.5161,españa,galicia,18242.0,1724233223
+nigrán,42.1419,-8.8056,españa,galicia,18208.0,1724832311
+lora del río,37.65,-5.5167,españa,andalucía,18189.0,1724052917
+yaiza,28.955,-13.7667,españa,islas canarias,18113.0,1724736697
+guardamar del segura,38.0897,-0.655,españa,comunidad valenciana,18111.0,1724960242
+manilva,36.3833,-5.25,españa,andalucía,18099.0,1724772448
+munguía,43.3547,-2.8472,españa,país vasco,17997.0,1724541767
+torredembarra,41.15,1.4,españa,cataluña,17984.0,1724533049
+sangenjo,42.4017,-8.8067,españa,galicia,17914.0,1724000040
+lumbreras,37.5633,-1.8072,españa,región de murcia,17822.0,1724380246
+manzanares,38.9964,-3.3731,españa,castille-la mancha,17745.0,1724101525
+balaguer,41.79,0.805,españa,cataluña,17705.0,1724316561
+monzón,41.91,0.19,españa,aragón,17650.0,1724852393
+daimiel,39.0833,-3.6167,españa,castille-la mancha,17645.0,1724840629
+tabernes de valldigna,39.0722,-0.2658,españa,comunidad valenciana,17631.0,1724331053
+pollensa,39.8772,3.0164,españa,islas baleares,17594.0,1724052318
+mula,38.0419,-1.4906,españa,región de murcia,17585.0,1724000713
+barbastro,42.0361,0.1264,españa,aragón,17558.0,1724545797
+piera,41.5222,1.7494,españa,cataluña,17555.0,1724184364
+poyo,42.4333,-8.6667,españa,galicia,17425.0,1724049171
+villanueva del pardillo,40.4833,-3.9667,españa,comunidad de madrid,17382.0,1724000236
+osuna,37.2333,-5.1,españa,andalucía,17374.0,1724498340
+canovellas,41.6203,2.2847,españa,cataluña,17312.0,1724734999
+la garriga,41.6833,2.2833,españa,cataluña,17305.0,1724918427
+bailén,38.0833,-3.7667,españa,andalucía,17264.0,1724854020
+benavente,42.0031,-5.6742,españa,castille-leon,17246.0,1724254951
+chiva,39.4714,-0.7197,españa,comunidad valenciana,17245.0,1724224613
+cubellas,41.0,12.0,españa,cataluña,17243.0,1724725097
+masamagrell,39.5703,-0.33,españa,comunidad valenciana,17216.0,1724682871
+rojales,38.0833,-0.7167,españa,comunidad valenciana,17162.0,1724468567
+berga,42.1011,1.8439,españa,cataluña,17160.0,1724869982
+castilleja de la cuesta,37.3833,-6.05,españa,andalucía,17153.0,1724430426
+sada,43.35,-8.25,españa,galicia,17140.0,1724976865
+ejea de los caballeros,42.1292,-1.1372,españa,aragón,17124.0,1724015222
+montornés del vallés,41.5333,2.2667,españa,cataluña,17089.0,1724726528
+guadarrama,40.6728,-4.0889,españa,comunidad de madrid,17062.0,1724067759
+bermeo,43.42,-2.7264,españa,país vasco,17042.0,1724977150
+albal,39.3972,-0.4156,españa,comunidad valenciana,17038.0,1724860489
+guernica y luno,43.3167,-2.6667,españa,país vasco,17033.0,1724279131
+navalmoral de la mata,39.8983,-5.5403,españa,extremadura,17028.0,1724575983
+pozoblanco,38.3833,-4.85,españa,andalucía,16946.0,1724804150
+zafra,38.4167,-6.4167,españa,extremadura,16711.0,1724035487
+churriana de la vega,37.15,-3.65,españa,andalucía,16693.0,1724576958
+la algaba,37.45,-6.0,españa,andalucía,16666.0,1724135955
+arenys de mar,41.5819,2.5503,españa,cataluña,16642.0,1724290074
+el escorial,40.5817,-4.1258,españa,comunidad de madrid,16618.0,1724408477
+espartinas,37.3833,-6.1167,españa,andalucía,16482.0,1724191526
+tuineje,28.325,-14.0486,españa,islas canarias,16454.0,1724388694
+ubrique,36.6833,-5.45,españa,andalucía,16439.0,1724430804
+carlet,39.2264,-0.5211,españa,comunidad valenciana,16428.0,1724149530
+las cabezas de san juan,36.9817,-5.9406,españa,andalucía,16410.0,1724899014
+benetúser,39.425,-0.3961,españa,comunidad valenciana,16322.0,1724800602
+santomera,38.0617,-1.0492,españa,región de murcia,16320.0,1724892618
+alcañiz,41.0511,-0.1336,españa,aragón,16247.0,1724184358
+aguadulce,36.7642,-2.6147,españa,andalucía,16176.0,1724436788
+punta umbría,37.1667,-6.95,españa,andalucía,16137.0,1724226508
+vallirana,41.3878,1.9322,españa,cataluña,15985.0,1724988283
+villalbilla,40.4339,-3.2989,españa,comunidad de madrid,15866.0,1724385460
+miguelturra,38.9667,-3.95,españa,castille-la mancha,15834.0,1724947836
+cunit,41.1983,1.6406,españa,cataluña,15804.0,1724738474
+tarancón,40.0167,-3.0,españa,castille-la mancha,15799.0,1724475180
+meco,40.5539,-3.3261,españa,comunidad de madrid,15732.0,1724484406
+corbera de llobregat,41.4169,1.9314,españa,cataluña,15726.0,1724982789
+baeza,37.9833,-3.4667,españa,andalucía,15677.0,1724128455
+ermúa,43.1875,-2.5008,españa,país vasco,15627.0,1724922522
+la roda,39.207,-2.1604,españa,castille-la mancha,15610.0,1724000113
+santa cruz de la palma,28.6825,-17.765,españa,islas canarias,15565.0,1724730721
+mollerusa,41.6319,0.8961,españa,cataluña,15544.0,1724107781
+montijo,38.91,-6.6175,españa,extremadura,15483.0,1724772763
+fraga,41.52,0.35,españa,aragón,15390.0,1724042587
+santa úrsula,28.425,-16.4917,españa,islas canarias,15386.0,1724982663
+villaviciosa,43.4833,-5.4333,españa,principado de asturias,15342.0,1724121275
+santafé,37.1894,-3.7181,españa,andalucía,15269.0,1724969815
+cuevas del almanzora,37.3,-1.8667,españa,andalucía,15246.0,1724152622
+la solana,38.65,-3.0667,españa,castille-la mancha,15225.0,1724007812
+arnedo,42.2167,-2.1,españa,la rioja,15219.0,1724772767
+vieiro,43.6481,-7.59,españa,galicia,15217.0,1724508956
+azpeitia,43.1819,-2.2653,españa,país vasco,15208.0,1724450790
+canet de mar,41.5833,2.5833,españa,cataluña,15140.0,1724398623
+cuarte de huerva,41.5833,-0.9167,españa,aragón,15112.0,1724381446
+gondomar,42.1111,-8.7611,españa,galicia,15103.0,1724301277
+torelló,42.0495,2.265,españa,cataluña,15093.0,1724191754
+ogíjares,37.1167,-3.6,españa,andalucía,15063.0,1724843693
+alpedrete,40.6583,-4.0322,españa,comunidad de madrid,15006.0,1724547365
+sopelana,43.3814,-2.9792,españa,país vasco,14940.0,1724497959
+la carolina,38.2667,-3.6167,españa,andalucía,14681.0,1724252481
+santa marta de tormes,40.9494,-5.6325,españa,castille-leon,14661.0,1724596061
+alginet,39.2625,-0.4683,españa,comunidad valenciana,14652.0,1724793089
+andoain,43.2167,-2.0167,españa,país vasco,14563.0,1724830496
+cehegín,38.0925,-1.7989,españa,región de murcia,14476.0,1724606574
+ocaña,39.9569,-3.4967,españa,castille-la mancha,14469.0,1724751955
+la carlota,37.6667,-4.9333,españa,andalucía,14381.0,1724972174
+sanlúcar la mayor,37.3831,-6.2,españa,andalucía,14375.0,1724032342
+bollullos par del condado,37.3358,-6.5364,españa,andalucía,14359.0,1724227724
+pilas,37.3017,-6.2986,españa,andalucía,14105.0,1724984763
+torrijos,39.9833,-4.2814,españa,castille-la mancha,14099.0,1724246544
+noya,42.7833,-8.8833,españa,galicia,14092.0,1724537566
+nules,39.8525,-0.1506,españa,comunidad valenciana,14062.0,1724279489
+beasain,43.0458,-2.1894,españa,país vasco,13961.0,1724630898
+torre del campo,37.7667,-3.8833,españa,andalucía,13944.0,1724707407
+llanera,43.4667,-5.9333,españa,principado de asturias,13938.0,1724716854
+moralzarzal,40.675,-3.9694,españa,comunidad de madrid,13905.0,1724782308
+jaca,42.55,-0.55,españa,aragón,13883.0,1724277088
+santa cruz de bezana,43.4442,-3.9031,españa,cantabria,13832.0,1724616596
+antigua,28.4186,-14.0111,españa,islas canarias,13832.0,1724978313
+verín,41.9408,-7.4358,españa,galicia,13798.0,1724261912
+villalba,43.3,-7.6833,españa,galicia,13787.0,1724414757
+tomiño,41.9833,-8.7167,españa,galicia,13782.0,1724945871
+san agustín de guadalix,40.6781,-3.615,españa,comunidad de madrid,13762.0,1724232823
+santa margarita,39.7033,3.1036,españa,islas baleares,13757.0,1724447564
+cambados,42.5,-8.8,españa,galicia,13752.0,1724551317
+sóller,39.7675,2.714,españa,islas baleares,13744.0,1724439575
+santa coloma de farnés,41.8647,2.6642,españa,cataluña,13657.0,1724089787
+llanes,43.4214,-4.7564,españa,principado de asturias,13549.0,1724106388
+gines,37.3875,-6.0781,españa,andalucía,13524.0,1724319564
+sarria,42.7833,-7.4167,españa,galicia,13459.0,1724423830
+valdemorillo,40.5017,-4.0667,españa,comunidad de madrid,13453.0,1724632141
+canals,38.9611,-0.585,españa,comunidad valenciana,13415.0,1724671799
+godella,39.52,-0.4114,españa,comunidad valenciana,13414.0,1724346773
+albatera,38.1786,-0.8681,españa,comunidad valenciana,13296.0,1724280918
+guillena,37.5333,-6.05,españa,andalucía,13279.0,1724767687
+torredonjimeno,37.7667,-3.95,españa,andalucía,13261.0,1724172384
+betanzos,43.2792,-8.2106,españa,galicia,13261.0,1724011741
+muriedas,43.4303,-3.8603,españa,cantabria,13216.0,1724481585
+aguilar,37.5167,-4.65,españa,andalucía,13210.0,1724391215
+gibraleón,37.3753,-6.9694,españa,andalucía,13144.0,1724585426
+alovera,40.5967,-3.2481,españa,castille-la mancha,13142.0,1724090496
+la llagosta,41.5156,2.1928,españa,cataluña,13085.0,1724195852
+abrera,41.5167,1.9,españa,cataluña,13014.0,1724786014
+abarán,38.2031,-1.4003,españa,región de murcia,13000.0,1724553721
+castellbisbal,41.476,1.983,españa,cataluña,12972.0,1724327677
+berja,36.8453,-2.9469,españa,andalucía,12939.0,1724229322
+campo de criptana,39.4,-3.1167,españa,castille-la mancha,12932.0,1724221240
+vejer de la frontera,36.25,-5.9667,españa,andalucía,12915.0,1724776060
+sant sadurní d’anoia,41.4261,1.785,españa,cataluña,12915.0,1724266131
+santañy,39.3542,3.1283,españa,islas baleares,12887.0,1724113241
+brenes,37.55,-5.8667,españa,andalucía,12883.0,1724993123
+teror,28.0589,-15.5475,españa,islas canarias,12878.0,1724300080
+capdepera,39.7,3.4167,españa,islas baleares,12860.0,1724014685
+argentona,41.55,2.4,españa,cataluña,12844.0,1724175024
+ceuti,38.0789,-1.2722,españa,región de murcia,12842.0,1724039482
+teulada,38.7292,0.1019,españa,comunidad valenciana,12834.0,1724756789
+velilla de san antonio,40.3667,-3.4833,españa,comunidad de madrid,12770.0,1724060021
+monóvar,38.4369,-0.8381,españa,comunidad valenciana,12764.0,1724870019
+vilanova del camí,41.5667,1.6333,españa,cataluña,12758.0,1724654906
+palos de la frontera,37.2283,-6.8944,españa,andalucía,12663.0,1724003384
+salobreña,36.7467,-3.5869,españa,andalucía,12660.0,1724046465
+mongat,41.469,2.2805,españa,cataluña,12625.0,1724914506
+valverde del camino,37.5667,-6.75,españa,andalucía,12611.0,1724355645
+fene,43.4667,-8.1667,españa,galicia,12530.0,1724145974
+torroella de montgrí,42.0439,3.1286,españa,cataluña,12521.0,1724010202
+albox,37.3833,-2.1333,españa,andalucía,12408.0,1724868693
+estepa,37.2917,-4.8792,españa,andalucía,12394.0,1724708314
+bayona,42.1178,-8.8506,españa,galicia,12380.0,1724188693
+santiago del teide,28.2972,-16.8139,españa,islas canarias,12373.0,1724546976
+villafranca de los barros,38.5667,-6.3333,españa,extremadura,12362.0,1724272394
+benaguacil,39.5933,-0.5864,españa,comunidad valenciana,12336.0,1724868425
+benisa,38.715,0.05,españa,comunidad valenciana,12317.0,1724749904
+huétor vega,37.15,-3.5667,españa,andalucía,12294.0,1724497090
+pola de laviana,43.2358,-5.5563,españa,principado de asturias,12284.0,1724362497
+béjar,40.3833,-5.7667,españa,castille-leon,12269.0,1724324799
+son servera,39.6208,3.36,españa,islas baleares,12261.0,1724006232
+acalá del río,37.5167,-5.9667,españa,andalucía,12250.0,1724367182
+villamartín,36.8667,-5.65,españa,andalucía,12169.0,1724057832
+campos del puerto,39.4306,3.0194,españa,islas baleares,12163.0,1724079497
+castelló de ampurias,42.2583,3.075,españa,cataluña,12163.0,1724127097
+socuéllamos,39.2933,-2.7942,españa,castille-la mancha,12157.0,1724254841
+benifayó,39.2847,-0.4281,españa,comunidad valenciana,12130.0,1724017102
+coria,39.9819,-6.5372,españa,extremadura,12114.0,1724350660
+bolaños de calatrava,38.8831,-3.7167,españa,castille-la mancha,12067.0,1724659404
+andraitx,39.5833,2.4167,españa,islas baleares,12062.0,1724876017
+fuensalida,40.05,-4.2,españa,castille-la mancha,12004.0,1724253725
+haro,42.5833,-2.85,españa,la rioja,11979.0,1724620671
+arrigorriaga,43.2078,-2.8861,españa,país vasco,11952.0,1724012334
+san andrés de llevaneras,41.5733,2.4828,españa,cataluña,11933.0,1724176719
+pulpí,37.4019,-1.7508,españa,andalucía,11906.0,1724725882
+picaña,39.4361,-0.435,españa,comunidad valenciana,11876.0,1724147430
+la puebla del río,37.2667,-6.05,españa,andalucía,11871.0,1724618051
+ciudad-rodrigo,40.5969,-6.5392,españa,castille-leon,11846.0,1724479453
+bueu,42.3167,-8.7833,españa,galicia,11837.0,1724614511
+pallejá,41.4242,1.9978,españa,cataluña,11825.0,1724638711
+bullas,38.0497,-1.6706,españa,región de murcia,11793.0,1724151285
+oropesa,40.0922,0.1339,españa,comunidad valenciana,11785.0,1724215290
+medina sidonia,36.4667,-5.9167,españa,andalucía,11764.0,1724265557
+olivenza,38.6858,-7.1008,españa,extremadura,11742.0,1724189870
+utiel,39.5672,-1.2067,españa,comunidad valenciana,11703.0,1724584294
+azcoitia,43.1792,-2.3106,españa,país vasco,11697.0,1724640950
+peligros,37.2333,-3.6333,españa,andalucía,11674.0,1724473390
+lardero,42.4333,-2.4667,españa,la rioja,11658.0,1724575965
+castalla,38.5967,-0.6708,españa,comunidad valenciana,11622.0,1724005276
+elgóibar,43.2142,-2.4169,españa,país vasco,11585.0,1724034254
+oñate,43.0333,-2.4167,españa,país vasco,11537.0,1724579376
+beniel,38.0464,-1.0014,españa,región de murcia,11535.0,1724289918
+cocentaina,38.745,-0.4406,españa,comunidad valenciana,11451.0,1724102234
+cangas de narcea,43.1714,-6.5389,españa,principado de asturias,11421.0,1724285161
+tegueste,28.5167,-16.3333,españa,islas canarias,11405.0,1724441974
+mancha real,37.7864,-3.6125,españa,andalucía,11385.0,1724902974
+jódar,37.8333,-3.35,españa,andalucía,11366.0,1724042149
+sonseca,39.7,-3.95,españa,castille-la mancha,11328.0,1724606218
+bollullos de la mitación,37.3333,-6.1333,españa,andalucía,11251.0,1724782674
+beniaján,37.9833,-1.0667,españa,región de murcia,11233.0,1724448777
+berriozar,42.8361,-1.6714,españa,navarra,11201.0,1724369007
+fortuna,38.1789,-1.1233,españa,región de murcia,11183.0,1724296769
+barbadanes,42.3003,-7.9064,españa,galicia,11176.0,1724717349
+quintanar de la orden,39.5906,-3.0428,españa,castille-la mancha,11129.0,1724764204
+bargas,39.94,-4.0194,españa,castille-la mancha,11099.0,1724989174
+villamarchante,39.5689,-0.6206,españa,comunidad valenciana,11041.0,1724153603
+sant joan de vilatorrada,41.75,1.8,españa,cataluña,11017.0,1724978448
+meliana,39.5272,-0.3492,españa,comunidad valenciana,10990.0,1724153449
+cabanillas del campo,40.6383,-3.2353,españa,castille-la mancha,10968.0,1724393524
+alberique,39.1167,-0.5211,españa,comunidad valenciana,10945.0,1724900545
+cassá de la selva,41.8892,2.8772,españa,cataluña,10943.0,1724100920
+santoña,43.4414,-3.4575,españa,cantabria,10916.0,1724291294
+sedaví,39.425,-0.385,españa,comunidad valenciana,10908.0,1724655094
+brunete,40.4,-3.9936,españa,comunidad de madrid,10845.0,1724447167
+los corrales de buelna,43.2617,-4.0653,españa,cantabria,10813.0,1724471933
+yuncos,40.0833,-3.8667,españa,castille-la mancha,10813.0,1724313165
+la puebla de cazalla,37.2222,-5.3125,españa,andalucía,10799.0,1724676829
+tafalla,42.5277,-1.6745,españa,navarra,10778.0,1724582472
+laredo,43.4144,-3.41,españa,cantabria,10752.0,1724449153
+rianxo,42.65,-8.8167,españa,galicia,10748.0,1724885529
+cantillana,37.6,-5.8167,españa,andalucía,10728.0,1724661901
+la palma del condado,37.3842,-6.5517,españa,andalucía,10709.0,1724270094
+huétor-tájar,37.1947,-4.0464,españa,andalucía,10653.0,1724650449
+daganzo de arriba,40.5433,-3.4572,españa,comunidad de madrid,10650.0,1724385787
+garrucha,37.1842,-1.8214,españa,andalucía,10603.0,1724316794
+alcora,40.0667,-0.2,españa,comunidad valenciana,10581.0,1724288303
+tarazona de aragón,41.9044,-1.7242,españa,aragón,10565.0,1724796233
+santa margarita de mombúy,41.5756,1.6092,españa,cataluña,10549.0,1724000140
+griñón,40.2167,-3.85,españa,comunidad de madrid,10491.0,1724085854
+gelves,37.3333,-6.0167,españa,andalucía,10473.0,1724803534
+salvatierra de miño,42.0833,-8.5,españa,galicia,10471.0,1724003151
+caspe,41.2333,-0.0333,españa,aragón,10432.0,1724962695
+el álamo,40.2306,-3.9944,españa,comunidad de madrid,10430.0,1724385981
+luanco,43.61,-5.79,españa,principado de asturias,10405.0,1724203007
+alhendín,37.1167,-3.65,españa,andalucía,10399.0,1724096901
+masanasa,39.4083,-0.3989,españa,comunidad valenciana,10345.0,1724442846
+amurrio,43.0528,-3.0014,españa,país vasco,10330.0,1724144899
+villacarrillo,38.1,-3.0833,españa,andalucía,10320.0,1724531932
+astorga,42.4589,-6.0633,españa,castille-leon,10308.0,1724399849
+peñarroya-pueblonuevo,38.3,-5.2667,españa,andalucía,10289.0,1724568918
+calasparra,38.2306,-1.7,españa,región de murcia,10286.0,1724622163
+pola de lena,43.1583,-5.8292,españa,principado de asturias,10259.0,1724170982
+zumaia,43.2972,-2.2569,españa,país vasco,10251.0,1724000458
+caudete,38.7044,-0.9881,españa,castille-la mancha,10249.0,1724551551
+alcaudete,37.5833,-4.1,españa,andalucía,10243.0,1724011838
+villanueva de arosa,42.5628,-8.8278,españa,galicia,10225.0,1724595746
+alella,41.495,2.296,españa,cataluña,10217.0,1724686640
+alguazas,38.0514,-1.2414,españa,región de murcia,10204.0,1724241306
+foz,43.5694,-7.2583,españa,galicia,10198.0,1724292165
+pizarra,36.7667,-4.7,españa,andalucía,10177.0,1724076004
+sax,38.5394,-0.8161,españa,comunidad valenciana,10172.0,1724511269
+canteras,37.6122,-1.0438,españa,región de murcia,10167.0,1724341004
+el espinar,40.7186,-4.2478,españa,castille-leon,10145.0,1724085295
+san vicente de castellet,41.6678,1.8633,españa,cataluña,10131.0,1724504704
+binéfar,41.85,0.3,españa,aragón,10118.0,1724991956
+madridejos,39.4667,-3.5333,españa,castille-la mancha,10102.0,1724797176
+el molar,40.7336,-3.5814,españa,comunidad de madrid,10052.0,1724048617
+alayor,39.9339,4.1403,españa,islas baleares,10042.0,1724740843
+masquefa,41.5036,1.8136,españa,cataluña,10038.0,1724932244
+la bañeza,42.2975,-5.9017,españa,castille-leon,10023.0,1724574131
+alcarraz,41.5661,0.5261,españa,cataluña,10018.0,1724729662
+cabañaquinta,43.1,-5.5833,españa,principado de asturias,10012.0,1724996581
+mengibar,37.9683,-3.8089,españa,andalucía,10011.0,1724436567
+santa maría de palautordera,41.6953,2.4458,españa,cataluña,10008.0,1724250145
+morayra,38.688,0.1345,españa,no especificado,10000.0,1724811338
+ribadeo,43.5336,-7.0403,españa,galicia,9978.0,1724577881
+torrejón de la calzada,40.2,-3.8,españa,comunidad de madrid,9947.0,1724980898
+consuegra,39.4619,-3.6064,españa,castille-la mancha,9942.0,1724179582
+mora,39.684,-3.777,españa,castille-la mancha,9930.0,1724961041
+fuente palmera,37.7032,-5.1041,españa,andalucía,9907.0,1724922514
+la escala,42.114,3.139,españa,cataluña,9901.0,1724179196
+alfaro,42.1783,-1.7492,españa,la rioja,9874.0,1724727631
+matadepera,41.6036,2.0244,españa,cataluña,9815.0,1724902635
+san juan del puerto,37.3167,-6.8333,españa,andalucía,9811.0,1724625645
+valsequillo de gran canaria,28.0,-15.4667,españa,islas canarias,9768.0,1724192728
+buñol,39.4194,-0.7906,españa,comunidad valenciana,9765.0,1724376022
+rute,37.3167,-4.3667,españa,andalucía,9765.0,1724167634
+rafelbuñol,39.5922,-0.3342,españa,comunidad valenciana,9710.0,1724851676
+pinos puente,37.25,-3.75,españa,andalucía,9708.0,1724568030
+grado,43.3881,-6.0736,españa,principado de asturias,9688.0,1724381438
+zumárraga,43.0831,-2.3167,españa,país vasco,9668.0,1724224861
+sevilla la nueva,40.3475,-4.0286,españa,comunidad de madrid,9657.0,1724114495
+monserrat,39.3575,-0.6031,españa,comunidad valenciana,9656.0,1724732008
+sangonera la verde,37.9333,-1.2,españa,región de murcia,9648.0,1724648209
+cervelló,41.3978,1.9578,españa,cataluña,9647.0,1724026410
+segorbe,39.85,-0.4833,españa,comunidad valenciana,9640.0,1724929897
+fernán-núñez,37.6667,-4.7167,españa,andalucía,9638.0,1724966021
+tabernes blanques,39.5083,-0.3656,españa,comunidad valenciana,9635.0,1724315090
+corró de vall,41.6278,2.2972,españa,cataluña,9629.0,1724952233
+colmenarejo,40.5608,-4.0169,españa,comunidad de madrid,9623.0,1724492902
+villarrubia de los ojos,39.2167,-3.6,españa,castille-la mancha,9620.0,1724057885
+caldas de reyes,42.6028,-8.6383,españa,galicia,9614.0,1724509149
+sabiñánigo,42.5144,-0.3744,españa,aragón,9592.0,1724358375
+maliaño,43.4186,-3.835,españa,cantabria,9563.0,1724082933
+san sebastián de la gomera,28.0922,-17.11,españa,islas canarias,9562.0,1724034121
+senmanat,41.6092,2.1369,españa,cataluña,9553.0,1724417480
+burela de cabo,43.65,-7.4,españa,galicia,9547.0,1724895816
+padul,37.0244,-3.6267,españa,andalucía,9536.0,1724383099
+piedras blancas,43.56,-5.976,españa,principado de asturias,9533.0,1724519867
+cervera,41.6656,1.2714,españa,cataluña,9533.0,1724947654
+cuéllar,41.4009,-4.3136,españa,castille-leon,9530.0,1724802615
+llagostera,41.8292,2.8933,españa,cataluña,9508.0,1724471622
+olivares,37.4167,-6.15,españa,andalucía,9504.0,1724113808
+solsona,41.9978,1.5208,españa,cataluña,9480.0,1724790953
+palamós,41.85,3.1292,españa,cataluña,9475.0,1724685553
+arenys de munt,41.61,2.54,españa,cataluña,9458.0,1724256334
+villacañas,39.6333,-3.3333,españa,castille-la mancha,9434.0,1724000261
+catral,38.1594,-0.805,españa,comunidad valenciana,9423.0,1724794374
+umbrete,37.3667,-6.15,españa,andalucía,9394.0,1724771107
+tocina,37.6,-5.7333,españa,andalucía,9373.0,1724656816
+ripoll,42.2006,2.1928,españa,cataluña,9372.0,1724329202
+puig,39.5896,-0.3031,españa,comunidad valenciana,9367.0,1724386828
+santa maría de cayón,43.3114,-3.8525,españa,cantabria,9367.0,1724357106
+miajadas,39.15,-6.0667,españa,extremadura,9359.0,1724704147
+finestrat,38.5669,-0.2125,españa,comunidad valenciana,9352.0,1724049685
+muro del alcoy,38.7797,-0.4361,españa,comunidad valenciana,9345.0,1724540936
+san lorenzo de descardazar,39.6097,3.2839,españa,islas baleares,9331.0,1724819492
+santa comba,43.0383,-8.8142,españa,galicia,9319.0,1724258894
+la victoria de acentejo,28.4333,-16.4667,españa,islas canarias,9313.0,1724943642
+tiana,41.4831,2.2697,españa,cataluña,9305.0,1724733828
+binisalem,39.6886,2.8422,españa,islas baleares,9281.0,1724936924
+cistérniga,41.6167,-4.6833,españa,castille-leon,9281.0,1724893689
+sauzal,28.4778,-16.4361,españa,islas canarias,9278.0,1724040486
+palomares del río,37.3167,-6.05,españa,andalucía,9277.0,1724980685
+san fructuoso de bagés,41.752,1.8745,españa,cataluña,9248.0,1724643327
+manzanares el real,40.7272,-3.8611,españa,comunidad de madrid,9247.0,1724862463
+san fausto de campcentellas,41.5061,2.24,españa,cataluña,9227.0,1724140929
+villamediana de iregua,42.4333,-2.4167,españa,la rioja,9207.0,1724390571
+loeches,40.3833,-3.4,españa,comunidad de madrid,9200.0,1724742454
+jerez de los caballeros,38.3203,-6.7714,españa,extremadura,9171.0,1724015123
+la matanza de acentejo,28.4528,-16.4556,españa,islas canarias,9160.0,1724158737
+arico el nuevo,28.1667,-16.4667,españa,islas canarias,9120.0,1724911313
+tineo,43.3333,-6.4167,españa,principado de asturias,9096.0,1724821871
+suances,43.4333,-4.05,españa,cantabria,9092.0,1724045126
+benahavís,36.519,-5.0454,españa,andalucía,9077.0,1724136228
+almusafes,39.2903,-0.4147,españa,comunidad valenciana,9057.0,1724698693
+montoro,38.0167,-4.3833,españa,andalucía,9049.0,1724147056
+cheste,39.4797,-0.6844,españa,comunidad valenciana,9022.0,1724161865
+monforte del cid,38.3833,-0.7167,españa,comunidad valenciana,8967.0,1724092008
+almagro,38.8878,-3.7122,españa,castille-la mancha,8907.0,1724161420
+montmeló,41.5547,2.25,españa,cataluña,8906.0,1724866272
+silleda,42.7,-8.2333,españa,galicia,8870.0,1724280384
+san martín de valdeiglesias,40.364,-4.401,españa,comunidad de madrid,8812.0,1724237441
+hoyo de manzanares,40.6333,-3.8833,españa,comunidad de madrid,8811.0,1724993992
+playa de aro,41.8176,3.0683,españa,cataluña,8803.0,1724545789
+corella,42.1147,-1.7867,españa,navarra,8712.0,1724452724
+pedreguer,38.7933,0.0342,españa,comunidad valenciana,8687.0,1724095623
+la mujer,36.7522,-2.6839,españa,andalucía,8677.0,1724347316
+tudela de duero,41.5842,-4.58,españa,castille-leon,8648.0,1724835733
+tordesillas,41.5,-5.0,españa,castille-leon,8638.0,1724737891
+zuera,41.8667,-0.7833,españa,aragón,8632.0,1724985911
+ortuella,43.3103,-3.0569,españa,país vasco,8629.0,1724860199
+santiponce,37.4353,-6.0433,españa,andalucía,8625.0,1724904141
+trujillo,39.4653,-5.8789,españa,extremadura,8619.0,1724377228
+monachil,37.1319,-3.5389,españa,andalucía,8608.0,1724562504
+san juan de palamós,41.8565,3.1294,españa,cataluña,8603.0,1724386033
+reinosa,43.0019,-4.1378,españa,cantabria,8566.0,1724266157
+polinyá,41.558,2.158,españa,cataluña,8555.0,1724904105
+colindres,43.3967,-3.4483,españa,cantabria,8540.0,1724098136
+vidreras,41.7903,2.775,españa,cataluña,8538.0,1724255516
+tona,41.85,2.2333,españa,cataluña,8511.0,1724461135
+caldas de malavella,41.8394,2.8106,españa,cataluña,8509.0,1724597577
